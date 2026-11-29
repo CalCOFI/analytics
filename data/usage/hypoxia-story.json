@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2023-02-14",
- "last_day": "2026-11-24",
+ "last_day": "2026-11-28",
  "totals_28d": {
-  "activeUsers": 17.0,
-  "newUsers": 13.0,
-  "sessions": 24.0,
-  "engagedSessions": 10.0,
-  "screenPageViews": 21.0,
-  "eventCount": 73.0,
-  "userEngagementDuration": 355.0,
-  "avgEngagementSeconds": 20.9,
+  "activeUsers": 18.0,
+  "newUsers": 14.0,
+  "sessions": 25.0,
+  "engagedSessions": 11.0,
+  "screenPageViews": 22.0,
+  "eventCount": 78.0,
+  "userEngagementDuration": 420.0,
+  "avgEngagementSeconds": 23.3,
   "engagedSessionRate": 0.4,
   "viewsPerUser": 1.2
  },
  "delta_28d": {
-  "activeUsers": 142.9,
-  "sessions": 200.0,
-  "engagedSessions": 100.0,
-  "avgEngagementSeconds": 25.9,
-  "screenPageViews": 162.5
+  "activeUsers": 157.1,
+  "sessions": 212.5,
+  "engagedSessions": 120.0,
+  "avgEngagementSeconds": 40.4,
+  "screenPageViews": 175.0
  },
  "daily": [
   {
@@ -2045,6 +2045,11 @@
    "date": "2026-11-24",
    "activeUsers": 1.0,
    "sessions": 2.0
+  },
+  {
+   "date": "2026-11-28",
+   "activeUsers": 1.0,
+   "sessions": 1.0
   }
  ],
  "daily_mean7": [
@@ -2451,6 +2456,7 @@
   1.43,
   1.71,
   1.57,
+  1.29,
   1.29
  ],
  "geo_country": [
@@ -2462,7 +2468,7 @@
   {
    "country": "Spain",
    "countryId": "ES",
-   "activeUsers": 4.0
+   "activeUsers": 5.0
   },
   {
    "country": "China",
@@ -2532,7 +2538,7 @@
    "country": "Spain",
    "countryId": "ES",
    "region": "Other",
-   "activeUsers": 4.0
+   "activeUsers": 5.0
   },
   {
    "country": "Canada",
@@ -2610,28 +2616,28 @@
  "events": [
   {
    "name": "page_view",
-   "count": 52.0,
-   "users": 34.0
+   "count": 53.0,
+   "users": 35.0
   },
   {
    "name": "session_start",
-   "count": 45.0,
-   "users": 28.0
+   "count": 46.0,
+   "users": 29.0
   },
   {
    "name": "user_engagement",
-   "count": 28.0,
-   "users": 20.0
+   "count": 29.0,
+   "users": 21.0
   },
   {
    "name": "first_visit",
-   "count": 27.0,
-   "users": 27.0
+   "count": 28.0,
+   "users": 28.0
   },
   {
    "name": "scroll",
-   "count": 16.0,
-   "users": 15.0
+   "count": 17.0,
+   "users": 16.0
   },
   {
    "name": "click",

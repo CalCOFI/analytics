@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-07-30",
- "last_day": "2026-11-27",
+ "last_day": "2026-11-28",
  "totals_28d": {
-  "activeUsers": 7046.0,
-  "newUsers": 7022.0,
-  "sessions": 7054.0,
-  "engagedSessions": 255.0,
-  "screenPageViews": 7089.0,
-  "eventCount": 22183.0,
-  "userEngagementDuration": 1502.0,
+  "activeUsers": 5795.0,
+  "newUsers": 5770.0,
+  "sessions": 5802.0,
+  "engagedSessions": 196.0,
+  "screenPageViews": 5838.0,
+  "eventCount": 18226.0,
+  "userEngagementDuration": 1421.0,
   "avgEngagementSeconds": 0.2,
   "engagedSessionRate": 0.0,
   "viewsPerUser": 1.0
  },
  "delta_28d": {
-  "activeUsers": 214.3,
-  "sessions": 214.1,
-  "engagedSessions": 26.9,
-  "avgEngagementSeconds": -75.0,
-  "screenPageViews": 183.4
+  "activeUsers": 66.0,
+  "sessions": 65.9,
+  "engagedSessions": -24.3,
+  "avgEngagementSeconds": -66.7,
+  "screenPageViews": 55.6
  },
  "daily": [
   {
@@ -490,6 +490,11 @@
    "date": "2026-11-27",
    "activeUsers": 2.0,
    "sessions": 2.0
+  },
+  {
+   "date": "2026-11-28",
+   "activeUsers": 1.0,
+   "sessions": 1.0
   }
  ],
  "daily_mean7": [
@@ -585,7 +590,8 @@
   2.29,
   2.14,
   2.57,
-  2.71
+  2.71,
+  2.29
  ],
  "geo_country": [
   {
@@ -596,7 +602,7 @@
   {
    "country": "China",
    "countryId": "CN",
-   "activeUsers": 364.0
+   "activeUsers": 365.0
   },
   {
    "country": "United States",
@@ -664,6 +670,11 @@
    "activeUsers": 4.0
   },
   {
+   "country": "South Korea",
+   "countryId": "KR",
+   "activeUsers": 4.0
+  },
+  {
    "country": "Venezuela",
    "countryId": "VE",
    "activeUsers": 4.0
@@ -691,11 +702,6 @@
   {
    "country": "Russia",
    "countryId": "RU",
-   "activeUsers": 3.0
-  },
-  {
-   "country": "South Korea",
-   "countryId": "KR",
    "activeUsers": 3.0
   },
   {
@@ -840,7 +846,7 @@
    "country": "China",
    "countryId": "CN",
    "region": "(not set)",
-   "activeUsers": 189.0
+   "activeUsers": 190.0
   },
   {
    "country": "China",
@@ -975,6 +981,12 @@
    "activeUsers": 4.0
   },
   {
+   "country": "South Korea",
+   "countryId": "KR",
+   "region": "Other",
+   "activeUsers": 4.0
+  },
+  {
    "country": "Venezuela",
    "countryId": "VE",
    "region": "Other",
@@ -1007,12 +1019,6 @@
   {
    "country": "Russia",
    "countryId": "RU",
-   "region": "Other",
-   "activeUsers": 3.0
-  },
-  {
-   "country": "South Korea",
-   "countryId": "KR",
    "region": "Other",
    "activeUsers": 3.0
   },
@@ -1206,7 +1212,7 @@
  "events": [
   {
    "name": "page_view",
-   "count": 9756.0,
+   "count": 9757.0,
    "users": 9282.0
   },
   {
@@ -1221,13 +1227,13 @@
   },
   {
    "name": "scroll",
-   "count": 1774.0,
-   "users": 1525.0
+   "count": 1775.0,
+   "users": 1526.0
   },
   {
    "name": "user_engagement",
-   "count": 325.0,
-   "users": 66.0
+   "count": 326.0,
+   "users": 67.0
   },
   {
    "name": "form_start",
@@ -1864,11 +1870,11 @@
    }
   ],
   "totals_28d": {
-   "requests": 126442.0,
-   "bytes": 4625057176.0,
+   "requests": 122467.0,
+   "bytes": 4514118839.0,
    "clients": 3739.0,
-   "tool": 56249.0,
-   "browser": 70193.0
+   "tool": 55169.0,
+   "browser": 67298.0
   },
   "first_day": "2026-07-29",
   "top_paths": [

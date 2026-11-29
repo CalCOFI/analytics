@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-07-29",
- "last_day": "2026-11-27",
+ "last_day": "2026-11-28",
  "totals_28d": {
   "activeUsers": 91.0,
-  "newUsers": 34.0,
+  "newUsers": 35.0,
   "sessions": 135.0,
   "engagedSessions": 80.0,
-  "screenPageViews": 137.0,
-  "eventCount": 534.0,
-  "userEngagementDuration": 11306.0,
+  "screenPageViews": 138.0,
+  "eventCount": 537.0,
+  "userEngagementDuration": 11302.0,
   "avgEngagementSeconds": 124.2,
   "engagedSessionRate": 0.6,
   "viewsPerUser": 1.5
  },
  "delta_28d": {
-  "activeUsers": 12.3,
-  "sessions": 23.9,
-  "engagedSessions": 15.9,
-  "avgEngagementSeconds": 47.5,
-  "screenPageViews": 25.7
+  "activeUsers": 13.8,
+  "sessions": 26.2,
+  "engagedSessions": 21.2,
+  "avgEngagementSeconds": 52.4,
+  "screenPageViews": 30.2
  },
  "daily": [
   {
@@ -570,6 +570,11 @@
    "date": "2026-11-27",
    "activeUsers": 1.0,
    "sessions": 1.0
+  },
+  {
+   "date": "2026-11-28",
+   "activeUsers": 1.0,
+   "sessions": 1.0
   }
  ],
  "daily_mean7": [
@@ -681,13 +686,14 @@
   2.43,
   2.57,
   2.29,
-  2.14
+  2.14,
+  2.0
  ],
  "geo_country": [
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 164.0
+   "activeUsers": 165.0
   },
   {
    "country": "Singapore",
@@ -781,7 +787,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Other",
-   "activeUsers": 35.0
+   "activeUsers": 36.0
   },
   {
    "country": "United States",
@@ -901,13 +907,13 @@
  "events": [
   {
    "name": "page_view",
-   "count": 389.0,
-   "users": 129.0
+   "count": 390.0,
+   "users": 130.0
   },
   {
    "name": "scroll",
-   "count": 356.0,
-   "users": 106.0
+   "count": 357.0,
+   "users": 107.0
   },
   {
    "name": "user_engagement",
@@ -916,8 +922,8 @@
   },
   {
    "name": "session_start",
-   "count": 252.0,
-   "users": 113.0
+   "count": 253.0,
+   "users": 114.0
   },
   {
    "name": "click",
@@ -926,8 +932,8 @@
   },
   {
    "name": "first_visit",
-   "count": 82.0,
-   "users": 82.0
+   "count": 83.0,
+   "users": 83.0
   },
   {
    "name": "form_start",
