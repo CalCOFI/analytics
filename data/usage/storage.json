@@ -1235,58 +1235,63 @@
    },
    {
     "date": "2026-11-28",
-    "requests": 1016.0,
-    "bytes": 572925633.0
+    "requests": 1463.0,
+    "bytes": 575398862.0
+   },
+   {
+    "date": "2026-11-29",
+    "requests": 426.0,
+    "bytes": 1924253.0
    }
   ],
   "totals_28d": {
-   "requests": 69974.0,
-   "bytes": 10470906888.0,
+   "requests": 70847.0,
+   "bytes": 10475304370.0,
    "clients": 2053.0,
-   "tool": 32044.0,
-   "browser": 37930.0
+   "tool": 32189.0,
+   "browser": 38658.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
    {
     "path": "/",
-    "n": 52
+    "n": 50
    },
    {
     "path": "/robots.txt",
-    "n": 21
+    "n": 15
    },
    {
-    "path": "/calcofi-db/ducklake/releases/",
+    "path": "/calcofi-db/ducklake-staging/tables/obs_env/measurement_type=oxygen_ml_l_1_sta_corr/5853c8321c5e21a02a818e6b/",
+    "n": 4
+   },
+   {
+    "path": "/calcofi-files-public/netcdf/sio_mesopelagic-fish/v2026.11.26/",
     "n": 4
    },
    {
     "path": "/calcofi-db/ducklake/releases/RELEASES.html",
-    "n": 4
-   },
-   {
-    "path": "/sitemap.xml",
-    "n": 4
-   },
-   {
-    "path": "/calcofi-files-public/species-media/",
     "n": 3
    },
    {
-    "path": "/calcofi-files-public/_sync/",
+    "path": "/calcofi-db/ducklake-staging/tables/obs_id_crosswalk/dataset_key=cce-lter_zoodb/fed1ca25c529401da606cfd1/",
     "n": 3
    },
    {
-    "path": "/calcofi-db/pg/ctd_scan_raw/",
+    "path": "/calcofi-db/ducklake-staging/tables/obs_env/measurement_type=par_surf/77b815f72f9ae819574ce3ba/",
     "n": 3
    },
    {
-    "path": "/calcofi-db/ducklake-staging/tables/climatology/measurement_type=iso_est_nitrate_sta_corr/5ee476806913e73fe7c8f3e2/",
+    "path": "/calcofi-db/ducklake-staging/tables/obs_env/measurement_type=par_surf/3cd081f54d7a83ab614be5f1/",
     "n": 3
    },
    {
-    "path": "/calcofi-db/ducklake-staging/tables/climatology/measurement_type=iso_spiciness0/c090b1fc13ebc5b54504127a/",
+    "path": "/calcofi-db/ducklake-staging/tables/obs_env/measurement_type=par_surf/19b663b7138aca7fef16264f/",
     "n": 3
+   },
+   {
+    "path": "/calcofi-db/ducklake-staging/tables/obs_id_crosswalk/dataset_key=swfsc_cufes/",
+    "n": 2
    }
   ]
  }

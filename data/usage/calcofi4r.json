@@ -7,23 +7,23 @@
  "first_day": "2026-05-07",
  "last_day": "2026-11-28",
  "totals_28d": {
-  "activeUsers": 117.0,
-  "newUsers": 109.0,
-  "sessions": 118.0,
+  "activeUsers": 118.0,
+  "newUsers": 110.0,
+  "sessions": 119.0,
   "engagedSessions": 12.0,
-  "screenPageViews": 121.0,
-  "eventCount": 371.0,
-  "userEngagementDuration": 153.0,
+  "screenPageViews": 122.0,
+  "eventCount": 375.0,
+  "userEngagementDuration": 155.0,
   "avgEngagementSeconds": 1.3,
   "engagedSessionRate": 0.1,
   "viewsPerUser": 1.0
  },
  "delta_28d": {
-  "activeUsers": -9.3,
-  "sessions": -11.3,
+  "activeUsers": -8.5,
+  "sessions": -10.5,
   "engagedSessions": 20.0,
   "avgEngagementSeconds": -53.6,
-  "screenPageViews": -12.9
+  "screenPageViews": -12.2
  },
  "daily": [
   {
@@ -833,8 +833,8 @@
   },
   {
    "date": "2026-11-28",
-   "activeUsers": 1.0,
-   "sessions": 1.0
+   "activeUsers": 2.0,
+   "sessions": 2.0
   }
  ],
  "daily_mean7": [
@@ -999,7 +999,7 @@
   2.71,
   3.0,
   3.29,
-  3.29
+  3.43
  ],
  "geo_country": [
   {
@@ -1075,6 +1075,11 @@
   {
    "country": "Poland",
    "countryId": "PL",
+   "activeUsers": 1.0
+  },
+  {
+   "country": "Saudi Arabia",
+   "countryId": "SA",
    "activeUsers": 1.0
   },
   {
@@ -1204,6 +1209,12 @@
    "activeUsers": 1.0
   },
   {
+   "country": "Saudi Arabia",
+   "countryId": "SA",
+   "region": "Other",
+   "activeUsers": 1.0
+  },
+  {
    "country": "Singapore",
    "countryId": "SG",
    "region": "",
@@ -1237,23 +1248,23 @@
  "events": [
   {
    "name": "page_view",
-   "count": 400.0,
-   "users": 340.0
+   "count": 401.0,
+   "users": 341.0
   },
   {
    "name": "session_start",
-   "count": 355.0,
-   "users": 339.0
+   "count": 356.0,
+   "users": 340.0
   },
   {
    "name": "first_visit",
-   "count": 332.0,
-   "users": 332.0
+   "count": 333.0,
+   "users": 333.0
   },
   {
    "name": "user_engagement",
-   "count": 58.0,
-   "users": 15.0
+   "count": 59.0,
+   "users": 16.0
   },
   {
    "name": "scroll",

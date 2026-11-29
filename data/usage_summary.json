@@ -1,23 +1,23 @@
 {
- "generated": "2026-11-29T03:56:24+00:00",
+ "generated": "2026-11-29T11:17:38+00:00",
  "has_data": true,
  "n_products": 24,
  "totals_28d": {
-  "engagedSessions": 1753.0,
-  "activeUsers": 12238.0,
-  "sessions": 12655.0
+  "engagedSessions": 1759.0,
+  "activeUsers": 12258.0,
+  "sessions": 12679.0
  },
  "n_mostly_automated": 2,
  "products": [
   {
    "slug": "explore",
    "title": "explore",
-   "engagedSessions": 936.0,
-   "activeUsers": 4455.0,
-   "sessions": 4603.0,
+   "engagedSessions": 940.0,
+   "activeUsers": 4456.0,
+   "sessions": 4608.0,
    "engagementRate": 0.2,
-   "avgEngagementSeconds": 17.0,
-   "delta": 485.0,
+   "avgEngagementSeconds": 17.2,
+   "delta": 487.5,
    "spark": [
     2.0,
     2.0,
@@ -105,7 +105,7 @@
     6.0,
     2.0,
     1.0,
-    3.0
+    4.0
    ],
    "mostly_automated": false
   },
@@ -216,10 +216,10 @@
    "slug": "datasets",
    "title": "Dataset Catalog",
    "engagedSessions": 150.0,
-   "activeUsers": 205.0,
-   "sessions": 265.0,
+   "activeUsers": 210.0,
+   "sessions": 270.0,
    "engagementRate": 0.6,
-   "avgEngagementSeconds": 53.2,
+   "avgEngagementSeconds": 51.9,
    "delta": 21.0,
    "spark": [
     1.0,
@@ -306,7 +306,7 @@
     5.0,
     9.0,
     3.0,
-    5.0
+    10.0
    ],
    "mostly_automated": false
   },
@@ -417,13 +417,12 @@
    "slug": "ctd-transects",
    "title": "ctd-transects",
    "engagedSessions": 106.0,
-   "activeUsers": 173.0,
-   "sessions": 210.0,
+   "activeUsers": 180.0,
+   "sessions": 217.0,
    "engagementRate": 0.5,
-   "avgEngagementSeconds": 74.2,
+   "avgEngagementSeconds": 71.3,
    "delta": 89.3,
    "spark": [
-    7.0,
     1.0,
     2.0,
     1.0,
@@ -512,19 +511,20 @@
     4.0,
     4.0,
     1.0,
-    1.0
+    1.0,
+    7.0
    ],
    "mostly_automated": false
   },
   {
    "slug": "db-viz-station",
    "title": "db-viz-station",
-   "engagedSessions": 80.0,
-   "activeUsers": 91.0,
-   "sessions": 135.0,
+   "engagedSessions": 81.0,
+   "activeUsers": 92.0,
+   "sessions": 136.0,
    "engagementRate": 0.6,
-   "avgEngagementSeconds": 124.2,
-   "delta": 21.2,
+   "avgEngagementSeconds": 123.6,
+   "delta": 22.7,
    "spark": [
     2.0,
     4.0,
@@ -615,21 +615,20 @@
     3.0,
     1.0,
     1.0,
-    1.0
+    2.0
    ],
    "mostly_automated": false
   },
   {
    "slug": "ucla-monitoring-map",
    "title": "CA Ocean & Coastal Monitoring Map",
-   "engagedSessions": 21.0,
-   "activeUsers": 64.0,
-   "sessions": 97.0,
+   "engagedSessions": 22.0,
+   "activeUsers": 65.0,
+   "sessions": 98.0,
    "engagementRate": 0.2,
-   "avgEngagementSeconds": 12.8,
-   "delta": -70.8,
+   "avgEngagementSeconds": 13.2,
+   "delta": -69.4,
    "spark": [
-    2.0,
     9.0,
     11.0,
     15.0,
@@ -718,6 +717,7 @@
     4.0,
     3.0,
     2.0,
+    1.0,
     1.0
    ],
    "mostly_automated": false
@@ -976,10 +976,10 @@
    "slug": "db-schema",
    "title": "db-schema",
    "engagedSessions": 15.0,
-   "activeUsers": 33.0,
-   "sessions": 36.0,
+   "activeUsers": 34.0,
+   "sessions": 37.0,
    "engagementRate": 0.4,
-   "avgEngagementSeconds": 41.1,
+   "avgEngagementSeconds": 39.9,
    "delta": -21.1,
    "spark": [
     1.0,
@@ -1058,6 +1058,7 @@
     1.0,
     1.0,
     2.0,
+    1.0,
     1.0
    ],
    "mostly_automated": false
@@ -1169,8 +1170,8 @@
    "slug": "calcofi4r",
    "title": "calcofi4r",
    "engagedSessions": 12.0,
-   "activeUsers": 117.0,
-   "sessions": 118.0,
+   "activeUsers": 118.0,
+   "sessions": 119.0,
    "engagementRate": 0.1,
    "avgEngagementSeconds": 1.3,
    "delta": 20.0,
@@ -1264,7 +1265,7 @@
     4.0,
     5.0,
     7.0,
-    1.0
+    2.0
    ],
    "mostly_automated": false
   },
@@ -1502,8 +1503,8 @@
    "slug": "calcofi4db",
    "title": "calcofi4db",
    "engagedSessions": 5.0,
-   "activeUsers": 242.0,
-   "sessions": 245.0,
+   "activeUsers": 245.0,
+   "sessions": 248.0,
    "engagementRate": 0.0,
    "avgEngagementSeconds": 0.5,
    "delta": -16.7,
@@ -1597,7 +1598,7 @@
     7.0,
     9.0,
     3.0,
-    2.0
+    5.0
    ],
    "mostly_automated": true
   },
