@@ -7,23 +7,23 @@
  "first_day": "2026-07-01",
  "last_day": "20260727",
  "totals_28d": {
-  "activeUsers": 36.0,
-  "newUsers": 28.0,
-  "sessions": 40.0,
-  "engagedSessions": 13.0,
-  "screenPageViews": 40.0,
-  "eventCount": 322.0,
-  "userEngagementDuration": 1279.0,
+  "activeUsers": 33.0,
+  "newUsers": 27.0,
+  "sessions": 37.0,
+  "engagedSessions": 12.0,
+  "screenPageViews": 38.0,
+  "eventCount": 303.0,
+  "userEngagementDuration": 1171.0,
   "avgEngagementSeconds": 35.5,
   "engagedSessionRate": 0.3,
   "viewsPerUser": 1.1
  },
  "delta_28d": {
-  "activeUsers": 24.1,
-  "sessions": 5.3,
-  "engagedSessions": -43.5,
-  "avgEngagementSeconds": -68.5,
-  "screenPageViews": -4.8
+  "activeUsers": 6.5,
+  "sessions": -5.1,
+  "engagedSessions": -47.8,
+  "avgEngagementSeconds": -66.4,
+  "screenPageViews": -11.6
  },
  "daily": [
   {
@@ -492,6 +492,11 @@
    "sessions": 1.0
   },
   {
+   "date": "2026-11-29",
+   "activeUsers": 1.0,
+   "sessions": 1.0
+  },
+  {
    "date": "20260701",
    "activeUsers": 1.0,
    "sessions": 1.0
@@ -658,6 +663,7 @@
   2.29,
   2.29,
   1.71,
+  1.0,
   1.43,
   1.43,
   1.43,
@@ -755,6 +761,11 @@
   {
    "country": "New Zealand",
    "countryId": "NZ",
+   "activeUsers": 1.0
+  },
+  {
+   "country": "Russia",
+   "countryId": "RU",
    "activeUsers": 1.0
   },
   {
@@ -883,6 +894,12 @@
    "activeUsers": 1.0
   },
   {
+   "country": "Russia",
+   "countryId": "RU",
+   "region": "Other",
+   "activeUsers": 1.0
+  },
+  {
    "country": "Singapore",
    "countryId": "SG",
    "region": "",
@@ -916,48 +933,48 @@
  "events": [
   {
    "name": "session_start",
-   "count": 482.0,
+   "count": 394.0,
    "users": 82.0
   },
   {
    "name": "page_view",
-   "count": 378.0,
+   "count": 308.0,
    "users": 82.0
   },
   {
    "name": "scroll",
-   "count": 325.0,
+   "count": 259.0,
    "users": 75.0
   },
   {
    "name": "filter_submit",
-   "count": 280.0,
+   "count": 246.0,
    "users": 30.0
   },
   {
    "name": "map_query_env",
-   "count": 280.0,
+   "count": 246.0,
    "users": 30.0
   },
   {
    "name": "map_query_sp",
-   "count": 280.0,
+   "count": 246.0,
    "users": 30.0
   },
   {
    "name": "user_engagement",
-   "count": 225.0,
+   "count": 187.0,
    "users": 41.0
   },
   {
    "name": "start_tour",
-   "count": 167.0,
-   "users": 63.0
+   "count": 125.0,
+   "users": 62.0
   },
   {
    "name": "select_tab",
-   "count": 92.0,
-   "users": 17.0
+   "count": 67.0,
+   "users": 16.0
   },
   {
    "name": "first_visit",
@@ -966,13 +983,13 @@
   },
   {
    "name": "open_filters",
-   "count": 56.0,
-   "users": 15.0
+   "count": 55.0,
+   "users": 14.0
   },
   {
-   "name": "open_feedback",
-   "count": 37.0,
-   "users": 3.0
+   "name": "select_agg_unit",
+   "count": 24.0,
+   "users": 5.0
   }
  ],
  "log": {
@@ -1662,6 +1679,15 @@
     "p95_ms": "73423.6"
    },
    {
+    "date": "2026-11-29",
+    "events": "8",
+    "distinct_sessions": "2",
+    "distinct_clients": "1",
+    "errors": "1",
+    "p50_ms": "64.0",
+    "p95_ms": "172.7"
+   },
+   {
     "date": "7/15/2026 ",
     "events": "24",
     "distinct_sessions": "0",
@@ -1777,7 +1803,7 @@
    },
    {
     "event": "filter_no_results",
-    "n": "44",
+    "n": "45",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "1.0",
@@ -1785,7 +1811,7 @@
    },
    {
     "event": "filter_submit",
-    "n": "196",
+    "n": "197",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "0.0",
@@ -1809,9 +1835,9 @@
    },
    {
     "event": "map_query_env",
-    "n": "195",
+    "n": "196",
     "p50_ms": "24.7",
-    "p95_ms": "76.2",
+    "p95_ms": "75.9",
     "error_rate": "0.0",
     "median_n_rows": ""
    },
@@ -1825,9 +1851,9 @@
    },
    {
     "event": "map_query_sp",
-    "n": "196",
-    "p50_ms": "57.0",
-    "p95_ms": "433.9",
+    "n": "197",
+    "p50_ms": "57.8",
+    "p95_ms": "433.1",
     "error_rate": "0.0",
     "median_n_rows": ""
    },
@@ -1921,7 +1947,7 @@
    },
    {
     "event": "session_start",
-    "n": "393",
+    "n": "395",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "0.0",
@@ -1929,7 +1955,7 @@
    },
    {
     "event": "start_tour",
-    "n": "322",
+    "n": "324",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "0.0",
@@ -1948,7 +1974,7 @@
    {
     "param": "env_var",
     "value": "temperature",
-    "n": "420"
+    "n": "423"
    },
    {
     "param": "taxa",
@@ -2093,6 +2119,11 @@
    {
     "param": "layers",
     "value": "ca_county_boundaries",
+    "n": "3"
+   },
+   {
+    "param": "taxa",
+    "value": "(species: Hemiaulus hauckii)",
     "n": "3"
    },
    {
@@ -2381,9 +2412,9 @@
    },
    {
     "app_version": "fbe0941",
-    "n": "169",
+    "n": "177",
     "first_seen": "2026-11-02",
-    "last_seen": "2026-11-20"
+    "last_seen": "2026-11-29"
    },
    {
     "app_version": "latest",

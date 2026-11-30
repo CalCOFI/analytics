@@ -5,25 +5,25 @@
  "property": "apps",
  "has_data": true,
  "first_day": "2026-08-28",
- "last_day": "2026-11-28",
+ "last_day": "2026-11-29",
  "totals_28d": {
-  "activeUsers": 4456.0,
-  "newUsers": 4343.0,
-  "sessions": 4608.0,
-  "engagedSessions": 940.0,
-  "screenPageViews": 10087.0,
-  "eventCount": 21035.0,
-  "userEngagementDuration": 76599.0,
-  "avgEngagementSeconds": 17.2,
+  "activeUsers": 4460.0,
+  "newUsers": 4348.0,
+  "sessions": 4611.0,
+  "engagedSessions": 935.0,
+  "screenPageViews": 10061.0,
+  "eventCount": 21026.0,
+  "userEngagementDuration": 77415.0,
+  "avgEngagementSeconds": 17.4,
   "engagedSessionRate": 0.2,
   "viewsPerUser": 2.3
  },
  "delta_28d": {
-  "activeUsers": 2161.9,
-  "sessions": 1638.9,
-  "engagedSessions": 487.5,
-  "avgEngagementSeconds": -88.1,
-  "screenPageViews": 246.0
+  "activeUsers": 2187.2,
+  "sessions": 1673.5,
+  "engagedSessions": 477.2,
+  "avgEngagementSeconds": -88.0,
+  "screenPageViews": 248.4
  },
  "daily": [
   {
@@ -460,6 +460,11 @@
    "date": "2026-11-28",
    "activeUsers": 4.0,
    "sessions": 10.0
+  },
+  {
+   "date": "2026-11-29",
+   "activeUsers": 9.0,
+   "sessions": 10.0
   }
  ],
  "daily_mean7": [
@@ -549,7 +554,8 @@
   10.71,
   9.86,
   8.71,
-  5.14
+  5.14,
+  5.71
  ],
  "geo_country": [
   {
@@ -565,7 +571,7 @@
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 291.0
+   "activeUsers": 298.0
   },
   {
    "country": "China",
@@ -630,7 +636,7 @@
   {
    "country": "India",
    "countryId": "IN",
-   "activeUsers": 29.0
+   "activeUsers": 30.0
   },
   {
    "country": "Venezuela",
@@ -984,7 +990,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "California",
-   "activeUsers": 151.0
+   "activeUsers": 153.0
   },
   {
    "country": "Brazil",
@@ -1002,7 +1008,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Other",
-   "activeUsers": 75.0
+   "activeUsers": 78.0
   },
   {
    "country": "Russia",
@@ -1245,6 +1251,12 @@
    "activeUsers": 14.0
   },
   {
+   "country": "United States",
+   "countryId": "US",
+   "region": "Illinois",
+   "activeUsers": 14.0
+  },
+  {
    "country": "Brazil",
    "countryId": "BR",
    "region": "State of Goias",
@@ -1290,12 +1302,6 @@
    "country": "United Arab Emirates",
    "countryId": "AE",
    "region": "Abu Dhabi",
-   "activeUsers": 13.0
-  },
-  {
-   "country": "United States",
-   "countryId": "US",
-   "region": "Illinois",
    "activeUsers": 13.0
   },
   {
@@ -1356,6 +1362,12 @@
    "country": "Philippines",
    "countryId": "PH",
    "region": "Other",
+   "activeUsers": 11.0
+  },
+  {
+   "country": "United States",
+   "countryId": "US",
+   "region": "Florida",
    "activeUsers": 11.0
   },
   {
@@ -1446,12 +1458,6 @@
    "country": "United Kingdom",
    "countryId": "GB",
    "region": "England",
-   "activeUsers": 10.0
-  },
-  {
-   "country": "United States",
-   "countryId": "US",
-   "region": "Florida",
    "activeUsers": 10.0
   },
   {
@@ -1773,6 +1779,12 @@
    "activeUsers": 1.0
   },
   {
+   "country": "India",
+   "countryId": "IN",
+   "region": "",
+   "activeUsers": 1.0
+  },
+  {
    "country": "Iran",
    "countryId": "IR",
    "region": "",
@@ -1866,38 +1878,38 @@
  "events": [
   {
    "name": "page_view",
-   "count": 16145.0,
-   "users": 4582.0
+   "count": 15916.0,
+   "users": 4590.0
   },
   {
    "name": "session_start",
-   "count": 5090.0,
-   "users": 4569.0
+   "count": 5085.0,
+   "users": 4577.0
   },
   {
    "name": "first_visit",
-   "count": 4549.0,
-   "users": 4545.0
+   "count": 4556.0,
+   "users": 4552.0
   },
   {
    "name": "scroll",
-   "count": 1960.0,
-   "users": 999.0
+   "count": 1933.0,
+   "users": 1000.0
   },
   {
    "name": "user_engagement",
-   "count": 899.0,
+   "count": 883.0,
    "users": 156.0
   },
   {
    "name": "export",
-   "count": 116.0,
+   "count": 114.0,
    "users": 21.0
   },
   {
    "name": "cite_ack",
-   "count": 78.0,
-   "users": 73.0
+   "count": 79.0,
+   "users": 74.0
   },
   {
    "name": "view_search_results",
@@ -1911,7 +1923,7 @@
   },
   {
    "name": "feedback",
-   "count": 18.0,
+   "count": 17.0,
    "users": 3.0
   },
   {
@@ -1921,7 +1933,7 @@
   },
   {
    "name": "share",
-   "count": 8.0,
+   "count": 6.0,
    "users": 3.0
   }
  ]

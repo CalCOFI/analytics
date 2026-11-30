@@ -7,23 +7,23 @@
  "first_day": "2026-07-29",
  "last_day": "2026-11-24",
  "totals_28d": {
-  "activeUsers": 283.0,
-  "newUsers": 273.0,
-  "sessions": 287.0,
-  "engagedSessions": 15.0,
-  "screenPageViews": 291.0,
-  "eventCount": 868.0,
-  "userEngagementDuration": 279.0,
-  "avgEngagementSeconds": 1.0,
-  "engagedSessionRate": 0.1,
+  "activeUsers": 282.0,
+  "newUsers": 272.0,
+  "sessions": 286.0,
+  "engagedSessions": 14.0,
+  "screenPageViews": 290.0,
+  "eventCount": 864.0,
+  "userEngagementDuration": 265.0,
+  "avgEngagementSeconds": 0.9,
+  "engagedSessionRate": 0.0,
   "viewsPerUser": 1.0
  },
  "delta_28d": {
-  "activeUsers": 1186.4,
-  "sessions": 925.0,
-  "engagedSessions": -11.8,
-  "avgEngagementSeconds": -91.3,
-  "screenPageViews": 731.4
+  "activeUsers": 1181.8,
+  "sessions": 921.4,
+  "engagedSessions": -17.6,
+  "avgEngagementSeconds": -92.6,
+  "screenPageViews": 728.6
  },
  "daily": [
   {
@@ -587,13 +587,13 @@
  "events": [
   {
    "name": "page_view",
-   "count": 453.0,
+   "count": 425.0,
    "users": 312.0
   },
   {
    "name": "session_start",
-   "count": 319.0,
-   "users": 307.0
+   "count": 317.0,
+   "users": 306.0
   },
   {
    "name": "first_visit",
@@ -602,18 +602,18 @@
   },
   {
    "name": "user_engagement",
-   "count": 131.0,
+   "count": 102.0,
    "users": 15.0
   },
   {
    "name": "scroll",
-   "count": 71.0,
-   "users": 19.0
+   "count": 59.0,
+   "users": 18.0
   },
   {
    "name": "click",
-   "count": 26.0,
-   "users": 4.0
+   "count": 25.0,
+   "users": 3.0
   },
   {
    "name": "file_download",
@@ -1245,11 +1245,11 @@
    }
   ],
   "totals_28d": {
-   "requests": 70847.0,
-   "bytes": 10475304370.0,
+   "requests": 69031.0,
+   "bytes": 9509026894.0,
    "clients": 2053.0,
-   "tool": 32189.0,
-   "browser": 38658.0
+   "tool": 30817.0,
+   "browser": 38214.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
