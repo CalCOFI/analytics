@@ -1870,58 +1870,63 @@
    },
    {
     "date": "2026-11-29",
-    "requests": 1396.0,
-    "bytes": 40201063.0
+    "requests": 3984.0,
+    "bytes": 77304951.0
+   },
+   {
+    "date": "2026-11-30",
+    "requests": 1358.0,
+    "bytes": 33124967.0
    }
   ],
   "totals_28d": {
-   "requests": 121381.0,
-   "bytes": 4447985696.0,
+   "requests": 125327.0,
+   "bytes": 4518214551.0,
    "clients": 3739.0,
-   "tool": 54999.0,
-   "browser": 66382.0
+   "tool": 57137.0,
+   "browser": 68190.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
    {
-    "path": "/erddap/categorize/index.nc",
-    "n": 153
-   },
-   {
-    "path": "/erddap/wms/index.html",
-    "n": 143
-   },
-   {
-    "path": "/erddap/tabledap/swfsc_ichthyo.graph",
-    "n": 75
-   },
-   {
     "path": "/erddap/tabledap/swfsc_ichthyo.html",
-    "n": 73
+    "n": 231
    },
    {
     "path": "/erddap/tabledap/swfsc_ichthyo.subset",
-    "n": 53
+    "n": 94
    },
    {
-    "path": "/erddap/index.html",
-    "n": 47
-   },
-   {
-    "path": "/erddap/images/wz_tooltip.js",
-    "n": 22
-   },
-   {
-    "path": "/erddap/images/erddap2.css",
-    "n": 22
+    "path": "/erddap/tabledap/swfsc_ichthyo.graph",
+    "n": 90
    },
    {
     "path": "/erddap/tabledap/calcofi_phytoplankton.html",
-    "n": 20
+    "n": 63
    },
    {
-    "path": "/robots.txt",
-    "n": 19
+    "path": "/erddap/index.html",
+    "n": 49
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_phytoplankton.graph",
+    "n": 34
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_phytoplankton.subset",
+    "n": 30
+   },
+   {
+    "path": "/erddap/images/erddap2.css",
+    "n": 29
+   },
+   {
+    "path": "/erddap/tabledap/farallon_bird-mammal.html",
+    "n": 22
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_bottle.html",
+    "n": 21
    }
   ]
  }
