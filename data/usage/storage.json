@@ -19,11 +19,11 @@
   "viewsPerUser": 1.0
  },
  "delta_28d": {
-  "activeUsers": 1181.8,
-  "sessions": 921.4,
-  "engagedSessions": -17.6,
-  "avgEngagementSeconds": -92.6,
-  "screenPageViews": 728.6
+  "activeUsers": 1242.9,
+  "sessions": 1091.7,
+  "engagedSessions": 0.0,
+  "avgEngagementSeconds": -91.3,
+  "screenPageViews": 806.2
  },
  "daily": [
   {
@@ -1245,57 +1245,62 @@
    },
    {
     "date": "2026-11-30",
-    "requests": 693.0,
-    "bytes": 15350348.0
+    "requests": 2018.0,
+    "bytes": 35454780.0
+   },
+   {
+    "date": "2026-12-01",
+    "requests": 680.0,
+    "bytes": 337108269.0
    }
   ],
   "totals_28d": {
-   "requests": 71404.0,
-   "bytes": 9634840155.0,
+   "requests": 71786.0,
+   "bytes": 9698186954.0,
    "clients": 2053.0,
-   "tool": 31284.0,
-   "browser": 40120.0
+   "tool": 31598.0,
+   "browser": 40188.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
    {
     "path": "/",
-    "n": 102
+    "n": 50
    },
    {
     "path": "/robots.txt",
     "n": 18
    },
    {
-    "path": "/xmlrpc.php",
-    "n": 5
-   },
-   {
-    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
+    "path": "/calcofi-db/ducklake/tables/obs/c0d19ae8b873ccdf2a216a6e/",
     "n": 4
    },
    {
-    "path": "/wp-login.php",
+    "path": "/calcofi-db/ducklake/tables/obs/758266c2d8c4a7a473c272c4/",
     "n": 4
    },
    {
-    "path": "/wp-admin/",
+    "path": "/calcofi-files-public/netcdf/cce-lter_zoodb/v2026.09.11/",
+    "n": 4
+   },
+   {
+    "path": "/calcofi-db/ducklake/tables/obs_env/measurement_type=oxygen_umol_kg_1/e64b285d410af59501d64ae3/",
     "n": 3
    },
    {
-    "path": "/calcofi-db/ducklake-staging/tables/obs_env/measurement_type=salinity/eea009c929006fe286e0785d/",
+    "path": "/calcofi-db/ducklake/tables/obs/dataset_key=calcofi_bottle-derived/a20f0185a4d9c9a06a1afe50/",
     "n": 3
    },
    {
-    "path": "/calcofi-db/ducklake-staging/tables/obs_env/measurement_type=sigma_theta_teos10/d65a3a92439fdbf7aab6cb3d/",
-    "n": 2
+    "path": "/calcofi-db/ducklake/tables/obs/dataset_key=calcofi_ctd-derived/e12ea42f205ec4d7fdd92343/",
+    "n": 3
    },
    {
-    "path": "/calcofi-db/ingest/",
-    "n": 2
+    "path": "/calcofi-files-public/netcdf/cce-lter_euphausiids/v2026.08.04/",
+    "n": 3
    },
    {
-    "path": "/calcofi-db/explore-dev-root/explore-dev/tables/obs_env/measurement_type=c14_dark/5681dbc10619a6f5bf2eb9b5/",
+    "path": "/calcofi-db/ducklake/tables/obs/d97595aa092b00ec38de983e/",
     "n": 2
    }
   ]

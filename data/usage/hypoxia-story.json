@@ -9,10 +9,10 @@
  "totals_28d": {
   "activeUsers": 17.0,
   "newUsers": 13.0,
-  "sessions": 24.0,
+  "sessions": 23.0,
   "engagedSessions": 10.0,
   "screenPageViews": 21.0,
-  "eventCount": 74.0,
+  "eventCount": 72.0,
   "userEngagementDuration": 349.0,
   "avgEngagementSeconds": 20.5,
   "engagedSessionRate": 0.4,
@@ -20,7 +20,7 @@
  },
  "delta_28d": {
   "activeUsers": 142.9,
-  "sessions": 242.9,
+  "sessions": 187.5,
   "engagedSessions": 66.7,
   "avgEngagementSeconds": -23.2,
   "screenPageViews": 200.0
@@ -2616,7 +2616,7 @@
  "events": [
   {
    "name": "page_view",
-   "count": 53.0,
+   "count": 50.0,
    "users": 35.0
   },
   {
@@ -2625,19 +2625,19 @@
    "users": 29.0
   },
   {
-   "name": "user_engagement",
-   "count": 29.0,
-   "users": 21.0
-  },
-  {
    "name": "first_visit",
    "count": 28.0,
    "users": 28.0
   },
   {
+   "name": "user_engagement",
+   "count": 26.0,
+   "users": 21.0
+  },
+  {
    "name": "scroll",
-   "count": 17.0,
-   "users": 16.0
+   "count": 16.0,
+   "users": 15.0
   },
   {
    "name": "click",
