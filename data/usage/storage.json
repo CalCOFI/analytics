@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-07-29",
- "last_day": "2026-11-24",
+ "last_day": "2026-12-01",
  "totals_28d": {
-  "activeUsers": 282.0,
-  "newUsers": 272.0,
-  "sessions": 286.0,
+  "activeUsers": 285.0,
+  "newUsers": 275.0,
+  "sessions": 289.0,
   "engagedSessions": 14.0,
-  "screenPageViews": 290.0,
-  "eventCount": 864.0,
+  "screenPageViews": 293.0,
+  "eventCount": 873.0,
   "userEngagementDuration": 265.0,
   "avgEngagementSeconds": 0.9,
   "engagedSessionRate": 0.0,
   "viewsPerUser": 1.0
  },
  "delta_28d": {
-  "activeUsers": 1310.0,
-  "sessions": 1200.0,
+  "activeUsers": 1325.0,
+  "sessions": 1213.6,
   "engagedSessions": 16.7,
   "avgEngagementSeconds": -91.1,
-  "screenPageViews": 835.5
+  "screenPageViews": 845.2
  },
  "daily": [
   {
@@ -340,6 +340,11 @@
    "date": "2026-11-24",
    "activeUsers": 2.0,
    "sessions": 2.0
+  },
+  {
+   "date": "2026-12-01",
+   "activeUsers": 3.0,
+   "sessions": 3.0
   }
  ],
  "daily_mean7": [
@@ -405,13 +410,14 @@
   12.0,
   1.71,
   2.0,
-  1.86
+  1.86,
+  2.14
  ],
  "geo_country": [
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 304.0
+   "activeUsers": 307.0
   },
   {
    "country": "Italy",
@@ -479,13 +485,13 @@
    "country": "United States",
    "countryId": "US",
    "region": "Virginia",
-   "activeUsers": 274.0
+   "activeUsers": 276.0
   },
   {
    "country": "United States",
    "countryId": "US",
    "region": "Other",
-   "activeUsers": 16.0
+   "activeUsers": 17.0
   },
   {
    "country": "United States",
@@ -587,18 +593,18 @@
  "events": [
   {
    "name": "page_view",
-   "count": 425.0,
-   "users": 312.0
+   "count": 427.0,
+   "users": 314.0
   },
   {
    "name": "session_start",
-   "count": 317.0,
-   "users": 306.0
+   "count": 319.0,
+   "users": 308.0
   },
   {
    "name": "first_visit",
-   "count": 300.0,
-   "users": 300.0
+   "count": 302.0,
+   "users": 302.0
   },
   {
    "name": "user_engagement",

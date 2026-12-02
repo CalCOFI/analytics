@@ -1,25 +1,24 @@
 {
- "generated": "2026-12-02T11:18:43+00:00",
+ "generated": "2026-12-02T18:30:21+00:00",
  "has_data": true,
  "n_products": 24,
  "totals_28d": {
-  "engagedSessions": 1619.0,
-  "activeUsers": 9871.0,
-  "sessions": 10274.0
+  "engagedSessions": 1641.0,
+  "activeUsers": 9946.0,
+  "sessions": 10358.0
  },
  "n_mostly_automated": 3,
  "products": [
   {
    "slug": "explore",
    "title": "explore",
-   "engagedSessions": 919.0,
-   "activeUsers": 4399.0,
-   "sessions": 4555.0,
+   "engagedSessions": 920.0,
+   "activeUsers": 4400.0,
+   "sessions": 4556.0,
    "engagementRate": 0.2,
    "avgEngagementSeconds": 18.8,
-   "delta": 413.4,
+   "delta": 414.0,
    "spark": [
-    2.0,
     2.0,
     1.0,
     6.0,
@@ -108,19 +107,20 @@
     4.0,
     40.0,
     20.0,
-    6.0
+    6.0,
+    1.0
    ],
    "mostly_automated": false
   },
   {
    "slug": "datasets",
    "title": "Dataset Catalog",
-   "engagedSessions": 150.0,
-   "activeUsers": 212.0,
-   "sessions": 273.0,
+   "engagedSessions": 160.0,
+   "activeUsers": 232.0,
+   "sessions": 298.0,
    "engagementRate": 0.5,
-   "avgEngagementSeconds": 50.2,
-   "delta": 28.2,
+   "avgEngagementSeconds": 47.2,
+   "delta": 36.8,
    "spark": [
     1.0,
     2.0,
@@ -208,22 +208,22 @@
     3.0,
     10.0,
     10.0,
-    13.0
+    13.0,
+    17.0,
+    3.0
    ],
    "mostly_automated": false
   },
   {
    "slug": "docs",
    "title": "docs",
-   "engagedSessions": 121.0,
-   "activeUsers": 486.0,
-   "sessions": 526.0,
+   "engagedSessions": 126.0,
+   "activeUsers": 500.0,
+   "sessions": 539.0,
    "engagementRate": 0.2,
-   "avgEngagementSeconds": 8.3,
-   "delta": 236.1,
+   "avgEngagementSeconds": 8.1,
+   "delta": 250.0,
    "spark": [
-    6.0,
-    2.0,
     2.0,
     5.0,
     6.0,
@@ -311,7 +311,9 @@
     5.0,
     1.0,
     2.0,
-    8.0
+    9.0,
+    10.0,
+    3.0
    ],
    "mostly_automated": false
   },
@@ -319,14 +321,12 @@
    "slug": "erddap",
    "title": "erddap",
    "engagedSessions": 110.0,
-   "activeUsers": 3551.0,
-   "sessions": 3555.0,
+   "activeUsers": 3555.0,
+   "sessions": 3559.0,
    "engagementRate": 0.0,
    "avgEngagementSeconds": 0.4,
    "delta": -67.8,
    "spark": [
-    3.0,
-    1.0,
     1.0,
     2.0,
     2.0,
@@ -414,6 +414,8 @@
     4.0,
     2.0,
     1.0,
+    1.0,
+    3.0,
     1.0
    ],
    "mostly_automated": true
@@ -421,14 +423,13 @@
   {
    "slug": "ctd-transects",
    "title": "ctd-transects",
-   "engagedSessions": 102.0,
+   "engagedSessions": 103.0,
    "activeUsers": 176.0,
-   "sessions": 214.0,
+   "sessions": 215.0,
    "engagementRate": 0.5,
-   "avgEngagementSeconds": 72.9,
-   "delta": 137.2,
+   "avgEngagementSeconds": 73.1,
+   "delta": 139.5,
    "spark": [
-    2.0,
     1.0,
     1.0,
     2.0,
@@ -517,22 +518,21 @@
     1.0,
     1.0,
     7.0,
-    5.0
+    4.0,
+    1.0
    ],
    "mostly_automated": false
   },
   {
    "slug": "db-viz-station",
    "title": "db-viz-station",
-   "engagedSessions": 70.0,
-   "activeUsers": 80.0,
-   "sessions": 117.0,
+   "engagedSessions": 73.0,
+   "activeUsers": 84.0,
+   "sessions": 122.0,
    "engagementRate": 0.6,
-   "avgEngagementSeconds": 127.1,
-   "delta": 14.8,
+   "avgEngagementSeconds": 122.1,
+   "delta": 19.7,
    "spark": [
-    4.0,
-    11.0,
     12.0,
     7.0,
     11.0,
@@ -620,6 +620,8 @@
     1.0,
     1.0,
     2.0,
+    1.0,
+    3.0,
     1.0
    ],
    "mostly_automated": false
@@ -627,14 +629,13 @@
   {
    "slug": "ucla-monitoring-map",
    "title": "CA Ocean & Coastal Monitoring Map",
-   "engagedSessions": 19.0,
-   "activeUsers": 60.0,
-   "sessions": 88.0,
+   "engagedSessions": 20.0,
+   "activeUsers": 64.0,
+   "sessions": 95.0,
    "engagementRate": 0.2,
-   "avgEngagementSeconds": 10.6,
-   "delta": -66.7,
+   "avgEngagementSeconds": 10.3,
+   "delta": -64.9,
    "spark": [
-    15.0,
     276.0,
     285.0,
     84.0,
@@ -723,7 +724,8 @@
     1.0,
     1.0,
     1.0,
-    2.0
+    2.0,
+    4.0
    ],
    "mostly_automated": false
   },
@@ -731,10 +733,10 @@
    "slug": "db-schema",
    "title": "db-schema",
    "engagedSessions": 16.0,
-   "activeUsers": 35.0,
-   "sessions": 38.0,
+   "activeUsers": 36.0,
+   "sessions": 39.0,
    "engagementRate": 0.4,
-   "avgEngagementSeconds": 39.0,
+   "avgEngagementSeconds": 37.9,
    "delta": -5.9,
    "spark": [
     1.0,
@@ -816,7 +818,8 @@
     1.0,
     1.0,
     1.0,
-    3.0
+    3.0,
+    1.0
    ],
    "mostly_automated": false
   },
@@ -896,8 +899,8 @@
    "slug": "storage",
    "title": "storage",
    "engagedSessions": 14.0,
-   "activeUsers": 282.0,
-   "sessions": 286.0,
+   "activeUsers": 285.0,
+   "sessions": 289.0,
    "engagementRate": 0.0,
    "avgEngagementSeconds": 0.9,
    "delta": 16.7,
@@ -964,7 +967,8 @@
     1.0,
     1.0,
     4.0,
-    2.0
+    2.0,
+    3.0
    ],
    "mostly_automated": true
   },
@@ -1178,14 +1182,12 @@
    "slug": "calcofi4r",
    "title": "calcofi4r",
    "engagedSessions": 11.0,
-   "activeUsers": 115.0,
-   "sessions": 116.0,
+   "activeUsers": 120.0,
+   "sessions": 121.0,
    "engagementRate": 0.1,
-   "avgEngagementSeconds": 1.3,
+   "avgEngagementSeconds": 1.2,
    "delta": 120.0,
    "spark": [
-    7.0,
-    1.0,
     3.0,
     6.0,
     1.0,
@@ -1273,7 +1275,9 @@
     7.0,
     3.0,
     5.0,
-    1.0
+    1.0,
+    3.0,
+    2.0
    ],
    "mostly_automated": false
   },
@@ -1378,14 +1382,13 @@
   {
    "slug": "hypoxia-story",
    "title": "Hypoxia Story",
-   "engagedSessions": 10.0,
-   "activeUsers": 17.0,
-   "sessions": 23.0,
-   "engagementRate": 0.4,
-   "avgEngagementSeconds": 20.5,
-   "delta": 100.0,
+   "engagedSessions": 11.0,
+   "activeUsers": 18.0,
+   "sessions": 24.0,
+   "engagementRate": 0.5,
+   "avgEngagementSeconds": 24.2,
+   "delta": 120.0,
    "spark": [
-    1.0,
     1.0,
     1.0,
     1.0,
@@ -1473,6 +1476,7 @@
     1.0,
     2.0,
     3.0,
+    1.0,
     1.0,
     1.0
    ],
@@ -1541,13 +1545,12 @@
    "slug": "calcofi4db",
    "title": "calcofi4db",
    "engagedSessions": 3.0,
-   "activeUsers": 247.0,
-   "sessions": 249.0,
+   "activeUsers": 264.0,
+   "sessions": 266.0,
    "engagementRate": 0.0,
-   "avgEngagementSeconds": 0.3,
+   "avgEngagementSeconds": 0.2,
    "delta": -57.1,
    "spark": [
-    9.0,
     4.0,
     21.0,
     10.0,
@@ -1636,7 +1639,8 @@
     3.0,
     6.0,
     35.0,
-    27.0
+    27.0,
+    17.0
    ],
    "mostly_automated": true
   },
@@ -1741,10 +1745,10 @@
    "slug": "marmam",
    "title": "Marine Mammal App",
    "engagedSessions": 2.0,
-   "activeUsers": 18.0,
-   "sessions": 20.0,
+   "activeUsers": 19.0,
+   "sessions": 21.0,
    "engagementRate": 0.1,
-   "avgEngagementSeconds": 4.8,
+   "avgEngagementSeconds": 4.6,
    "delta": -60.0,
    "spark": [
     1.0,
@@ -1798,6 +1802,7 @@
     1.0,
     2.0,
     2.0,
+    1.0,
     1.0,
     1.0,
     1.0,
