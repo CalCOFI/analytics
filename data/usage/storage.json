@@ -19,11 +19,11 @@
   "viewsPerUser": 1.0
  },
  "delta_28d": {
-  "activeUsers": 1242.9,
-  "sessions": 1091.7,
-  "engagedSessions": 0.0,
-  "avgEngagementSeconds": -91.3,
-  "screenPageViews": 806.2
+  "activeUsers": 1310.0,
+  "sessions": 1200.0,
+  "engagedSessions": 16.7,
+  "avgEngagementSeconds": -91.1,
+  "screenPageViews": 835.5
  },
  "daily": [
   {
@@ -1250,58 +1250,63 @@
    },
    {
     "date": "2026-12-01",
-    "requests": 680.0,
-    "bytes": 337108269.0
+    "requests": 1963.0,
+    "bytes": 1828662096.0
+   },
+   {
+    "date": "2026-12-02",
+    "requests": 1558.0,
+    "bytes": 13575274.0
    }
   ],
   "totals_28d": {
-   "requests": 71786.0,
-   "bytes": 9698186954.0,
+   "requests": 72747.0,
+   "bytes": 10948690875.0,
    "clients": 2053.0,
-   "tool": 31598.0,
-   "browser": 40188.0
+   "tool": 31959.0,
+   "browser": 40788.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
    {
     "path": "/",
-    "n": 50
+    "n": 53
    },
    {
     "path": "/robots.txt",
-    "n": 18
+    "n": 15
    },
    {
-    "path": "/calcofi-db/ducklake/tables/obs/c0d19ae8b873ccdf2a216a6e/",
+    "path": "/.env.local",
     "n": 4
    },
    {
-    "path": "/calcofi-db/ducklake/tables/obs/758266c2d8c4a7a473c272c4/",
+    "path": "/.env.development",
     "n": 4
    },
    {
-    "path": "/calcofi-files-public/netcdf/cce-lter_zoodb/v2026.09.11/",
+    "path": "/.env.production",
     "n": 4
    },
    {
-    "path": "/calcofi-db/ducklake/tables/obs_env/measurement_type=oxygen_umol_kg_1/e64b285d410af59501d64ae3/",
+    "path": "/.git/config",
+    "n": 4
+   },
+   {
+    "path": "/docker-compose.yml",
+    "n": 4
+   },
+   {
+    "path": "/auth.json",
+    "n": 4
+   },
+   {
+    "path": "/calcofi-files-public/archive/2026-02-02_121557/calcofi.org/ctd-cast/download/20-2001RL_CTDFinalQC/csvs-plots/",
     "n": 3
    },
    {
-    "path": "/calcofi-db/ducklake/tables/obs/dataset_key=calcofi_bottle-derived/a20f0185a4d9c9a06a1afe50/",
+    "path": "/.env",
     "n": 3
-   },
-   {
-    "path": "/calcofi-db/ducklake/tables/obs/dataset_key=calcofi_ctd-derived/e12ea42f205ec4d7fdd92343/",
-    "n": 3
-   },
-   {
-    "path": "/calcofi-files-public/netcdf/cce-lter_euphausiids/v2026.08.04/",
-    "n": 3
-   },
-   {
-    "path": "/calcofi-db/ducklake/tables/obs/d97595aa092b00ec38de983e/",
-    "n": 2
    }
   ]
  }

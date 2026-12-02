@@ -1,46 +1,46 @@
 {
  "erddap.calcofi.io": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "top_paths": [
    {
-    "path": "/erddap/tabledap/swfsc_ichthyo.subset",
+    "path": "/erddap/tabledap/calcofi_bottle.csv",
     "n": 128
    },
    {
     "path": "/erddap/tabledap/swfsc_ichthyo.graph",
-    "n": 121
+    "n": 65
    },
    {
-    "path": "/erddap/subscriptions/add.html",
-    "n": 61
+    "path": "/erddap/tabledap/swfsc_ichthyo.subset",
+    "n": 57
    },
    {
     "path": "/erddap/index.html",
-    "n": 53
+    "n": 46
    },
    {
     "path": "/erddap/tabledap/calcofi_phytoplankton.graph",
-    "n": 42
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_phytoplankton.subset",
-    "n": 40
+    "n": 35
    },
    {
     "path": "/erddap/tabledap/swfsc_ichthyo.html",
-    "n": 26
-   },
-   {
-    "path": "/erddap/tabledap/farallon_bird-mammal.html",
-    "n": 26
+    "n": 34
    },
    {
     "path": "/robots.txt",
-    "n": 25
+    "n": 30
    },
    {
-    "path": "/erddap/tabledap/farallon_bird-mammal.graph",
-    "n": 22
+    "path": "/erddap/tabledap/calcofi_ctd-cast_full.csv",
+    "n": 29
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_phytoplankton.subset",
+    "n": 27
+   },
+   {
+    "path": "/erddap/tabledap/farallon_bird-mammal.html",
+    "n": 15
    }
   ]
  },
@@ -107,47 +107,47 @@
   ]
  },
  "storage.calcofi.io": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "top_paths": [
    {
     "path": "/",
-    "n": 50
+    "n": 53
    },
    {
     "path": "/robots.txt",
-    "n": 18
+    "n": 15
    },
    {
-    "path": "/calcofi-db/ducklake/tables/obs/c0d19ae8b873ccdf2a216a6e/",
+    "path": "/.env.local",
     "n": 4
    },
    {
-    "path": "/calcofi-db/ducklake/tables/obs/758266c2d8c4a7a473c272c4/",
+    "path": "/.env.development",
     "n": 4
    },
    {
-    "path": "/calcofi-files-public/netcdf/cce-lter_zoodb/v2026.09.11/",
+    "path": "/.env.production",
     "n": 4
    },
    {
-    "path": "/calcofi-db/ducklake/tables/obs_env/measurement_type=oxygen_umol_kg_1/e64b285d410af59501d64ae3/",
+    "path": "/.git/config",
+    "n": 4
+   },
+   {
+    "path": "/docker-compose.yml",
+    "n": 4
+   },
+   {
+    "path": "/auth.json",
+    "n": 4
+   },
+   {
+    "path": "/calcofi-files-public/archive/2026-02-02_121557/calcofi.org/ctd-cast/download/20-2001RL_CTDFinalQC/csvs-plots/",
     "n": 3
    },
    {
-    "path": "/calcofi-db/ducklake/tables/obs/dataset_key=calcofi_bottle-derived/a20f0185a4d9c9a06a1afe50/",
+    "path": "/.env",
     "n": 3
-   },
-   {
-    "path": "/calcofi-db/ducklake/tables/obs/dataset_key=calcofi_ctd-derived/e12ea42f205ec4d7fdd92343/",
-    "n": 3
-   },
-   {
-    "path": "/calcofi-files-public/netcdf/cce-lter_euphausiids/v2026.08.04/",
-    "n": 3
-   },
-   {
-    "path": "/calcofi-db/ducklake/tables/obs/d97595aa092b00ec38de983e/",
-    "n": 2
    }
   ]
  },

@@ -7,23 +7,23 @@
  "first_day": "2026-07-01",
  "last_day": "20260727",
  "totals_28d": {
-  "activeUsers": 32.0,
-  "newUsers": 27.0,
-  "sessions": 36.0,
-  "engagedSessions": 11.0,
-  "screenPageViews": 37.0,
-  "eventCount": 293.0,
-  "userEngagementDuration": 1131.0,
-  "avgEngagementSeconds": 35.3,
-  "engagedSessionRate": 0.3,
-  "viewsPerUser": 1.2
+  "activeUsers": 34.0,
+  "newUsers": 28.0,
+  "sessions": 37.0,
+  "engagedSessions": 13.0,
+  "screenPageViews": 39.0,
+  "eventCount": 317.0,
+  "userEngagementDuration": 1305.0,
+  "avgEngagementSeconds": 38.4,
+  "engagedSessionRate": 0.4,
+  "viewsPerUser": 1.1
  },
  "delta_28d": {
-  "activeUsers": 0.0,
-  "sessions": -7.7,
-  "engagedSessions": -54.2,
-  "avgEngagementSeconds": -66.0,
-  "screenPageViews": -14.0
+  "activeUsers": 13.3,
+  "sessions": -2.6,
+  "engagedSessions": -40.9,
+  "avgEngagementSeconds": -59.9,
+  "screenPageViews": 0.0
  },
  "daily": [
   {
@@ -497,6 +497,11 @@
    "sessions": 1.0
   },
   {
+   "date": "2026-12-01",
+   "activeUsers": 2.0,
+   "sessions": 2.0
+  },
+  {
    "date": "20260701",
    "activeUsers": 1.0,
    "sessions": 1.0
@@ -662,12 +667,13 @@
   2.43,
   2.29,
   2.29,
-  1.71,
-  1.0,
-  1.43,
-  1.43,
-  1.43,
   1.86,
+  1.14,
+  1.14,
+  1.57,
+  1.57,
+  1.57,
+  2.0,
   2.0,
   2.14,
   2.29,
@@ -681,7 +687,7 @@
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 73.0
+   "activeUsers": 74.0
   },
   {
    "country": "Italy",
@@ -739,6 +745,11 @@
    "activeUsers": 1.0
   },
   {
+   "country": "Denmark",
+   "countryId": "DK",
+   "activeUsers": 1.0
+  },
+  {
    "country": "Ecuador",
    "countryId": "EC",
    "activeUsers": 1.0
@@ -789,7 +800,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "California",
-   "activeUsers": 46.0
+   "activeUsers": 47.0
   },
   {
    "country": "United States",
@@ -864,6 +875,12 @@
    "activeUsers": 1.0
   },
   {
+   "country": "Denmark",
+   "countryId": "DK",
+   "region": "Other",
+   "activeUsers": 1.0
+  },
+  {
    "country": "Ecuador",
    "countryId": "EC",
    "region": "Other",
@@ -933,58 +950,58 @@
  "events": [
   {
    "name": "session_start",
-   "count": 384.0,
-   "users": 82.0
+   "count": 376.0,
+   "users": 81.0
   },
   {
    "name": "page_view",
-   "count": 301.0,
-   "users": 82.0
+   "count": 298.0,
+   "users": 81.0
   },
   {
    "name": "scroll",
-   "count": 252.0,
-   "users": 75.0
+   "count": 249.0,
+   "users": 74.0
   },
   {
    "name": "filter_submit",
-   "count": 246.0,
+   "count": 248.0,
    "users": 30.0
   },
   {
    "name": "map_query_env",
-   "count": 246.0,
+   "count": 248.0,
    "users": 30.0
   },
   {
    "name": "map_query_sp",
-   "count": 246.0,
+   "count": 248.0,
    "users": 30.0
   },
   {
    "name": "user_engagement",
-   "count": 182.0,
-   "users": 40.0
+   "count": 180.0,
+   "users": 39.0
   },
   {
    "name": "start_tour",
-   "count": 120.0,
-   "users": 62.0
-  },
-  {
-   "name": "first_visit",
-   "count": 66.0,
-   "users": 65.0
+   "count": 117.0,
+   "users": 61.0
   },
   {
    "name": "select_tab",
-   "count": 63.0,
-   "users": 15.0
+   "count": 66.0,
+   "users": 16.0
+  },
+  {
+   "name": "first_visit",
+   "count": 65.0,
+   "users": 64.0
   },
   {
    "name": "open_filters",
-   "count": 55.0,
-   "users": 14.0
+   "count": 54.0,
+   "users": 13.0
   },
   {
    "name": "select_agg_unit",
@@ -1689,12 +1706,12 @@
    },
    {
     "date": "2026-12-01",
-    "events": "6",
-    "distinct_sessions": "1",
-    "distinct_clients": "1",
+    "events": "18",
+    "distinct_sessions": "2",
+    "distinct_clients": "2",
     "errors": "0",
-    "p50_ms": "",
-    "p95_ms": ""
+    "p50_ms": "44.2",
+    "p95_ms": "176.1"
    },
    {
     "date": "7/15/2026 ",
@@ -1820,7 +1837,7 @@
    },
    {
     "event": "filter_submit",
-    "n": "197",
+    "n": "200",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "0.0",
@@ -1844,9 +1861,9 @@
    },
    {
     "event": "map_query_env",
-    "n": "196",
+    "n": "199",
     "p50_ms": "24.7",
-    "p95_ms": "75.9",
+    "p95_ms": "75.0",
     "error_rate": "0.0",
     "median_n_rows": ""
    },
@@ -1860,9 +1877,9 @@
    },
    {
     "event": "map_query_sp",
-    "n": "197",
-    "p50_ms": "57.8",
-    "p95_ms": "433.1",
+    "n": "200",
+    "p50_ms": "57.9",
+    "p95_ms": "430.7",
     "error_rate": "0.0",
     "median_n_rows": ""
    },
@@ -1940,7 +1957,7 @@
    },
    {
     "event": "select_tab",
-    "n": "118",
+    "n": "119",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "0.0",
@@ -1956,7 +1973,7 @@
    },
    {
     "event": "session_start",
-    "n": "396",
+    "n": "397",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "0.0",
@@ -1964,7 +1981,7 @@
    },
    {
     "event": "start_tour",
-    "n": "325",
+    "n": "326",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "0.0",
@@ -1983,12 +2000,12 @@
    {
     "param": "env_var",
     "value": "temperature",
-    "n": "423"
+    "n": "425"
    },
    {
     "param": "taxa",
     "value": "Pacific sardine (pilchard) (species: Sardinops sagax)",
-    "n": "264"
+    "n": "268"
    },
    {
     "param": "taxa",
@@ -2016,6 +2033,11 @@
     "n": "14"
    },
    {
+    "param": "env_var",
+    "value": "nitrate",
+    "n": "13"
+   },
+   {
     "param": "taxa",
     "value": "California spiny lobster (species: Panulirus interruptus)",
     "n": "13"
@@ -2039,11 +2061,6 @@
     "param": "env_var",
     "value": "nitrite",
     "n": "10"
-   },
-   {
-    "param": "env_var",
-    "value": "nitrate",
-    "n": "9"
    },
    {
     "param": "taxa",
@@ -2421,7 +2438,7 @@
    },
    {
     "app_version": "fbe0941",
-    "n": "183",
+    "n": "195",
     "first_seen": "2026-11-02",
     "last_seen": "2026-12-01"
    },

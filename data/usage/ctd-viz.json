@@ -7,23 +7,23 @@
  "first_day": "2026-07-27",
  "last_day": "20260727",
  "totals_28d": {
-  "activeUsers": 10.0,
-  "newUsers": 8.0,
-  "sessions": 10.0,
+  "activeUsers": 9.0,
+  "newUsers": 7.0,
+  "sessions": 9.0,
   "engagedSessions": 2.0,
-  "screenPageViews": 10.0,
-  "eventCount": 37.0,
+  "screenPageViews": 9.0,
+  "eventCount": 33.0,
   "userEngagementDuration": 945.0,
-  "avgEngagementSeconds": 94.5,
+  "avgEngagementSeconds": 105.0,
   "engagedSessionRate": 0.2,
   "viewsPerUser": 1.0
  },
  "delta_28d": {
-  "activeUsers": 400.0,
-  "sessions": 400.0,
+  "activeUsers": 200.0,
+  "sessions": 200.0,
   "engagedSessions": 0.0,
-  "avgEngagementSeconds": -80.3,
-  "screenPageViews": 100.0
+  "avgEngagementSeconds": -67.2,
+  "screenPageViews": 50.0
  },
  "daily": [
   {
@@ -236,7 +236,7 @@
   {
    "country": "Italy",
    "countryId": "IT",
-   "activeUsers": 5.0
+   "activeUsers": 6.0
   },
   {
    "country": "Germany",
@@ -266,7 +266,7 @@
    "country": "Italy",
    "countryId": "IT",
    "region": "Other",
-   "activeUsers": 4.0
+   "activeUsers": 5.0
   },
   {
    "country": "Germany",
@@ -296,13 +296,13 @@
  "events": [
   {
    "name": "page_view",
-   "count": 22.0,
-   "users": 14.0
+   "count": 21.0,
+   "users": 13.0
   },
   {
    "name": "scroll",
-   "count": 19.0,
-   "users": 11.0
+   "count": 18.0,
+   "users": 10.0
   },
   {
    "name": "session_start",
@@ -316,8 +316,8 @@
   },
   {
    "name": "user_engagement",
-   "count": 8.0,
-   "users": 5.0
+   "count": 7.0,
+   "users": 4.0
   },
   {
    "name": "click",
