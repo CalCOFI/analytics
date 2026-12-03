@@ -7,23 +7,23 @@
  "first_day": "2026-07-29",
  "last_day": "2026-12-02",
  "totals_28d": {
-  "activeUsers": 84.0,
-  "newUsers": 34.0,
-  "sessions": 122.0,
-  "engagedSessions": 73.0,
-  "screenPageViews": 127.0,
-  "eventCount": 483.0,
-  "userEngagementDuration": 10254.0,
-  "avgEngagementSeconds": 122.1,
+  "activeUsers": 74.0,
+  "newUsers": 28.0,
+  "sessions": 102.0,
+  "engagedSessions": 64.0,
+  "screenPageViews": 111.0,
+  "eventCount": 403.0,
+  "userEngagementDuration": 9477.0,
+  "avgEngagementSeconds": 128.1,
   "engagedSessionRate": 0.6,
   "viewsPerUser": 1.5
  },
  "delta_28d": {
-  "activeUsers": 15.1,
-  "sessions": 24.5,
-  "engagedSessions": 19.7,
-  "avgEngagementSeconds": 27.5,
-  "screenPageViews": 28.3
+  "activeUsers": -8.6,
+  "sessions": -12.1,
+  "engagedSessions": -4.5,
+  "avgEngagementSeconds": 91.5,
+  "screenPageViews": -2.6
  },
  "daily": [
   {
@@ -588,8 +588,8 @@
   },
   {
    "date": "2026-12-02",
-   "activeUsers": 1.0,
-   "sessions": 1.0
+   "activeUsers": 3.0,
+   "sessions": 3.0
   }
  ],
  "daily_mean7": [
@@ -705,7 +705,7 @@
   2.14,
   2.0,
   2.29,
-  1.71
+  2.0
  ],
  "geo_country": [
   {
@@ -771,6 +771,11 @@
   {
    "country": "Dominican Republic",
    "countryId": "DO",
+   "activeUsers": 1.0
+  },
+  {
+   "country": "Germany",
+   "countryId": "DE",
    "activeUsers": 1.0
   },
   {
@@ -898,6 +903,12 @@
    "activeUsers": 1.0
   },
   {
+   "country": "Germany",
+   "countryId": "DE",
+   "region": "Other",
+   "activeUsers": 1.0
+  },
+  {
    "country": "Israel",
    "countryId": "IL",
    "region": "Other",
@@ -926,12 +937,12 @@
   {
    "name": "page_view",
    "count": 379.0,
-   "users": 126.0
+   "users": 125.0
   },
   {
    "name": "scroll",
-   "count": 346.0,
-   "users": 102.0
+   "count": 345.0,
+   "users": 100.0
   },
   {
    "name": "user_engagement",
@@ -940,18 +951,18 @@
   },
   {
    "name": "session_start",
-   "count": 243.0,
-   "users": 109.0
+   "count": 242.0,
+   "users": 108.0
   },
   {
    "name": "click",
-   "count": 139.0,
-   "users": 38.0
+   "count": 138.0,
+   "users": 37.0
   },
   {
    "name": "first_visit",
-   "count": 80.0,
-   "users": 80.0
+   "count": 79.0,
+   "users": 79.0
   },
   {
    "name": "form_start",

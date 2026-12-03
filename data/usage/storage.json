@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-07-29",
- "last_day": "2026-12-01",
+ "last_day": "2026-12-02",
  "totals_28d": {
-  "activeUsers": 285.0,
-  "newUsers": 275.0,
-  "sessions": 289.0,
-  "engagedSessions": 14.0,
-  "screenPageViews": 293.0,
-  "eventCount": 873.0,
-  "userEngagementDuration": 265.0,
-  "avgEngagementSeconds": 0.9,
-  "engagedSessionRate": 0.0,
+  "activeUsers": 201.0,
+  "newUsers": 192.0,
+  "sessions": 205.0,
+  "engagedSessions": 12.0,
+  "screenPageViews": 208.0,
+  "eventCount": 619.0,
+  "userEngagementDuration": 125.0,
+  "avgEngagementSeconds": 0.6,
+  "engagedSessionRate": 0.1,
   "viewsPerUser": 1.0
  },
  "delta_28d": {
-  "activeUsers": 1325.0,
-  "sessions": 1213.6,
-  "engagedSessions": 16.7,
-  "avgEngagementSeconds": -91.1,
-  "screenPageViews": 845.2
+  "activeUsers": 93.3,
+  "sessions": 93.4,
+  "engagedSessions": -7.7,
+  "avgEngagementSeconds": -80.0,
+  "screenPageViews": 79.3
  },
  "daily": [
   {
@@ -345,6 +345,11 @@
    "date": "2026-12-01",
    "activeUsers": 3.0,
    "sessions": 3.0
+  },
+  {
+   "date": "2026-12-02",
+   "activeUsers": 1.0,
+   "sessions": 1.0
   }
  ],
  "daily_mean7": [
@@ -411,6 +416,7 @@
   1.71,
   2.0,
   1.86,
+  2.14,
   2.14
  ],
  "geo_country": [
@@ -593,18 +599,18 @@
  "events": [
   {
    "name": "page_view",
-   "count": 427.0,
-   "users": 314.0
+   "count": 428.0,
+   "users": 315.0
   },
   {
    "name": "session_start",
-   "count": 319.0,
-   "users": 308.0
+   "count": 320.0,
+   "users": 309.0
   },
   {
    "name": "first_visit",
-   "count": 302.0,
-   "users": 302.0
+   "count": 303.0,
+   "users": 303.0
   },
   {
    "name": "user_engagement",
@@ -1261,58 +1267,63 @@
    },
    {
     "date": "2026-12-02",
-    "requests": 1558.0,
-    "bytes": 13575274.0
+    "requests": 2425.0,
+    "bytes": 273957343.0
+   },
+   {
+    "date": "2026-12-03",
+    "requests": 573.0,
+    "bytes": 4412025.0
    }
   ],
   "totals_28d": {
-   "requests": 72747.0,
-   "bytes": 10948690875.0,
+   "requests": 72300.0,
+   "bytes": 11188142076.0,
    "clients": 2053.0,
-   "tool": 31959.0,
-   "browser": 40788.0
+   "tool": 30657.0,
+   "browser": 41643.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
    {
     "path": "/",
-    "n": 53
+    "n": 47
    },
    {
     "path": "/robots.txt",
-    "n": 15
+    "n": 17
    },
    {
-    "path": "/.env.local",
-    "n": 4
+    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
+    "n": 9
    },
    {
-    "path": "/.env.development",
-    "n": 4
-   },
-   {
-    "path": "/.env.production",
-    "n": 4
-   },
-   {
-    "path": "/.git/config",
-    "n": 4
-   },
-   {
-    "path": "/docker-compose.yml",
-    "n": 4
-   },
-   {
-    "path": "/auth.json",
-    "n": 4
-   },
-   {
-    "path": "/calcofi-files-public/archive/2026-02-02_121557/calcofi.org/ctd-cast/download/20-2001RL_CTDFinalQC/csvs-plots/",
+    "path": "/calcofi-files-public/archive/2026-06-08_170035/calcofi/ctd-cast/download/20-2307SR_CTDPrelim/",
     "n": 3
    },
    {
-    "path": "/.env",
+    "path": "/calcofi-files-public/archive/2026-06-08_170035/calcofi/ctd-cast/download/20-1411NH_CTDFinalQC/",
     "n": 3
+   },
+   {
+    "path": "/calcofi-files-public/archive/2026-06-08_170035/calcofi/ctd-cast/download/20-2307SR_CTDPrelim/csvs-plots/S+D/",
+    "n": 3
+   },
+   {
+    "path": "/calcofi-files-public/archive/2026-06-08_170035/calcofi/ctd-cast/download/20-1101NH_CTDFinalQC/",
+    "n": 2
+   },
+   {
+    "path": "/calcofi-files-public/archive/2026-06-08_170035/calcofi/ctd-cast/download/20-1210NH_CTDFinalQC/",
+    "n": 2
+   },
+   {
+    "path": "/calcofi-db/erddap/calcofi_zooplankton/",
+    "n": 2
+   },
+   {
+    "path": "/calcofi-files-public/measurement-media/keys/oxygen_btl_ml_l/",
+    "n": 2
    }
   ]
  }

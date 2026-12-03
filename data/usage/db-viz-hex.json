@@ -7,23 +7,23 @@
  "first_day": "2026-07-01",
  "last_day": "20260727",
  "totals_28d": {
-  "activeUsers": 34.0,
-  "newUsers": 28.0,
-  "sessions": 37.0,
-  "engagedSessions": 13.0,
-  "screenPageViews": 39.0,
-  "eventCount": 317.0,
-  "userEngagementDuration": 1305.0,
-  "avgEngagementSeconds": 38.4,
+  "activeUsers": 29.0,
+  "newUsers": 23.0,
+  "sessions": 33.0,
+  "engagedSessions": 14.0,
+  "screenPageViews": 35.0,
+  "eventCount": 305.0,
+  "userEngagementDuration": 1652.0,
+  "avgEngagementSeconds": 57.0,
   "engagedSessionRate": 0.4,
-  "viewsPerUser": 1.1
+  "viewsPerUser": 1.2
  },
  "delta_28d": {
-  "activeUsers": 13.3,
-  "sessions": -2.6,
-  "engagedSessions": -40.9,
-  "avgEngagementSeconds": -59.9,
-  "screenPageViews": 0.0
+  "activeUsers": -14.7,
+  "sessions": -21.4,
+  "engagedSessions": -30.0,
+  "avgEngagementSeconds": -30.6,
+  "screenPageViews": -10.3
  },
  "daily": [
   {
@@ -502,6 +502,11 @@
    "sessions": 2.0
   },
   {
+   "date": "2026-12-02",
+   "activeUsers": 1.0,
+   "sessions": 2.0
+  },
+  {
    "date": "20260701",
    "activeUsers": 1.0,
    "sessions": 1.0
@@ -670,10 +675,11 @@
   1.86,
   1.14,
   1.14,
+  1.14,
   1.57,
   1.57,
   1.57,
-  2.0,
+  1.86,
   2.0,
   2.14,
   2.29,
@@ -687,7 +693,7 @@
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 74.0
+   "activeUsers": 75.0
   },
   {
    "country": "Italy",
@@ -800,7 +806,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "California",
-   "activeUsers": 47.0
+   "activeUsers": 48.0
   },
   {
    "country": "United States",
@@ -950,58 +956,58 @@
  "events": [
   {
    "name": "session_start",
-   "count": 376.0,
+   "count": 368.0,
    "users": 81.0
   },
   {
    "name": "page_view",
-   "count": 298.0,
+   "count": 295.0,
    "users": 81.0
   },
   {
-   "name": "scroll",
-   "count": 249.0,
-   "users": 74.0
-  },
-  {
    "name": "filter_submit",
-   "count": 248.0,
-   "users": 30.0
+   "count": 246.0,
+   "users": 31.0
   },
   {
    "name": "map_query_env",
-   "count": 248.0,
-   "users": 30.0
+   "count": 246.0,
+   "users": 31.0
   },
   {
    "name": "map_query_sp",
-   "count": 248.0,
-   "users": 30.0
+   "count": 246.0,
+   "users": 31.0
+  },
+  {
+   "name": "scroll",
+   "count": 245.0,
+   "users": 74.0
   },
   {
    "name": "user_engagement",
-   "count": 180.0,
-   "users": 39.0
+   "count": 177.0,
+   "users": 38.0
   },
   {
    "name": "start_tour",
-   "count": 117.0,
+   "count": 116.0,
    "users": 61.0
   },
   {
    "name": "select_tab",
-   "count": 66.0,
-   "users": 16.0
+   "count": 67.0,
+   "users": 17.0
   },
   {
    "name": "first_visit",
-   "count": 65.0,
-   "users": 64.0
+   "count": 66.0,
+   "users": 65.0
   },
   {
    "name": "open_filters",
-   "count": 54.0,
-   "users": 13.0
+   "count": 55.0,
+   "users": 14.0
   },
   {
    "name": "select_agg_unit",
@@ -1714,6 +1720,15 @@
     "p95_ms": "176.1"
    },
    {
+    "date": "2026-12-02",
+    "events": "22",
+    "distinct_sessions": "2",
+    "distinct_clients": "2",
+    "errors": "0",
+    "p50_ms": "44.2",
+    "p95_ms": "125.8"
+   },
+   {
     "date": "7/15/2026 ",
     "events": "24",
     "distinct_sessions": "0",
@@ -1837,7 +1852,7 @@
    },
    {
     "event": "filter_submit",
-    "n": "200",
+    "n": "205",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "0.0",
@@ -1861,9 +1876,9 @@
    },
    {
     "event": "map_query_env",
-    "n": "199",
+    "n": "204",
     "p50_ms": "24.7",
-    "p95_ms": "75.0",
+    "p95_ms": "74.7",
     "error_rate": "0.0",
     "median_n_rows": ""
    },
@@ -1877,9 +1892,9 @@
    },
    {
     "event": "map_query_sp",
-    "n": "200",
-    "p50_ms": "57.9",
-    "p95_ms": "430.7",
+    "n": "205",
+    "p50_ms": "59.1",
+    "p95_ms": "426.7",
     "error_rate": "0.0",
     "median_n_rows": ""
    },
@@ -1909,7 +1924,7 @@
    },
    {
     "event": "open_filters",
-    "n": "72",
+    "n": "73",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "0.0",
@@ -1918,6 +1933,14 @@
    {
     "event": "open_layers",
     "n": "24",
+    "p50_ms": "",
+    "p95_ms": "",
+    "error_rate": "0.0",
+    "median_n_rows": ""
+   },
+   {
+    "event": "open_spatial",
+    "n": "1",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "0.0",
@@ -1957,7 +1980,7 @@
    },
    {
     "event": "select_tab",
-    "n": "119",
+    "n": "120",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "0.0",
@@ -1973,7 +1996,7 @@
    },
    {
     "event": "session_start",
-    "n": "397",
+    "n": "399",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "0.0",
@@ -1981,7 +2004,7 @@
    },
    {
     "event": "start_tour",
-    "n": "326",
+    "n": "328",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "0.0",
@@ -2000,17 +2023,22 @@
    {
     "param": "env_var",
     "value": "temperature",
-    "n": "425"
+    "n": "435"
    },
    {
     "param": "taxa",
     "value": "Pacific sardine (pilchard) (species: Sardinops sagax)",
-    "n": "268"
+    "n": "270"
    },
    {
     "param": "taxa",
     "value": "Northern anchovy (species: Engraulis mordax)",
-    "n": "21"
+    "n": "23"
+   },
+   {
+    "param": "taxa",
+    "value": "Dungeness crab (species: Metacarcinus magister)",
+    "n": "16"
    },
    {
     "param": "taxa",
@@ -2025,11 +2053,6 @@
    {
     "param": "taxa",
     "value": "AMPHIPODA HYPERIIDEA (suborder: Hyperiidea)",
-    "n": "14"
-   },
-   {
-    "param": "taxa",
-    "value": "Dungeness crab (species: Metacarcinus magister)",
     "n": "14"
    },
    {
@@ -2079,6 +2102,16 @@
    },
    {
     "param": "taxa",
+    "value": "(species: Euphausia brevis)",
+    "n": "7"
+   },
+   {
+    "param": "taxa",
+    "value": "Humpback Whale (species: Megaptera novaeangliae)",
+    "n": "7"
+   },
+   {
+    "param": "taxa",
     "value": "(genus: Algirosphaera)",
     "n": "6"
    },
@@ -2090,16 +2123,6 @@
    {
     "param": "taxa",
     "value": "(genus: Scomber)",
-    "n": "5"
-   },
-   {
-    "param": "taxa",
-    "value": "(species: Euphausia brevis)",
-    "n": "5"
-   },
-   {
-    "param": "taxa",
-    "value": "Humpback Whale (species: Megaptera novaeangliae)",
     "n": "5"
    },
    {
@@ -2438,9 +2461,9 @@
    },
    {
     "app_version": "fbe0941",
-    "n": "195",
+    "n": "217",
     "first_seen": "2026-11-02",
-    "last_seen": "2026-12-01"
+    "last_seen": "2026-12-02"
    },
    {
     "app_version": "latest",
