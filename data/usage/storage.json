@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-07-29",
- "last_day": "2026-12-02",
+ "last_day": "2026-12-03",
  "totals_28d": {
-  "activeUsers": 201.0,
-  "newUsers": 192.0,
-  "sessions": 205.0,
+  "activeUsers": 203.0,
+  "newUsers": 194.0,
+  "sessions": 207.0,
   "engagedSessions": 12.0,
-  "screenPageViews": 208.0,
-  "eventCount": 619.0,
+  "screenPageViews": 210.0,
+  "eventCount": 625.0,
   "userEngagementDuration": 125.0,
   "avgEngagementSeconds": 0.6,
   "engagedSessionRate": 0.1,
   "viewsPerUser": 1.0
  },
  "delta_28d": {
-  "activeUsers": 93.3,
-  "sessions": 93.4,
+  "activeUsers": 95.2,
+  "sessions": 95.3,
   "engagedSessions": -7.7,
   "avgEngagementSeconds": -80.0,
-  "screenPageViews": 79.3
+  "screenPageViews": 81.0
  },
  "daily": [
   {
@@ -350,6 +350,11 @@
    "date": "2026-12-02",
    "activeUsers": 1.0,
    "sessions": 1.0
+  },
+  {
+   "date": "2026-12-03",
+   "activeUsers": 2.0,
+   "sessions": 2.0
   }
  ],
  "daily_mean7": [
@@ -417,7 +422,8 @@
   2.0,
   1.86,
   2.14,
-  2.14
+  2.14,
+  2.0
  ],
  "geo_country": [
   {
@@ -438,7 +444,7 @@
   {
    "country": "China",
    "countryId": "CN",
-   "activeUsers": 5.0
+   "activeUsers": 6.0
   },
   {
    "country": "United Kingdom",
@@ -524,6 +530,12 @@
    "activeUsers": 4.0
   },
   {
+   "country": "China",
+   "countryId": "CN",
+   "region": "",
+   "activeUsers": 2.0
+  },
+  {
    "country": "United Kingdom",
    "countryId": "GB",
    "region": "Other",
@@ -533,12 +545,6 @@
    "country": "Belgium",
    "countryId": "BE",
    "region": "Other",
-   "activeUsers": 1.0
-  },
-  {
-   "country": "China",
-   "countryId": "CN",
-   "region": "",
    "activeUsers": 1.0
   },
   {
@@ -599,18 +605,18 @@
  "events": [
   {
    "name": "page_view",
-   "count": 428.0,
-   "users": 315.0
+   "count": 430.0,
+   "users": 317.0
   },
   {
    "name": "session_start",
-   "count": 320.0,
-   "users": 309.0
+   "count": 322.0,
+   "users": 311.0
   },
   {
    "name": "first_visit",
-   "count": 303.0,
-   "users": 303.0
+   "count": 305.0,
+   "users": 305.0
   },
   {
    "name": "user_engagement",

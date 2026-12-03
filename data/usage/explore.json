@@ -5,14 +5,14 @@
  "property": "apps",
  "has_data": true,
  "first_day": "2026-08-28",
- "last_day": "2026-12-02",
+ "last_day": "2026-12-03",
  "totals_28d": {
   "activeUsers": 3157.0,
   "newUsers": 3049.0,
-  "sessions": 3305.0,
+  "sessions": 3306.0,
   "engagedSessions": 716.0,
   "screenPageViews": 8724.0,
-  "eventCount": 16894.0,
+  "eventCount": 16896.0,
   "userEngagementDuration": 80375.0,
   "avgEngagementSeconds": 25.5,
   "engagedSessionRate": 0.2,
@@ -20,7 +20,7 @@
  },
  "delta_28d": {
   "activeUsers": 103.9,
-  "sessions": 104.1,
+  "sessions": 104.2,
   "engagedSessions": 85.5,
   "avgEngagementSeconds": 32.1,
   "screenPageViews": 99.0
@@ -480,6 +480,11 @@
    "date": "2026-12-02",
    "activeUsers": 5.0,
    "sessions": 6.0
+  },
+  {
+   "date": "2026-12-03",
+   "activeUsers": 0.0,
+   "sessions": 1.0
   }
  ],
  "daily_mean7": [
@@ -573,7 +578,8 @@
   10.14,
   11.57,
   11.29,
-  11.14
+  11.14,
+  10.86
  ],
  "geo_country": [
   {
@@ -1925,7 +1931,7 @@
   },
   {
    "name": "session_start",
-   "count": 5138.0,
+   "count": 5139.0,
    "users": 4629.0
   },
   {
@@ -1940,7 +1946,7 @@
   },
   {
    "name": "user_engagement",
-   "count": 891.0,
+   "count": 892.0,
    "users": 161.0
   },
   {

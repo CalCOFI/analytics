@@ -7,22 +7,22 @@
  "first_day": "2026-05-07",
  "last_day": "20260713",
  "totals_28d": {
-  "activeUsers": 3.0,
+  "activeUsers": 4.0,
   "newUsers": 2.0,
-  "sessions": 3.0,
+  "sessions": 4.0,
   "engagedSessions": 3.0,
   "screenPageViews": 17.0,
-  "eventCount": 26.0,
-  "userEngagementDuration": 130.0,
-  "avgEngagementSeconds": 43.3,
-  "engagedSessionRate": 1.0,
-  "viewsPerUser": 5.7
+  "eventCount": 27.0,
+  "userEngagementDuration": 211.0,
+  "avgEngagementSeconds": 52.8,
+  "engagedSessionRate": 0.8,
+  "viewsPerUser": 4.2
  },
  "delta_28d": {
-  "activeUsers": -40.0,
-  "sessions": -40.0,
+  "activeUsers": -20.0,
+  "sessions": -20.0,
   "engagedSessions": -40.0,
-  "avgEngagementSeconds": 170.6,
+  "avgEngagementSeconds": 230.0,
   "screenPageViews": 21.4
  },
  "daily": [
@@ -92,6 +92,11 @@
    "sessions": 1.0
   },
   {
+   "date": "2026-12-03",
+   "activeUsers": 1.0,
+   "sessions": 1.0
+  },
+  {
    "date": "20260507",
    "activeUsers": 1.0,
    "sessions": 2.0
@@ -134,6 +139,7 @@
   1.43,
   1.43,
   1.43,
+  1.0,
   1.0,
   1.0
  ],
@@ -214,8 +220,8 @@
   },
   {
    "name": "user_engagement",
-   "count": 4.0,
-   "users": 1.0
+   "count": 5.0,
+   "users": 2.0
   },
   {
    "name": "click",
