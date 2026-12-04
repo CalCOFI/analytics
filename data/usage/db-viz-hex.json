@@ -7,23 +7,23 @@
  "first_day": "2026-07-01",
  "last_day": "20260727",
  "totals_28d": {
-  "activeUsers": 31.0,
-  "newUsers": 25.0,
-  "sessions": 35.0,
-  "engagedSessions": 15.0,
-  "screenPageViews": 37.0,
-  "eventCount": 317.0,
-  "userEngagementDuration": 1658.0,
-  "avgEngagementSeconds": 53.5,
+  "activeUsers": 29.0,
+  "newUsers": 22.0,
+  "sessions": 33.0,
+  "engagedSessions": 13.0,
+  "screenPageViews": 35.0,
+  "eventCount": 255.0,
+  "userEngagementDuration": 1310.0,
+  "avgEngagementSeconds": 45.2,
   "engagedSessionRate": 0.4,
   "viewsPerUser": 1.2
  },
  "delta_28d": {
-  "activeUsers": -8.8,
-  "sessions": -16.7,
-  "engagedSessions": -25.0,
-  "avgEngagementSeconds": -34.8,
-  "screenPageViews": -5.1
+  "activeUsers": -19.4,
+  "sessions": -25.0,
+  "engagedSessions": -40.9,
+  "avgEngagementSeconds": -42.9,
+  "screenPageViews": -12.5
  },
  "daily": [
   {
@@ -508,8 +508,8 @@
   },
   {
    "date": "2026-12-03",
-   "activeUsers": 2.0,
-   "sessions": 2.0
+   "activeUsers": 3.0,
+   "sessions": 3.0
   },
   {
    "date": "20260701",
@@ -679,13 +679,13 @@
   2.29,
   1.86,
   1.14,
-  1.29,
-  1.29,
-  1.29,
+  1.43,
+  1.43,
+  1.43,
+  1.86,
+  1.86,
   1.71,
-  1.71,
-  1.57,
-  2.0,
+  2.14,
   2.0,
   2.14,
   2.29,
@@ -962,48 +962,48 @@
  "events": [
   {
    "name": "session_start",
-   "count": 372.0,
-   "users": 83.0
+   "count": 366.0,
+   "users": 82.0
   },
   {
    "name": "page_view",
-   "count": 297.0,
-   "users": 83.0
+   "count": 294.0,
+   "users": 82.0
   },
   {
    "name": "scroll",
-   "count": 247.0,
-   "users": 76.0
+   "count": 244.0,
+   "users": 75.0
   },
   {
    "name": "filter_submit",
-   "count": 246.0,
-   "users": 31.0
+   "count": 242.0,
+   "users": 30.0
   },
   {
    "name": "map_query_env",
-   "count": 246.0,
-   "users": 31.0
+   "count": 242.0,
+   "users": 30.0
   },
   {
    "name": "map_query_sp",
-   "count": 246.0,
-   "users": 31.0
+   "count": 242.0,
+   "users": 30.0
   },
   {
    "name": "user_engagement",
-   "count": 177.0,
+   "count": 174.0,
    "users": 39.0
   },
   {
    "name": "start_tour",
-   "count": 118.0,
-   "users": 63.0
+   "count": 115.0,
+   "users": 62.0
   },
   {
    "name": "first_visit",
-   "count": 68.0,
-   "users": 67.0
+   "count": 67.0,
+   "users": 66.0
   },
   {
    "name": "select_tab",
@@ -1012,8 +1012,8 @@
   },
   {
    "name": "open_filters",
-   "count": 55.0,
-   "users": 14.0
+   "count": 52.0,
+   "users": 13.0
   },
   {
    "name": "select_agg_unit",
@@ -1744,6 +1744,15 @@
     "p95_ms": ""
    },
    {
+    "date": "2026-12-04",
+    "events": "2",
+    "distinct_sessions": "1",
+    "distinct_clients": "1",
+    "errors": "0",
+    "p50_ms": "",
+    "p95_ms": ""
+   },
+   {
     "date": "7/15/2026 ",
     "events": "24",
     "distinct_sessions": "0",
@@ -2011,7 +2020,7 @@
    },
    {
     "event": "session_start",
-    "n": "400",
+    "n": "401",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "0.0",
@@ -2019,7 +2028,7 @@
    },
    {
     "event": "start_tour",
-    "n": "329",
+    "n": "330",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "0.0",
@@ -2476,9 +2485,9 @@
    },
    {
     "app_version": "fbe0941",
-    "n": "219",
+    "n": "221",
     "first_seen": "2026-11-02",
-    "last_seen": "2026-12-03"
+    "last_seen": "2026-12-04"
    },
    {
     "app_version": "latest",

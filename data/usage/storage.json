@@ -7,23 +7,23 @@
  "first_day": "2026-07-29",
  "last_day": "2026-12-03",
  "totals_28d": {
-  "activeUsers": 203.0,
-  "newUsers": 194.0,
-  "sessions": 207.0,
+  "activeUsers": 196.0,
+  "newUsers": 187.0,
+  "sessions": 200.0,
   "engagedSessions": 12.0,
-  "screenPageViews": 210.0,
-  "eventCount": 625.0,
+  "screenPageViews": 203.0,
+  "eventCount": 603.0,
   "userEngagementDuration": 125.0,
   "avgEngagementSeconds": 0.6,
   "engagedSessionRate": 0.1,
   "viewsPerUser": 1.0
  },
  "delta_28d": {
-  "activeUsers": 95.2,
-  "sessions": 95.3,
+  "activeUsers": 76.6,
+  "sessions": 77.0,
   "engagedSessions": -7.7,
-  "avgEngagementSeconds": -80.0,
-  "screenPageViews": 81.0
+  "avgEngagementSeconds": -78.6,
+  "screenPageViews": 65.0
  },
  "daily": [
   {
@@ -439,7 +439,7 @@
   {
    "country": "Singapore",
    "countryId": "SG",
-   "activeUsers": 6.0
+   "activeUsers": 7.0
   },
   {
    "country": "China",
@@ -521,7 +521,7 @@
    "country": "Singapore",
    "countryId": "SG",
    "region": "Other",
-   "activeUsers": 5.0
+   "activeUsers": 6.0
   },
   {
    "country": "China",
@@ -1278,16 +1278,21 @@
    },
    {
     "date": "2026-12-03",
-    "requests": 573.0,
-    "bytes": 4412025.0
+    "requests": 1535.0,
+    "bytes": 205949146.0
+   },
+   {
+    "date": "2026-12-04",
+    "requests": 835.0,
+    "bytes": 23128419.0
    }
   ],
   "totals_28d": {
-   "requests": 72300.0,
-   "bytes": 11188142076.0,
+   "requests": 71975.0,
+   "bytes": 11152487717.0,
    "clients": 2053.0,
-   "tool": 30657.0,
-   "browser": 41643.0
+   "tool": 30265.0,
+   "browser": 41710.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
@@ -1297,38 +1302,38 @@
    },
    {
     "path": "/robots.txt",
-    "n": 17
+    "n": 18
    },
    {
     "path": "/calcofi-db/ducklake/releases/RELEASES.html",
-    "n": 9
+    "n": 4
    },
    {
-    "path": "/calcofi-files-public/archive/2026-06-08_170035/calcofi/ctd-cast/download/20-2307SR_CTDPrelim/",
+    "path": "/index.php",
+    "n": 4
+   },
+   {
+    "path": "/calcofi-db/ducklake-staging/tables/climatology/measurement_type=sigma_theta/20fb57ef76a5a9c0ea9ad45e/",
     "n": 3
    },
    {
-    "path": "/calcofi-files-public/archive/2026-06-08_170035/calcofi/ctd-cast/download/20-1411NH_CTDFinalQC/",
+    "path": "/calcofi-files-public/archive/2026-06-08_170035/_spatial/BOEM_WindPlanningAreas/README.md",
     "n": 3
    },
    {
-    "path": "/calcofi-files-public/archive/2026-06-08_170035/calcofi/ctd-cast/download/20-2307SR_CTDPrelim/csvs-plots/S+D/",
+    "path": "/favicon.ico",
     "n": 3
    },
    {
-    "path": "/calcofi-files-public/archive/2026-06-08_170035/calcofi/ctd-cast/download/20-1101NH_CTDFinalQC/",
+    "path": "/calcofi-files-public/archive/cce-lter/zooscan",
     "n": 2
    },
    {
-    "path": "/calcofi-files-public/archive/2026-06-08_170035/calcofi/ctd-cast/download/20-1210NH_CTDFinalQC/",
+    "path": "/calcofi-db/ducklake-staging/releases/v2026.09.05/parquet/",
     "n": 2
    },
    {
-    "path": "/calcofi-db/erddap/calcofi_zooplankton/",
-    "n": 2
-   },
-   {
-    "path": "/calcofi-files-public/measurement-media/keys/oxygen_btl_ml_l/",
+    "path": "/calcofi-files-public/archive/2026-02-02_121557/calcofi.org/ctd-cast/download/20-0307NH_CTDFinalQC/csvs-plots/",
     "n": 2
    }
   ]

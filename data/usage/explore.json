@@ -7,23 +7,23 @@
  "first_day": "2026-08-28",
  "last_day": "2026-12-03",
  "totals_28d": {
-  "activeUsers": 3157.0,
-  "newUsers": 3049.0,
-  "sessions": 3306.0,
-  "engagedSessions": 716.0,
-  "screenPageViews": 8724.0,
-  "eventCount": 16896.0,
-  "userEngagementDuration": 80375.0,
-  "avgEngagementSeconds": 25.5,
-  "engagedSessionRate": 0.2,
-  "viewsPerUser": 2.8
+  "activeUsers": 1491.0,
+  "newUsers": 1390.0,
+  "sessions": 1628.0,
+  "engagedSessions": 437.0,
+  "screenPageViews": 6762.0,
+  "eventCount": 11286.0,
+  "userEngagementDuration": 79266.0,
+  "avgEngagementSeconds": 53.2,
+  "engagedSessionRate": 0.3,
+  "viewsPerUser": 4.5
  },
  "delta_28d": {
-  "activeUsers": 103.9,
-  "sessions": 104.2,
-  "engagedSessions": 85.5,
-  "avgEngagementSeconds": 32.1,
-  "screenPageViews": 99.0
+  "activeUsers": -53.6,
+  "sessions": -50.5,
+  "engagedSessions": -33.7,
+  "avgEngagementSeconds": 460.0,
+  "screenPageViews": 7.4
  },
  "daily": [
   {
@@ -483,8 +483,8 @@
   },
   {
    "date": "2026-12-03",
-   "activeUsers": 0.0,
-   "sessions": 1.0
+   "activeUsers": 4.0,
+   "sessions": 7.0
   }
  ],
  "daily_mean7": [
@@ -579,7 +579,7 @@
   11.57,
   11.29,
   11.14,
-  10.86
+  11.43
  ],
  "geo_country": [
   {
@@ -590,7 +590,7 @@
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 353.0
+   "activeUsers": 354.0
   },
   {
    "country": "Brazil",
@@ -1014,7 +1014,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "California",
-   "activeUsers": 169.0
+   "activeUsers": 170.0
   },
   {
    "country": "Brazil",
@@ -1926,38 +1926,38 @@
  "events": [
   {
    "name": "page_view",
-   "count": 16067.0,
-   "users": 4642.0
+   "count": 16130.0,
+   "users": 4643.0
   },
   {
    "name": "session_start",
    "count": 5139.0,
-   "users": 4629.0
+   "users": 4630.0
   },
   {
    "name": "first_visit",
-   "count": 4608.0,
-   "users": 4604.0
+   "count": 4609.0,
+   "users": 4605.0
   },
   {
    "name": "scroll",
-   "count": 1951.0,
-   "users": 1007.0
+   "count": 1939.0,
+   "users": 1008.0
   },
   {
    "name": "user_engagement",
-   "count": 892.0,
+   "count": 884.0,
    "users": 161.0
   },
   {
    "name": "export",
-   "count": 119.0,
+   "count": 120.0,
    "users": 23.0
   },
   {
    "name": "cite_ack",
-   "count": 83.0,
-   "users": 78.0
+   "count": 82.0,
+   "users": 77.0
   },
   {
    "name": "view_search_results",
