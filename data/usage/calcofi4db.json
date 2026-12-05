@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-05-07",
- "last_day": "2026-12-03",
+ "last_day": "2026-12-04",
  "totals_28d": {
-  "activeUsers": 256.0,
-  "newUsers": 255.0,
-  "sessions": 257.0,
+  "activeUsers": 249.0,
+  "newUsers": 248.0,
+  "sessions": 249.0,
   "engagedSessions": 4.0,
-  "screenPageViews": 261.0,
-  "eventCount": 785.0,
+  "screenPageViews": 253.0,
+  "eventCount": 762.0,
   "userEngagementDuration": 89.0,
-  "avgEngagementSeconds": 0.3,
+  "avgEngagementSeconds": 0.4,
   "engagedSessionRate": 0.0,
   "viewsPerUser": 1.0
  },
  "delta_28d": {
-  "activeUsers": -40.3,
-  "sessions": -41.3,
+  "activeUsers": -43.5,
+  "sessions": -44.8,
   "engagedSessions": -42.9,
-  "avgEngagementSeconds": -40.0,
-  "screenPageViews": -40.4
+  "avgEngagementSeconds": -20.0,
+  "screenPageViews": -43.9
  },
  "daily": [
   {
@@ -805,6 +805,11 @@
    "date": "2026-12-03",
    "activeUsers": 21.0,
    "sessions": 21.0
+  },
+  {
+   "date": "2026-12-04",
+   "activeUsers": 8.0,
+   "sessions": 8.0
   }
  ],
  "daily_mean7": [
@@ -963,13 +968,14 @@
   13.86,
   14.86,
   14.86,
-  16.57
+  16.57,
+  17.29
  ],
  "geo_country": [
   {
    "country": "Singapore",
    "countryId": "SG",
-   "activeUsers": 1548.0
+   "activeUsers": 1555.0
   },
   {
    "country": "United States",
@@ -979,7 +985,7 @@
   {
    "country": "China",
    "countryId": "CN",
-   "activeUsers": 19.0
+   "activeUsers": 20.0
   },
   {
    "country": "Brazil",
@@ -1207,19 +1213,13 @@
    "country": "Singapore",
    "countryId": "SG",
    "region": "(not set)",
-   "activeUsers": 1526.0
-  },
-  {
-   "country": "Singapore",
-   "countryId": "SG",
-   "region": "",
-   "activeUsers": 21.0
+   "activeUsers": 1547.0
   },
   {
    "country": "China",
    "countryId": "CN",
    "region": "Other",
-   "activeUsers": 18.0
+   "activeUsers": 19.0
   },
   {
    "country": "Brazil",
@@ -1262,6 +1262,12 @@
    "countryId": "US",
    "region": "Virginia",
    "activeUsers": 10.0
+  },
+  {
+   "country": "Singapore",
+   "countryId": "SG",
+   "region": "",
+   "activeUsers": 7.0
   },
   {
    "country": "Chile",
@@ -1555,18 +1561,18 @@
  "events": [
   {
    "name": "page_view",
-   "count": 1506.0,
-   "users": 1485.0
+   "count": 1511.0,
+   "users": 1490.0
   },
   {
    "name": "session_start",
-   "count": 1492.0,
-   "users": 1482.0
+   "count": 1497.0,
+   "users": 1487.0
   },
   {
    "name": "first_visit",
-   "count": 1480.0,
-   "users": 1480.0
+   "count": 1485.0,
+   "users": 1485.0
   },
   {
    "name": "scroll",

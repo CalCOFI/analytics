@@ -7,23 +7,23 @@
  "first_day": "2026-07-30",
  "last_day": "2026-12-04",
  "totals_28d": {
-  "activeUsers": 3542.0,
-  "newUsers": 3526.0,
-  "sessions": 3545.0,
-  "engagedSessions": 102.0,
-  "screenPageViews": 3555.0,
-  "eventCount": 11085.0,
-  "userEngagementDuration": 666.0,
+  "activeUsers": 3492.0,
+  "newUsers": 3475.0,
+  "sessions": 3496.0,
+  "engagedSessions": 103.0,
+  "screenPageViews": 3506.0,
+  "eventCount": 10937.0,
+  "userEngagementDuration": 682.0,
   "avgEngagementSeconds": 0.2,
   "engagedSessionRate": 0.0,
   "viewsPerUser": 1.0
  },
  "delta_28d": {
-  "activeUsers": -38.4,
-  "sessions": -38.4,
-  "engagedSessions": -70.7,
+  "activeUsers": -39.8,
+  "sessions": -39.8,
+  "engagedSessions": -70.4,
   "avgEngagementSeconds": -50.0,
-  "screenPageViews": -40.9
+  "screenPageViews": -42.2
  },
  "daily": [
   {
@@ -518,8 +518,8 @@
   },
   {
    "date": "2026-12-04",
-   "activeUsers": 2.0,
-   "sessions": 2.0
+   "activeUsers": 7.0,
+   "sessions": 8.0
   }
  ],
  "daily_mean7": [
@@ -621,13 +621,13 @@
   2.57,
   2.43,
   2.29,
-  2.0
+  2.71
  ],
  "geo_country": [
   {
    "country": "Singapore",
    "countryId": "SG",
-   "activeUsers": 8601.0
+   "activeUsers": 8600.0
   },
   {
    "country": "China",
@@ -637,7 +637,7 @@
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 257.0
+   "activeUsers": 261.0
   },
   {
    "country": "Brazil",
@@ -745,6 +745,11 @@
    "activeUsers": 3.0
   },
   {
+   "country": "Nepal",
+   "countryId": "NP",
+   "activeUsers": 3.0
+  },
+  {
    "country": "France",
    "countryId": "FR",
    "activeUsers": 2.0
@@ -757,11 +762,6 @@
   {
    "country": "Israel",
    "countryId": "IL",
-   "activeUsers": 2.0
-  },
-  {
-   "country": "Nepal",
-   "countryId": "NP",
    "activeUsers": 2.0
   },
   {
@@ -870,7 +870,7 @@
    "country": "Singapore",
    "countryId": "SG",
    "region": "(not set)",
-   "activeUsers": 8592.0
+   "activeUsers": 8593.0
   },
   {
    "country": "China",
@@ -888,13 +888,13 @@
    "country": "United States",
    "countryId": "US",
    "region": "Virginia",
-   "activeUsers": 103.0
+   "activeUsers": 104.0
   },
   {
    "country": "United States",
    "countryId": "US",
    "region": "Other",
-   "activeUsers": 86.0
+   "activeUsers": 88.0
   },
   {
    "country": "China",
@@ -918,7 +918,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "New York",
-   "activeUsers": 14.0
+   "activeUsers": 15.0
   },
   {
    "country": "Brazil",
@@ -1053,12 +1053,6 @@
    "activeUsers": 3.0
   },
   {
-   "country": "Singapore",
-   "countryId": "SG",
-   "region": "",
-   "activeUsers": 3.0
-  },
-  {
    "country": "T\u00fcrkiye",
    "countryId": "TR",
    "region": "Other",
@@ -1179,6 +1173,12 @@
    "activeUsers": 1.0
   },
   {
+   "country": "Nepal",
+   "countryId": "NP",
+   "region": "",
+   "activeUsers": 1.0
+  },
+  {
    "country": "New Zealand",
    "countryId": "NZ",
    "region": "Other",
@@ -1194,6 +1194,12 @@
    "country": "Qatar",
    "countryId": "QA",
    "region": "Other",
+   "activeUsers": 1.0
+  },
+  {
+   "country": "Singapore",
+   "countryId": "SG",
+   "region": "",
    "activeUsers": 1.0
   },
   {
@@ -1242,28 +1248,28 @@
  "events": [
   {
    "name": "page_view",
-   "count": 9753.0,
-   "users": 9283.0
+   "count": 9744.0,
+   "users": 9278.0
   },
   {
    "name": "session_start",
-   "count": 9309.0,
-   "users": 9259.0
+   "count": 9304.0,
+   "users": 9253.0
   },
   {
    "name": "first_visit",
-   "count": 9288.0,
-   "users": 9252.0
+   "count": 9283.0,
+   "users": 9246.0
   },
   {
    "name": "scroll",
-   "count": 1771.0,
-   "users": 1524.0
+   "count": 1768.0,
+   "users": 1522.0
   },
   {
    "name": "user_engagement",
-   "count": 320.0,
-   "users": 67.0
+   "count": 313.0,
+   "users": 66.0
   },
   {
    "name": "form_start",
@@ -1930,11 +1936,11 @@
    }
   ],
   "totals_28d": {
-   "requests": 124942.0,
-   "bytes": 4666311909.0,
+   "requests": 122971.0,
+   "bytes": 4600873255.0,
    "clients": 4151.0,
-   "tool": 53488.0,
-   "browser": 71454.0
+   "tool": 52690.0,
+   "browser": 70281.0
   },
   "first_day": "2026-07-29",
   "top_paths": [

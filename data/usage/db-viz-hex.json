@@ -19,11 +19,11 @@
   "viewsPerUser": 1.2
  },
  "delta_28d": {
-  "activeUsers": -19.4,
-  "sessions": -25.0,
-  "engagedSessions": -40.9,
-  "avgEngagementSeconds": -42.9,
-  "screenPageViews": -12.5
+  "activeUsers": -14.7,
+  "sessions": -19.5,
+  "engagedSessions": -35.0,
+  "avgEngagementSeconds": -31.9,
+  "screenPageViews": -5.4
  },
  "daily": [
   {
@@ -962,18 +962,13 @@
  "events": [
   {
    "name": "session_start",
-   "count": 366.0,
-   "users": 82.0
+   "count": 360.0,
+   "users": 81.0
   },
   {
    "name": "page_view",
-   "count": 294.0,
-   "users": 82.0
-  },
-  {
-   "name": "scroll",
-   "count": 244.0,
-   "users": 75.0
+   "count": 289.0,
+   "users": 81.0
   },
   {
    "name": "filter_submit",
@@ -991,29 +986,34 @@
    "users": 30.0
   },
   {
+   "name": "scroll",
+   "count": 239.0,
+   "users": 74.0
+  },
+  {
    "name": "user_engagement",
-   "count": 174.0,
-   "users": 39.0
+   "count": 171.0,
+   "users": 38.0
   },
   {
    "name": "start_tour",
-   "count": 115.0,
-   "users": 62.0
+   "count": 110.0,
+   "users": 61.0
   },
   {
    "name": "first_visit",
-   "count": 67.0,
-   "users": 66.0
+   "count": 66.0,
+   "users": 65.0
   },
   {
    "name": "select_tab",
-   "count": 67.0,
-   "users": 17.0
+   "count": 66.0,
+   "users": 16.0
   },
   {
    "name": "open_filters",
-   "count": 52.0,
-   "users": 13.0
+   "count": 51.0,
+   "users": 12.0
   },
   {
    "name": "select_agg_unit",

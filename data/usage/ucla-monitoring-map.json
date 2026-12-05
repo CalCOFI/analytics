@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-07-29",
- "last_day": "2026-12-03",
+ "last_day": "2026-12-04",
  "totals_28d": {
-  "activeUsers": 64.0,
-  "newUsers": 35.0,
-  "sessions": 97.0,
-  "engagedSessions": 22.0,
-  "screenPageViews": 90.0,
-  "eventCount": 333.0,
+  "activeUsers": 66.0,
+  "newUsers": 37.0,
+  "sessions": 101.0,
+  "engagedSessions": 24.0,
+  "screenPageViews": 93.0,
+  "eventCount": 346.0,
   "userEngagementDuration": 1214.0,
-  "avgEngagementSeconds": 19.0,
+  "avgEngagementSeconds": 18.4,
   "engagedSessionRate": 0.2,
   "viewsPerUser": 1.4
  },
  "delta_28d": {
-  "activeUsers": -37.3,
-  "sessions": -40.1,
-  "engagedSessions": -53.2,
-  "avgEngagementSeconds": -2.1,
-  "screenPageViews": -38.4
+  "activeUsers": -35.3,
+  "sessions": -36.9,
+  "engagedSessions": -48.9,
+  "avgEngagementSeconds": -5.2,
+  "screenPageViews": -35.9
  },
  "daily": [
   {
@@ -550,6 +550,11 @@
    "date": "2026-12-03",
    "activeUsers": 9.0,
    "sessions": 10.0
+  },
+  {
+   "date": "2026-12-04",
+   "activeUsers": 2.0,
+   "sessions": 4.0
   }
  ],
  "daily_mean7": [
@@ -657,13 +662,14 @@
   2.0,
   2.0,
   1.86,
-  2.86
+  2.86,
+  3.0
  ],
  "geo_country": [
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 1040.0
+   "activeUsers": 1042.0
   },
   {
    "country": "Mexico",
@@ -837,7 +843,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Other",
-   "activeUsers": 66.0
+   "activeUsers": 67.0
   },
   {
    "country": "United States",
@@ -855,7 +861,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Colorado",
-   "activeUsers": 35.0
+   "activeUsers": 36.0
   },
   {
    "country": "United States",
@@ -1125,28 +1131,28 @@
  "events": [
   {
    "name": "page_view",
-   "count": 582.0,
-   "users": 266.0
+   "count": 576.0,
+   "users": 265.0
   },
   {
    "name": "session_start",
-   "count": 549.0,
-   "users": 252.0
+   "count": 542.0,
+   "users": 251.0
   },
   {
    "name": "scroll",
-   "count": 504.0,
-   "users": 229.0
+   "count": 498.0,
+   "users": 228.0
   },
   {
    "name": "user_engagement",
-   "count": 303.0,
-   "users": 135.0
+   "count": 301.0,
+   "users": 133.0
   },
   {
    "name": "first_visit",
-   "count": 214.0,
-   "users": 214.0
+   "count": 215.0,
+   "users": 215.0
   },
   {
    "name": "click",
