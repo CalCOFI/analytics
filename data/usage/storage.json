@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-07-29",
- "last_day": "2026-12-04",
+ "last_day": "2026-12-05",
  "totals_28d": {
-  "activeUsers": 103.0,
-  "newUsers": 94.0,
-  "sessions": 108.0,
+  "activeUsers": 105.0,
+  "newUsers": 96.0,
+  "sessions": 110.0,
   "engagedSessions": 12.0,
-  "screenPageViews": 110.0,
-  "eventCount": 324.0,
+  "screenPageViews": 112.0,
+  "eventCount": 331.0,
   "userEngagementDuration": 125.0,
   "avgEngagementSeconds": 1.2,
   "engagedSessionRate": 0.1,
   "viewsPerUser": 1.1
  },
  "delta_28d": {
-  "activeUsers": -50.5,
-  "sessions": -48.3,
+  "activeUsers": -49.5,
+  "sessions": -47.4,
   "engagedSessions": -7.7,
   "avgEngagementSeconds": -20.0,
-  "screenPageViews": -50.0
+  "screenPageViews": -49.1
  },
  "daily": [
   {
@@ -358,8 +358,13 @@
   },
   {
    "date": "2026-12-04",
-   "activeUsers": 4.0,
-   "sessions": 4.0
+   "activeUsers": 5.0,
+   "sessions": 5.0
+  },
+  {
+   "date": "2026-12-05",
+   "activeUsers": 1.0,
+   "sessions": 1.0
   }
  ],
  "daily_mean7": [
@@ -429,7 +434,8 @@
   2.14,
   2.14,
   2.0,
-  2.43
+  2.57,
+  2.57
  ],
  "geo_country": [
   {
@@ -458,6 +464,11 @@
    "activeUsers": 3.0
   },
   {
+   "country": "Germany",
+   "countryId": "DE",
+   "activeUsers": 2.0
+  },
+  {
    "country": "Belgium",
    "countryId": "BE",
    "activeUsers": 1.0
@@ -465,11 +476,6 @@
   {
    "country": "Colombia",
    "countryId": "CO",
-   "activeUsers": 1.0
-  },
-  {
-   "country": "Germany",
-   "countryId": "DE",
    "activeUsers": 1.0
   },
   {
@@ -553,6 +559,12 @@
    "activeUsers": 2.0
   },
   {
+   "country": "Germany",
+   "countryId": "DE",
+   "region": "Other",
+   "activeUsers": 2.0
+  },
+  {
    "country": "Belgium",
    "countryId": "BE",
    "region": "Other",
@@ -561,12 +573,6 @@
   {
    "country": "Colombia",
    "countryId": "CO",
-   "region": "Other",
-   "activeUsers": 1.0
-  },
-  {
-   "country": "Germany",
-   "countryId": "DE",
    "region": "Other",
    "activeUsers": 1.0
   },
@@ -622,18 +628,18 @@
  "events": [
   {
    "name": "page_view",
-   "count": 434.0,
-   "users": 321.0
+   "count": 436.0,
+   "users": 323.0
   },
   {
    "name": "session_start",
-   "count": 326.0,
-   "users": 315.0
+   "count": 328.0,
+   "users": 317.0
   },
   {
    "name": "first_visit",
-   "count": 309.0,
-   "users": 309.0
+   "count": 311.0,
+   "users": 311.0
   },
   {
    "name": "user_engagement",
@@ -642,8 +648,8 @@
   },
   {
    "name": "scroll",
-   "count": 59.0,
-   "users": 18.0
+   "count": 60.0,
+   "users": 19.0
   },
   {
    "name": "click",
@@ -1300,57 +1306,62 @@
    },
    {
     "date": "2026-12-04",
-    "requests": 835.0,
-    "bytes": 23128419.0
+    "requests": 2235.0,
+    "bytes": 1812298432.0
+   },
+   {
+    "date": "2026-12-05",
+    "requests": 445.0,
+    "bytes": 36762411.0
    }
   ],
   "totals_28d": {
-   "requests": 69476.0,
-   "bytes": 11000932648.0,
+   "requests": 71321.0,
+   "bytes": 12826865072.0,
    "clients": 1321.0,
-   "tool": 28128.0,
-   "browser": 41348.0
+   "tool": 28977.0,
+   "browser": 42344.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
    {
     "path": "/",
-    "n": 47
+    "n": 51
    },
    {
     "path": "/robots.txt",
-    "n": 18
+    "n": 12
    },
    {
-    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
-    "n": 4
-   },
-   {
-    "path": "/index.php",
-    "n": 4
-   },
-   {
-    "path": "/calcofi-db/ducklake-staging/tables/climatology/measurement_type=sigma_theta/20fb57ef76a5a9c0ea9ad45e/",
+    "path": "/calcofi-files-public/archive/2026-06-08_170035/calcofi/ctd-cast/download/20-1810SR_CTDFinalQC/csv-plots/",
     "n": 3
    },
    {
-    "path": "/calcofi-files-public/archive/2026-06-08_170035/_spatial/BOEM_WindPlanningAreas/README.md",
+    "path": "/calcofi-files-public/archive/2026-02-02_121557/calcofi.org/ctd-cast/download/20-1411NH_CTDFinalQC/csv_qc/",
     "n": 3
    },
    {
-    "path": "/favicon.ico",
+    "path": "/calcofi-files-public/netcdf/farallon_bird-mammal/e3cb6423ac2814c288e6637f/farallon_bird-mammal.nc",
     "n": 3
    },
    {
-    "path": "/calcofi-files-public/archive/cce-lter/zooscan",
+    "path": "/calcofi-files-public/archive/2026-06-08_170035/calcofi/ctd-cast/download/20-1810SR_CTDFinalQC/",
     "n": 2
    },
    {
-    "path": "/calcofi-db/ducklake-staging/releases/v2026.09.05/parquet/",
+    "path": "/calcofi-files-public/archive/2026-02-05_131607/swfsc.noaa.gov/",
     "n": 2
    },
    {
-    "path": "/calcofi-files-public/archive/2026-02-02_121557/calcofi.org/ctd-cast/download/20-0307NH_CTDFinalQC/csvs-plots/",
+    "path": "/calcofi-files-public/archive/2026-02-02_121557/calcofi.org/ctd-cast/download/20-0602JD_CTDFinalQC/asc-hdr-btl/btl/",
+    "n": 2
+   },
+   {
+    "path": "/calcofi-files-public/netcdf/cce-lter_euphausiids/v2026.09.04/",
+    "n": 2
+   },
+   {
+    "path": "/calcofi-files-public/archive/2026-06-08_170035/calcofi/ctd-cast/download/20-1810SR_CTDFinalQC/metadata/",
     "n": 2
    }
   ]
