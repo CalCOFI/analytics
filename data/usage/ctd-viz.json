@@ -7,23 +7,23 @@
  "first_day": "2026-07-27",
  "last_day": "20260727",
  "totals_28d": {
-  "activeUsers": 5.0,
+  "activeUsers": 4.0,
   "newUsers": 3.0,
-  "sessions": 5.0,
-  "engagedSessions": 2.0,
-  "screenPageViews": 5.0,
-  "eventCount": 17.0,
-  "userEngagementDuration": 945.0,
-  "avgEngagementSeconds": 189.0,
-  "engagedSessionRate": 0.4,
+  "sessions": 4.0,
+  "engagedSessions": 1.0,
+  "screenPageViews": 4.0,
+  "eventCount": 13.0,
+  "userEngagementDuration": 305.0,
+  "avgEngagementSeconds": 76.2,
+  "engagedSessionRate": 0.2,
   "viewsPerUser": 1.0
  },
  "delta_28d": {
-  "activeUsers": -28.6,
-  "sessions": -28.6,
-  "engagedSessions": 0.0,
-  "avgEngagementSeconds": 37.7,
-  "screenPageViews": -50.0
+  "activeUsers": -50.0,
+  "sessions": -50.0,
+  "engagedSessions": -66.7,
+  "avgEngagementSeconds": -61.9,
+  "screenPageViews": -63.6
  },
  "daily": [
   {
@@ -296,18 +296,18 @@
  "events": [
   {
    "name": "page_view",
-   "count": 21.0,
+   "count": 20.0,
    "users": 13.0
   },
   {
    "name": "scroll",
-   "count": 18.0,
+   "count": 17.0,
    "users": 10.0
   },
   {
    "name": "session_start",
-   "count": 12.0,
-   "users": 12.0
+   "count": 11.0,
+   "users": 11.0
   },
   {
    "name": "first_visit",

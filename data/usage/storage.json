@@ -7,23 +7,23 @@
  "first_day": "2026-07-29",
  "last_day": "2026-12-05",
  "totals_28d": {
-  "activeUsers": 105.0,
+  "activeUsers": 104.0,
   "newUsers": 96.0,
-  "sessions": 110.0,
-  "engagedSessions": 12.0,
-  "screenPageViews": 112.0,
-  "eventCount": 331.0,
-  "userEngagementDuration": 125.0,
-  "avgEngagementSeconds": 1.2,
+  "sessions": 109.0,
+  "engagedSessions": 11.0,
+  "screenPageViews": 110.0,
+  "eventCount": 324.0,
+  "userEngagementDuration": 97.0,
+  "avgEngagementSeconds": 0.9,
   "engagedSessionRate": 0.1,
   "viewsPerUser": 1.1
  },
  "delta_28d": {
-  "activeUsers": -49.5,
-  "sessions": -47.4,
-  "engagedSessions": -7.7,
-  "avgEngagementSeconds": -20.0,
-  "screenPageViews": -49.1
+  "activeUsers": -50.2,
+  "sessions": -48.1,
+  "engagedSessions": -21.4,
+  "avgEngagementSeconds": -43.8,
+  "screenPageViews": -50.5
  },
  "daily": [
   {
@@ -469,6 +469,11 @@
    "activeUsers": 2.0
   },
   {
+   "country": "Hong Kong",
+   "countryId": "HK",
+   "activeUsers": 2.0
+  },
+  {
    "country": "Belgium",
    "countryId": "BE",
    "activeUsers": 1.0
@@ -476,11 +481,6 @@
   {
    "country": "Colombia",
    "countryId": "CO",
-   "activeUsers": 1.0
-  },
-  {
-   "country": "Hong Kong",
-   "countryId": "HK",
    "activeUsers": 1.0
   },
   {
@@ -583,6 +583,12 @@
    "activeUsers": 1.0
   },
   {
+   "country": "Hong Kong",
+   "countryId": "HK",
+   "region": "Other",
+   "activeUsers": 1.0
+  },
+  {
    "country": "India",
    "countryId": "IN",
    "region": "Other",
@@ -628,18 +634,18 @@
  "events": [
   {
    "name": "page_view",
-   "count": 436.0,
-   "users": 323.0
+   "count": 433.0,
+   "users": 321.0
   },
   {
    "name": "session_start",
-   "count": 328.0,
-   "users": 317.0
+   "count": 326.0,
+   "users": 315.0
   },
   {
    "name": "first_visit",
-   "count": 311.0,
-   "users": 311.0
+   "count": 309.0,
+   "users": 309.0
   },
   {
    "name": "user_engagement",
@@ -648,7 +654,7 @@
   },
   {
    "name": "scroll",
-   "count": 60.0,
+   "count": 59.0,
    "users": 19.0
   },
   {
@@ -1316,11 +1322,11 @@
    }
   ],
   "totals_28d": {
-   "requests": 71321.0,
-   "bytes": 12826865072.0,
+   "requests": 66001.0,
+   "bytes": 12787953385.0,
    "clients": 1321.0,
-   "tool": 28977.0,
-   "browser": 42344.0
+   "tool": 24453.0,
+   "browser": 41548.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
