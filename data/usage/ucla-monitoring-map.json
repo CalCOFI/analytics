@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-07-29",
- "last_day": "2026-12-04",
+ "last_day": "2026-12-05",
  "totals_28d": {
-  "activeUsers": 66.0,
-  "newUsers": 36.0,
-  "sessions": 100.0,
+  "activeUsers": 67.0,
+  "newUsers": 37.0,
+  "sessions": 102.0,
   "engagedSessions": 24.0,
-  "screenPageViews": 92.0,
-  "eventCount": 343.0,
+  "screenPageViews": 94.0,
+  "eventCount": 349.0,
   "userEngagementDuration": 1214.0,
-  "avgEngagementSeconds": 18.4,
+  "avgEngagementSeconds": 18.1,
   "engagedSessionRate": 0.2,
   "viewsPerUser": 1.4
  },
  "delta_28d": {
-  "activeUsers": -35.9,
-  "sessions": -37.9,
+  "activeUsers": -35.0,
+  "sessions": -36.6,
   "engagedSessions": -48.9,
-  "avgEngagementSeconds": -4.2,
-  "screenPageViews": -37.0
+  "avgEngagementSeconds": -5.7,
+  "screenPageViews": -35.6
  },
  "daily": [
   {
@@ -555,6 +555,11 @@
    "date": "2026-12-04",
    "activeUsers": 3.0,
    "sessions": 4.0
+  },
+  {
+   "date": "2026-12-05",
+   "activeUsers": 1.0,
+   "sessions": 2.0
   }
  ],
  "daily_mean7": [
@@ -663,13 +668,14 @@
   2.0,
   1.86,
   2.86,
+  3.14,
   3.14
  ],
  "geo_country": [
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 1042.0
+   "activeUsers": 1043.0
   },
   {
    "country": "Mexico",
@@ -855,7 +861,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Washington",
-   "activeUsers": 46.0
+   "activeUsers": 47.0
   },
   {
    "country": "United States",
@@ -1131,17 +1137,17 @@
  "events": [
   {
    "name": "page_view",
-   "count": 566.0,
-   "users": 261.0
+   "count": 568.0,
+   "users": 262.0
   },
   {
    "name": "session_start",
-   "count": 532.0,
-   "users": 247.0
+   "count": 534.0,
+   "users": 248.0
   },
   {
    "name": "scroll",
-   "count": 491.0,
+   "count": 492.0,
    "users": 224.0
   },
   {
@@ -1151,8 +1157,8 @@
   },
   {
    "name": "first_visit",
-   "count": 212.0,
-   "users": 212.0
+   "count": 213.0,
+   "users": 213.0
   },
   {
    "name": "click",

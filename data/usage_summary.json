@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-06T04:18:21+00:00",
+ "generated": "2026-12-06T11:17:35+00:00",
  "has_data": true,
  "n_products": 24,
  "totals_28d": {
-  "engagedSessions": 909.0,
-  "activeUsers": 5298.0,
-  "sessions": 5629.0
+  "engagedSessions": 914.0,
+  "activeUsers": 5325.0,
+  "sessions": 5660.0
  },
  "n_mostly_automated": 2,
  "products": [
   {
    "slug": "explore",
    "title": "explore",
-   "engagedSessions": 258.0,
-   "activeUsers": 388.0,
-   "sessions": 510.0,
+   "engagedSessions": 263.0,
+   "activeUsers": 393.0,
+   "sessions": 518.0,
    "engagementRate": 0.5,
-   "avgEngagementSeconds": 155.0,
-   "delta": -69.5,
+   "avgEngagementSeconds": 156.6,
+   "delta": -68.9,
    "spark": [
     7.0,
     4.0,
@@ -108,7 +108,7 @@
     5.0,
     4.0,
     14.0,
-    4.0
+    9.0
    ],
    "mostly_automated": false
   },
@@ -322,13 +322,12 @@
    "slug": "erddap",
    "title": "erddap",
    "engagedSessions": 102.0,
-   "activeUsers": 3503.0,
-   "sessions": 3507.0,
+   "activeUsers": 3514.0,
+   "sessions": 3518.0,
    "engagementRate": 0.0,
    "avgEngagementSeconds": 0.2,
    "delta": -70.8,
    "spark": [
-    3.0,
     1.0,
     2.0,
     1.0,
@@ -417,7 +416,8 @@
     3.0,
     2.0,
     8.0,
-    11.0
+    21.0,
+    1.0
    ],
    "mostly_automated": true
   },
@@ -631,13 +631,12 @@
    "slug": "ucla-monitoring-map",
    "title": "CA Ocean & Coastal Monitoring Map",
    "engagedSessions": 24.0,
-   "activeUsers": 66.0,
-   "sessions": 100.0,
+   "activeUsers": 67.0,
+   "sessions": 102.0,
    "engagementRate": 0.2,
-   "avgEngagementSeconds": 18.4,
+   "avgEngagementSeconds": 18.1,
    "delta": -48.9,
    "spark": [
-    62.0,
     67.0,
     52.0,
     25.0,
@@ -726,7 +725,8 @@
     4.0,
     2.0,
     9.0,
-    3.0
+    3.0,
+    1.0
    ],
    "mostly_automated": false
   },
@@ -1213,8 +1213,8 @@
    "slug": "storage",
    "title": "storage",
    "engagedSessions": 11.0,
-   "activeUsers": 104.0,
-   "sessions": 109.0,
+   "activeUsers": 106.0,
+   "sessions": 111.0,
    "engagementRate": 0.1,
    "avgEngagementSeconds": 0.9,
    "delta": -21.4,
@@ -1286,7 +1286,7 @@
     1.0,
     2.0,
     5.0,
-    1.0
+    3.0
    ],
    "mostly_automated": false
   },
@@ -1495,8 +1495,8 @@
    "slug": "calcofi4db",
    "title": "calcofi4db",
    "engagedSessions": 5.0,
-   "activeUsers": 245.0,
-   "sessions": 245.0,
+   "activeUsers": 253.0,
+   "sessions": 253.0,
    "engagementRate": 0.0,
    "avgEngagementSeconds": 0.7,
    "delta": -28.6,
@@ -1590,7 +1590,7 @@
     7.0,
     21.0,
     9.0,
-    5.0
+    13.0
    ],
    "mostly_automated": true
   },

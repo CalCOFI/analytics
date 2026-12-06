@@ -7,23 +7,23 @@
  "first_day": "2026-07-29",
  "last_day": "2026-12-05",
  "totals_28d": {
-  "activeUsers": 104.0,
-  "newUsers": 96.0,
-  "sessions": 109.0,
+  "activeUsers": 106.0,
+  "newUsers": 98.0,
+  "sessions": 111.0,
   "engagedSessions": 11.0,
-  "screenPageViews": 110.0,
-  "eventCount": 324.0,
-  "userEngagementDuration": 97.0,
+  "screenPageViews": 112.0,
+  "eventCount": 332.0,
+  "userEngagementDuration": 99.0,
   "avgEngagementSeconds": 0.9,
   "engagedSessionRate": 0.1,
   "viewsPerUser": 1.1
  },
  "delta_28d": {
-  "activeUsers": -50.2,
-  "sessions": -48.1,
+  "activeUsers": -49.3,
+  "sessions": -47.1,
   "engagedSessions": -21.4,
   "avgEngagementSeconds": -43.8,
-  "screenPageViews": -50.5
+  "screenPageViews": -49.5
  },
  "daily": [
   {
@@ -363,8 +363,8 @@
   },
   {
    "date": "2026-12-05",
-   "activeUsers": 1.0,
-   "sessions": 1.0
+   "activeUsers": 3.0,
+   "sessions": 3.0
   }
  ],
  "daily_mean7": [
@@ -435,7 +435,7 @@
   2.14,
   2.0,
   2.57,
-  2.57
+  2.86
  ],
  "geo_country": [
   {
@@ -634,23 +634,23 @@
  "events": [
   {
    "name": "page_view",
-   "count": 433.0,
-   "users": 321.0
+   "count": 435.0,
+   "users": 323.0
   },
   {
    "name": "session_start",
-   "count": 326.0,
-   "users": 315.0
+   "count": 328.0,
+   "users": 317.0
   },
   {
    "name": "first_visit",
-   "count": 309.0,
-   "users": 309.0
+   "count": 311.0,
+   "users": 311.0
   },
   {
    "name": "user_engagement",
-   "count": 102.0,
-   "users": 15.0
+   "count": 104.0,
+   "users": 17.0
   },
   {
    "name": "scroll",
@@ -1317,58 +1317,63 @@
    },
    {
     "date": "2026-12-05",
-    "requests": 445.0,
-    "bytes": 36762411.0
+    "requests": 7521.0,
+    "bytes": 55581953.0
+   },
+   {
+    "date": "2026-12-06",
+    "requests": 3807.0,
+    "bytes": 13589792.0
    }
   ],
   "totals_28d": {
-   "requests": 66001.0,
-   "bytes": 12787953385.0,
+   "requests": 76884.0,
+   "bytes": 12820362719.0,
    "clients": 1321.0,
-   "tool": 24453.0,
-   "browser": 41548.0
+   "tool": 25527.0,
+   "browser": 51357.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
    {
     "path": "/",
-    "n": 51
+    "n": 54
    },
    {
     "path": "/robots.txt",
-    "n": 12
+    "n": 32
    },
    {
-    "path": "/calcofi-files-public/archive/2026-06-08_170035/calcofi/ctd-cast/download/20-1810SR_CTDFinalQC/csv-plots/",
-    "n": 3
+    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
+    "n": 8
    },
    {
-    "path": "/calcofi-files-public/archive/2026-02-02_121557/calcofi.org/ctd-cast/download/20-1411NH_CTDFinalQC/csv_qc/",
-    "n": 3
+    "path": "/calcofi-db/ducklake-staging/releases/v2026.10.08/parquet/obs_ctd_full/cruise_key=2002-04-31JD/",
+    "n": 5
    },
    {
-    "path": "/calcofi-files-public/netcdf/farallon_bird-mammal/e3cb6423ac2814c288e6637f/farallon_bird-mammal.nc",
-    "n": 3
+    "path": "/calcofi-db/ducklake-staging/releases/v2026.11.04/parquet/obs_ctd_full/cruise_key=2006-02-31JD/",
+    "n": 4
    },
    {
-    "path": "/calcofi-files-public/archive/2026-06-08_170035/calcofi/ctd-cast/download/20-1810SR_CTDFinalQC/",
-    "n": 2
+    "path": "/calcofi-db/ducklake-staging/releases/v2026.09.05/parquet/obs_ctd_full/cruise_key=2001-04-31JD/",
+    "n": 4
    },
    {
-    "path": "/calcofi-files-public/archive/2026-02-05_131607/swfsc.noaa.gov/",
-    "n": 2
+    "path": "/calcofi-db/ducklake-staging/releases/v2026.11.18/parquet/obs_ctd_full/cruise_key=2012-03-3322/",
+    "n": 4
    },
    {
-    "path": "/calcofi-files-public/archive/2026-02-02_121557/calcofi.org/ctd-cast/download/20-0602JD_CTDFinalQC/asc-hdr-btl/btl/",
-    "n": 2
+    "path": "/calcofi-db/ducklake-staging/releases/v2026.10.21/parquet/obs_ctd_full/cruise_key=2012-10-32NM/",
+    "n": 4
    },
    {
-    "path": "/calcofi-files-public/netcdf/cce-lter_euphausiids/v2026.09.04/",
-    "n": 2
+    "path": "/calcofi-db/ducklake-staging/releases/v2026.09.10/parquet/obs_ctd_full/cruise_key=2016-07-32I1/",
+    "n": 4
    },
    {
-    "path": "/calcofi-files-public/archive/2026-06-08_170035/calcofi/ctd-cast/download/20-1810SR_CTDFinalQC/metadata/",
-    "n": 2
+    "path": "/calcofi-db/ducklake-staging/releases/v2026.11.18/parquet/obs_env/measurement_type=oxygen_ml_l_ave_sta_corr/",
+    "n": 4
    }
   ]
  }

@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-07-30",
- "last_day": "2026-12-05",
+ "last_day": "2026-12-06",
  "totals_28d": {
-  "activeUsers": 3503.0,
-  "newUsers": 3487.0,
-  "sessions": 3507.0,
+  "activeUsers": 3514.0,
+  "newUsers": 3498.0,
+  "sessions": 3518.0,
   "engagedSessions": 102.0,
-  "screenPageViews": 3517.0,
-  "eventCount": 10971.0,
+  "screenPageViews": 3528.0,
+  "eventCount": 11004.0,
   "userEngagementDuration": 658.0,
   "avgEngagementSeconds": 0.2,
   "engagedSessionRate": 0.0,
   "viewsPerUser": 1.0
  },
  "delta_28d": {
-  "activeUsers": -39.6,
-  "sessions": -39.7,
+  "activeUsers": -39.5,
+  "sessions": -39.5,
   "engagedSessions": -70.8,
   "avgEngagementSeconds": -50.0,
-  "screenPageViews": -42.0
+  "screenPageViews": -41.9
  },
  "daily": [
   {
@@ -523,8 +523,13 @@
   },
   {
    "date": "2026-12-05",
-   "activeUsers": 11.0,
-   "sessions": 11.0
+   "activeUsers": 21.0,
+   "sessions": 21.0
+  },
+  {
+   "date": "2026-12-06",
+   "activeUsers": 1.0,
+   "sessions": 1.0
   }
  ],
  "daily_mean7": [
@@ -627,7 +632,8 @@
   2.43,
   2.29,
   2.86,
-  4.14
+  5.57,
+  5.57
  ],
  "geo_country": [
   {
@@ -643,12 +649,12 @@
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 268.0
+   "activeUsers": 272.0
   },
   {
    "country": "Brazil",
    "countryId": "BR",
-   "activeUsers": 22.0
+   "activeUsers": 24.0
   },
   {
    "country": "Colombia",
@@ -663,11 +669,16 @@
   {
    "country": "Ecuador",
    "countryId": "EC",
-   "activeUsers": 7.0
+   "activeUsers": 9.0
   },
   {
    "country": "Argentina",
    "countryId": "AR",
+   "activeUsers": 6.0
+  },
+  {
+   "country": "Indonesia",
+   "countryId": "ID",
    "activeUsers": 6.0
   },
   {
@@ -688,11 +699,6 @@
   {
    "country": "Germany",
    "countryId": "DE",
-   "activeUsers": 5.0
-  },
-  {
-   "country": "Indonesia",
-   "countryId": "ID",
    "activeUsers": 5.0
   },
   {
@@ -731,6 +737,11 @@
    "activeUsers": 3.0
   },
   {
+   "country": "France",
+   "countryId": "FR",
+   "activeUsers": 3.0
+  },
+  {
    "country": "Pakistan",
    "countryId": "PK",
    "activeUsers": 3.0
@@ -754,11 +765,6 @@
    "country": "United Kingdom",
    "countryId": "GB",
    "activeUsers": 3.0
-  },
-  {
-   "country": "France",
-   "countryId": "FR",
-   "activeUsers": 2.0
   },
   {
    "country": "Guatemala",
@@ -861,6 +867,11 @@
    "activeUsers": 1.0
   },
   {
+   "country": "Saudi Arabia",
+   "countryId": "SA",
+   "activeUsers": 1.0
+  },
+  {
    "country": "Spain",
    "countryId": "ES",
    "activeUsers": 1.0
@@ -899,13 +910,13 @@
    "country": "United States",
    "countryId": "US",
    "region": "Virginia",
-   "activeUsers": 104.0
+   "activeUsers": 105.0
   },
   {
    "country": "United States",
    "countryId": "US",
    "region": "Other",
-   "activeUsers": 95.0
+   "activeUsers": 97.0
   },
   {
    "country": "China",
@@ -929,7 +940,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "New York",
-   "activeUsers": 15.0
+   "activeUsers": 16.0
   },
   {
    "country": "Brazil",
@@ -938,16 +949,16 @@
    "activeUsers": 12.0
   },
   {
+   "country": "Brazil",
+   "countryId": "BR",
+   "region": "State of Sao Paulo",
+   "activeUsers": 12.0
+  },
+  {
    "country": "United States",
    "countryId": "US",
    "region": "Texas",
    "activeUsers": 11.0
-  },
-  {
-   "country": "Brazil",
-   "countryId": "BR",
-   "region": "State of Sao Paulo",
-   "activeUsers": 10.0
   },
   {
    "country": "United States",
@@ -965,11 +976,17 @@
    "country": "Ecuador",
    "countryId": "EC",
    "region": "Other",
-   "activeUsers": 7.0
+   "activeUsers": 9.0
   },
   {
    "country": "Argentina",
    "countryId": "AR",
+   "region": "Other",
+   "activeUsers": 6.0
+  },
+  {
+   "country": "Indonesia",
+   "countryId": "ID",
    "region": "Other",
    "activeUsers": 6.0
   },
@@ -1000,12 +1017,6 @@
   {
    "country": "Germany",
    "countryId": "DE",
-   "region": "Other",
-   "activeUsers": 5.0
-  },
-  {
-   "country": "Indonesia",
-   "countryId": "ID",
    "region": "Other",
    "activeUsers": 5.0
   },
@@ -1046,6 +1057,12 @@
    "activeUsers": 3.0
   },
   {
+   "country": "France",
+   "countryId": "FR",
+   "region": "Other",
+   "activeUsers": 3.0
+  },
+  {
    "country": "Nepal",
    "countryId": "NP",
    "region": "Other",
@@ -1080,12 +1097,6 @@
    "countryId": "GB",
    "region": "Other",
    "activeUsers": 3.0
-  },
-  {
-   "country": "France",
-   "countryId": "FR",
-   "region": "Other",
-   "activeUsers": 2.0
   },
   {
    "country": "Guatemala",
@@ -1204,6 +1215,12 @@
   {
    "country": "Qatar",
    "countryId": "QA",
+   "region": "Other",
+   "activeUsers": 1.0
+  },
+  {
+   "country": "Saudi Arabia",
+   "countryId": "SA",
    "region": "Other",
    "activeUsers": 1.0
   },
@@ -1265,18 +1282,18 @@
  "events": [
   {
    "name": "page_view",
-   "count": 9744.0,
-   "users": 9280.0
+   "count": 9755.0,
+   "users": 9292.0
   },
   {
    "name": "session_start",
-   "count": 9304.0,
-   "users": 9255.0
+   "count": 9315.0,
+   "users": 9268.0
   },
   {
    "name": "first_visit",
-   "count": 9283.0,
-   "users": 9248.0
+   "count": 9294.0,
+   "users": 9261.0
   },
   {
    "name": "scroll",
@@ -1953,58 +1970,63 @@
    },
    {
     "date": "2026-12-05",
-    "requests": 861.0,
-    "bytes": 21242280.0
+    "requests": 2955.0,
+    "bytes": 48068289.0
+   },
+   {
+    "date": "2026-12-06",
+    "requests": 732.0,
+    "bytes": 9133220.0
    }
   ],
   "totals_28d": {
-   "requests": 114951.0,
-   "bytes": 4583781991.0,
+   "requests": 117777.0,
+   "bytes": 4619741220.0,
    "clients": 4151.0,
-   "tool": 48705.0,
-   "browser": 66246.0
+   "tool": 49724.0,
+   "browser": 68053.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
    {
     "path": "/erddap/index.html",
-    "n": 57
-   },
-   {
-    "path": "/erddap/tabledap/swfsc_ichthyo.html",
-    "n": 33
+    "n": 53
    },
    {
     "path": "/robots.txt",
-    "n": 24
+    "n": 27
+   },
+   {
+    "path": "/erddap/tabledap/swfsc_ichthyo.html",
+    "n": 26
    },
    {
     "path": "/favicon.ico",
-    "n": 22
-   },
-   {
-    "path": "/",
-    "n": 17
-   },
-   {
-    "path": "/erddap/tabledap/swfsc_ichthyo.graph",
-    "n": 16
-   },
-   {
-    "path": "/erddap/images/external.png",
-    "n": 16
-   },
-   {
-    "path": "/erddap/images/QuestionMark.png",
-    "n": 15
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_bottle.html",
-    "n": 14
+    "n": 19
    },
    {
     "path": "/erddap/images/envelope.gif",
-    "n": 14
+    "n": 13
+   },
+   {
+    "path": "/",
+    "n": 12
+   },
+   {
+    "path": "/erddap/images/QuestionMark.png",
+    "n": 12
+   },
+   {
+    "path": "/erddap/images/external.png",
+    "n": 12
+   },
+   {
+    "path": "/erddap",
+    "n": 9
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_ctd-cast.html",
+    "n": 9
    }
   ]
  }
