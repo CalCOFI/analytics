@@ -7,23 +7,23 @@
  "first_day": "2026-07-01",
  "last_day": "20260727",
  "totals_28d": {
-  "activeUsers": 27.0,
-  "newUsers": 20.0,
-  "sessions": 31.0,
+  "activeUsers": 26.0,
+  "newUsers": 19.0,
+  "sessions": 29.0,
   "engagedSessions": 12.0,
-  "screenPageViews": 30.0,
-  "eventCount": 221.0,
+  "screenPageViews": 29.0,
+  "eventCount": 213.0,
   "userEngagementDuration": 1126.0,
-  "avgEngagementSeconds": 41.7,
+  "avgEngagementSeconds": 43.3,
   "engagedSessionRate": 0.4,
   "viewsPerUser": 1.1
  },
  "delta_28d": {
-  "activeUsers": -25.0,
-  "sessions": -27.9,
+  "activeUsers": -29.7,
+  "sessions": -35.6,
   "engagedSessions": -42.9,
-  "avgEngagementSeconds": -38.5,
-  "screenPageViews": -28.6
+  "avgEngagementSeconds": -34.3,
+  "screenPageViews": -32.6
  },
  "daily": [
   {
@@ -962,42 +962,37 @@
  "events": [
   {
    "name": "session_start",
-   "count": 320.0,
-   "users": 81.0
+   "count": 209.0,
+   "users": 80.0
   },
   {
    "name": "page_view",
-   "count": 257.0,
-   "users": 81.0
+   "count": 138.0,
+   "users": 80.0
   },
   {
    "name": "filter_submit",
-   "count": 229.0,
-   "users": 30.0
+   "count": 116.0,
+   "users": 27.0
   },
   {
    "name": "map_query_env",
-   "count": 229.0,
-   "users": 30.0
+   "count": 116.0,
+   "users": 27.0
   },
   {
    "name": "map_query_sp",
-   "count": 229.0,
-   "users": 30.0
+   "count": 116.0,
+   "users": 27.0
   },
   {
    "name": "scroll",
-   "count": 212.0,
-   "users": 74.0
-  },
-  {
-   "name": "user_engagement",
-   "count": 151.0,
-   "users": 38.0
+   "count": 110.0,
+   "users": 73.0
   },
   {
    "name": "start_tour",
-   "count": 101.0,
+   "count": 91.0,
    "users": 61.0
   },
   {
@@ -1006,18 +1001,23 @@
    "users": 65.0
   },
   {
-   "name": "select_tab",
-   "count": 55.0,
-   "users": 16.0
+   "name": "user_engagement",
+   "count": 62.0,
+   "users": 37.0
   },
   {
-   "name": "open_filters",
-   "count": 41.0,
-   "users": 11.0
+   "name": "select_tab",
+   "count": 46.0,
+   "users": 15.0
   },
   {
    "name": "select_agg_unit",
    "count": 24.0,
+   "users": 5.0
+  },
+  {
+   "name": "map_query_env_poly",
+   "count": 19.0,
    "users": 5.0
   }
  ],
