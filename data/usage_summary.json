@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-07T04:38:35+00:00",
+ "generated": "2026-12-07T11:18:48+00:00",
  "has_data": true,
  "n_products": 24,
  "totals_28d": {
-  "engagedSessions": 864.0,
-  "activeUsers": 5065.0,
-  "sessions": 5387.0
+  "engagedSessions": 869.0,
+  "activeUsers": 5073.0,
+  "sessions": 5402.0
  },
  "n_mostly_automated": 2,
  "products": [
   {
    "slug": "explore",
    "title": "explore",
-   "engagedSessions": 242.0,
-   "activeUsers": 332.0,
-   "sessions": 453.0,
+   "engagedSessions": 245.0,
+   "activeUsers": 333.0,
+   "sessions": 460.0,
    "engagementRate": 0.5,
-   "avgEngagementSeconds": 181.7,
-   "delta": -72.2,
+   "avgEngagementSeconds": 182.4,
+   "delta": -71.8,
    "spark": [
     4.0,
     3.0,
@@ -108,21 +108,20 @@
     4.0,
     14.0,
     9.0,
-    8.0
+    9.0
    ],
    "mostly_automated": false
   },
   {
    "slug": "datasets",
    "title": "Dataset Catalog",
-   "engagedSessions": 158.0,
-   "activeUsers": 258.0,
-   "sessions": 322.0,
+   "engagedSessions": 159.0,
+   "activeUsers": 261.0,
+   "sessions": 325.0,
    "engagementRate": 0.5,
-   "avgEngagementSeconds": 39.9,
-   "delta": 32.8,
+   "avgEngagementSeconds": 39.5,
+   "delta": 33.6,
    "spark": [
-    4.0,
     5.0,
     18.0,
     8.0,
@@ -211,7 +210,8 @@
     4.0,
     29.0,
     7.0,
-    3.0
+    5.0,
+    1.0
    ],
    "mostly_automated": false
   },
@@ -527,14 +527,13 @@
   {
    "slug": "db-viz-station",
    "title": "db-viz-station",
-   "engagedSessions": 55.0,
-   "activeUsers": 67.0,
-   "sessions": 84.0,
+   "engagedSessions": 56.0,
+   "activeUsers": 68.0,
+   "sessions": 86.0,
    "engagementRate": 0.7,
-   "avgEngagementSeconds": 77.9,
-   "delta": -20.3,
+   "avgEngagementSeconds": 76.8,
+   "delta": -18.8,
    "spark": [
-    11.0,
     2.0,
     1.0,
     5.0,
@@ -623,7 +622,8 @@
     3.0,
     3.0,
     1.0,
-    2.0
+    2.0,
+    1.0
    ],
    "mostly_automated": false
   },
@@ -1111,8 +1111,8 @@
    "slug": "calcofi4r",
    "title": "calcofi4r",
    "engagedSessions": 11.0,
-   "activeUsers": 104.0,
-   "sessions": 106.0,
+   "activeUsers": 105.0,
+   "sessions": 107.0,
    "engagementRate": 0.1,
    "avgEngagementSeconds": 1.3,
    "delta": 83.3,
@@ -1206,7 +1206,7 @@
     7.0,
     6.0,
     2.0,
-    1.0
+    2.0
    ],
    "mostly_automated": false
   },
@@ -1496,8 +1496,8 @@
    "slug": "calcofi4db",
    "title": "calcofi4db",
    "engagedSessions": 5.0,
-   "activeUsers": 248.0,
-   "sessions": 248.0,
+   "activeUsers": 250.0,
+   "sessions": 250.0,
    "engagementRate": 0.0,
    "avgEngagementSeconds": 0.7,
    "delta": -16.7,
@@ -1591,7 +1591,7 @@
     21.0,
     9.0,
     13.0,
-    6.0
+    8.0
    ],
    "mostly_automated": true
   },

@@ -1,46 +1,46 @@
 {
  "erddap.calcofi.io": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "top_paths": [
+   {
+    "path": "/erddap/subscriptions/add.html",
+    "n": 63
+   },
+   {
+    "path": "/erddap/tabledap/swfsc_ichthyo.html",
+    "n": 57
+   },
+   {
+    "path": "/erddap/tabledap/swfsc_ichthyo.graph",
+    "n": 54
+   },
    {
     "path": "/erddap/index.html",
     "n": 53
    },
    {
-    "path": "/robots.txt",
-    "n": 27
+    "path": "/erddap/tabledap/swfsc_ichthyo.subset",
+    "n": 34
    },
    {
-    "path": "/erddap/tabledap/swfsc_ichthyo.html",
-    "n": 26
+    "path": "/robots.txt",
+    "n": 32
    },
    {
     "path": "/favicon.ico",
+    "n": 30
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_phytoplankton.graph",
     "n": 19
    },
    {
-    "path": "/erddap/images/envelope.gif",
-    "n": 13
+    "path": "/erddap/tabledap/calcofi_phytoplankton.subset",
+    "n": 17
    },
    {
-    "path": "/",
-    "n": 12
-   },
-   {
-    "path": "/erddap/images/QuestionMark.png",
-    "n": 12
-   },
-   {
-    "path": "/erddap/images/external.png",
-    "n": 12
-   },
-   {
-    "path": "/erddap",
-    "n": 9
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_ctd-cast.html",
-    "n": 9
+    "path": "/erddap/tabledap/calcofi_phytoplankton.html",
+    "n": 15
    }
   ]
  },
@@ -107,46 +107,46 @@
   ]
  },
  "storage.calcofi.io": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "top_paths": [
    {
     "path": "/",
-    "n": 54
+    "n": 51
    },
    {
     "path": "/robots.txt",
-    "n": 32
+    "n": 31
    },
    {
-    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
-    "n": 8
-   },
-   {
-    "path": "/calcofi-db/ducklake-staging/releases/v2026.10.08/parquet/obs_ctd_full/cruise_key=2002-04-31JD/",
+    "path": "/calcofi-db/explore-spike/",
     "n": 5
    },
    {
-    "path": "/calcofi-db/ducklake-staging/releases/v2026.11.04/parquet/obs_ctd_full/cruise_key=2006-02-31JD/",
+    "path": "/calcofi-db/ducklake/",
+    "n": 5
+   },
+   {
+    "path": "/calcofi-db/ducklake-staging/",
+    "n": 5
+   },
+   {
+    "path": "/calcofi-files-public/netcdf/calcofi_ctd-cast_full/v2026.11.26/",
+    "n": 5
+   },
+   {
+    "path": "/calcofi-db/ducklake-staging/releases/v2026.10.30/",
     "n": 4
    },
    {
-    "path": "/calcofi-db/ducklake-staging/releases/v2026.09.05/parquet/obs_ctd_full/cruise_key=2001-04-31JD/",
+    "path": "/calcofi-db/ducklake-staging/releases/v2026.10.30/parquet/",
     "n": 4
    },
    {
-    "path": "/calcofi-db/ducklake-staging/releases/v2026.11.18/parquet/obs_ctd_full/cruise_key=2012-03-3322/",
+    "path": "/calcofi-db/bathymetry/",
     "n": 4
    },
    {
-    "path": "/calcofi-db/ducklake-staging/releases/v2026.10.21/parquet/obs_ctd_full/cruise_key=2012-10-32NM/",
-    "n": 4
-   },
-   {
-    "path": "/calcofi-db/ducklake-staging/releases/v2026.09.10/parquet/obs_ctd_full/cruise_key=2016-07-32I1/",
-    "n": 4
-   },
-   {
-    "path": "/calcofi-db/ducklake-staging/releases/v2026.11.18/parquet/obs_env/measurement_type=oxygen_ml_l_ave_sta_corr/",
+    "path": "/calcofi-db/pg/",
     "n": 4
    }
   ]
