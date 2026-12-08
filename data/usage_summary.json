@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-08T08:36:28+00:00",
+ "generated": "2026-12-08T11:17:40+00:00",
  "has_data": true,
  "n_products": 24,
  "totals_28d": {
-  "engagedSessions": 843.0,
-  "activeUsers": 3640.0,
-  "sessions": 3969.0
+  "engagedSessions": 847.0,
+  "activeUsers": 3648.0,
+  "sessions": 3979.0
  },
  "n_mostly_automated": 2,
  "products": [
   {
    "slug": "explore",
    "title": "explore",
-   "engagedSessions": 241.0,
-   "activeUsers": 292.0,
-   "sessions": 419.0,
+   "engagedSessions": 242.0,
+   "activeUsers": 294.0,
+   "sessions": 422.0,
    "engagementRate": 0.6,
-   "avgEngagementSeconds": 143.4,
-   "delta": -72.5,
+   "avgEngagementSeconds": 142.5,
+   "delta": -72.4,
    "spark": [
     3.0,
     2.0,
@@ -108,19 +108,19 @@
     14.0,
     9.0,
     9.0,
-    12.0
+    14.0
    ],
    "mostly_automated": false
   },
   {
    "slug": "datasets",
    "title": "Dataset Catalog",
-   "engagedSessions": 174.0,
-   "activeUsers": 274.0,
-   "sessions": 342.0,
+   "engagedSessions": 176.0,
+   "activeUsers": 275.0,
+   "sessions": 344.0,
    "engagementRate": 0.5,
-   "avgEngagementSeconds": 38.0,
-   "delta": 45.0,
+   "avgEngagementSeconds": 38.1,
+   "delta": 46.7,
    "spark": [
     5.0,
     18.0,
@@ -211,7 +211,7 @@
     29.0,
     7.0,
     5.0,
-    19.0
+    20.0
    ],
    "mostly_automated": false
   },
@@ -528,8 +528,8 @@
    "slug": "erddap",
    "title": "erddap",
    "engagedSessions": 54.0,
-   "activeUsers": 2048.0,
-   "sessions": 2052.0,
+   "activeUsers": 2050.0,
+   "sessions": 2054.0,
    "engagementRate": 0.0,
    "avgEngagementSeconds": 0.2,
    "delta": -86.4,
@@ -623,7 +623,7 @@
     8.0,
     21.0,
     9.0,
-    6.0
+    8.0
    ],
    "mostly_automated": true
   },
@@ -906,10 +906,10 @@
    "slug": "calcofi4r",
    "title": "calcofi4r",
    "engagedSessions": 12.0,
-   "activeUsers": 97.0,
-   "sessions": 99.0,
+   "activeUsers": 98.0,
+   "sessions": 100.0,
    "engagementRate": 0.1,
-   "avgEngagementSeconds": 1.7,
+   "avgEngagementSeconds": 1.6,
    "delta": 100.0,
    "spark": [
     6.0,
@@ -1001,7 +1001,7 @@
     6.0,
     2.0,
     2.0,
-    6.0
+    7.0
    ],
    "mostly_automated": false
   },
@@ -1498,8 +1498,8 @@
    "slug": "calcofi4db",
    "title": "calcofi4db",
    "engagedSessions": 5.0,
-   "activeUsers": 241.0,
-   "sessions": 241.0,
+   "activeUsers": 242.0,
+   "sessions": 242.0,
    "engagementRate": 0.0,
    "avgEngagementSeconds": 0.7,
    "delta": -16.7,
@@ -1593,9 +1593,40 @@
     9.0,
     13.0,
     8.0,
-    5.0
+    6.0
    ],
    "mostly_automated": true
+  },
+  {
+   "slug": "ucsb-station-portal",
+   "title": "Station Data Portal",
+   "engagedSessions": 3.0,
+   "activeUsers": 4.0,
+   "sessions": 7.0,
+   "engagementRate": 0.4,
+   "avgEngagementSeconds": 17.2,
+   "delta": 50.0,
+   "spark": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    5.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mostly_automated": false
   },
   {
    "slug": "pollutants",
@@ -1622,36 +1653,6 @@
     1.0,
     1.0,
     1.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0
-   ],
-   "mostly_automated": false
-  },
-  {
-   "slug": "ucsb-station-portal",
-   "title": "Station Data Portal",
-   "engagedSessions": 2.0,
-   "activeUsers": 3.0,
-   "sessions": 6.0,
-   "engagementRate": 0.3,
-   "avgEngagementSeconds": 22.7,
-   "delta": 0.0,
-   "spark": [
-    2.0,
-    1.0,
-    1.0,
-    1.0,
-    2.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    5.0,
     1.0,
     1.0,
     1.0,

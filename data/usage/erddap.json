@@ -7,12 +7,12 @@
  "first_day": "2026-07-30",
  "last_day": "2026-12-07",
  "totals_28d": {
-  "activeUsers": 2048.0,
-  "newUsers": 2035.0,
-  "sessions": 2052.0,
+  "activeUsers": 2050.0,
+  "newUsers": 2037.0,
+  "sessions": 2054.0,
   "engagedSessions": 54.0,
-  "screenPageViews": 2058.0,
-  "eventCount": 6412.0,
+  "screenPageViews": 2060.0,
+  "eventCount": 6418.0,
   "userEngagementDuration": 394.0,
   "avgEngagementSeconds": 0.2,
   "engagedSessionRate": 0.0,
@@ -20,7 +20,7 @@
  },
  "delta_28d": {
   "activeUsers": -71.9,
-  "sessions": -71.9,
+  "sessions": -71.8,
   "engagedSessions": -86.4,
   "avgEngagementSeconds": -33.3,
   "screenPageViews": -72.7
@@ -533,8 +533,8 @@
   },
   {
    "date": "2026-12-07",
-   "activeUsers": 6.0,
-   "sessions": 6.0
+   "activeUsers": 8.0,
+   "sessions": 8.0
   }
  ],
  "daily_mean7": [
@@ -639,7 +639,7 @@
   2.86,
   5.57,
   6.71,
-  7.43
+  7.71
  ],
  "geo_country": [
   {
@@ -655,7 +655,7 @@
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 278.0
+   "activeUsers": 280.0
   },
   {
    "country": "Brazil",
@@ -922,7 +922,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Other",
-   "activeUsers": 100.0
+   "activeUsers": 102.0
   },
   {
    "country": "China",
@@ -1288,17 +1288,17 @@
  "events": [
   {
    "name": "page_view",
-   "count": 9769.0,
+   "count": 9771.0,
    "users": 9306.0
   },
   {
    "name": "session_start",
-   "count": 9329.0,
+   "count": 9331.0,
    "users": 9282.0
   },
   {
    "name": "first_visit",
-   "count": 9308.0,
+   "count": 9310.0,
    "users": 9275.0
   },
   {
@@ -1986,58 +1986,63 @@
    },
    {
     "date": "2026-12-07",
-    "requests": 1774.0,
-    "bytes": 22206842.0
+    "requests": 4355.0,
+    "bytes": 1393632226.0
+   },
+   {
+    "date": "2026-12-08",
+    "requests": 3635.0,
+    "bytes": 491499929.0
    }
   ],
   "totals_28d": {
-   "requests": 111996.0,
-   "bytes": 4213341442.0,
+   "requests": 118212.0,
+   "bytes": 6076266755.0,
    "clients": 4151.0,
-   "tool": 48225.0,
-   "browser": 63771.0
+   "tool": 53010.0,
+   "browser": 65202.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
    {
-    "path": "/erddap/subscriptions/add.html",
-    "n": 63
-   },
-   {
     "path": "/erddap/tabledap/swfsc_ichthyo.html",
-    "n": 57
-   },
-   {
-    "path": "/erddap/tabledap/swfsc_ichthyo.graph",
-    "n": 54
-   },
-   {
-    "path": "/erddap/index.html",
-    "n": 53
+    "n": 933
    },
    {
     "path": "/erddap/tabledap/swfsc_ichthyo.subset",
-    "n": 34
+    "n": 298
    },
    {
-    "path": "/robots.txt",
-    "n": 32
-   },
-   {
-    "path": "/favicon.ico",
-    "n": 30
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_phytoplankton.graph",
-    "n": 19
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_phytoplankton.subset",
-    "n": 17
+    "path": "/erddap/tabledap/swfsc_ichthyo.graph",
+    "n": 297
    },
    {
     "path": "/erddap/tabledap/calcofi_phytoplankton.html",
-    "n": 15
+    "n": 183
+   },
+   {
+    "path": "/erddap/tabledap/farallon_bird-mammal.html",
+    "n": 110
+   },
+   {
+    "path": "/erddap/tabledap/farallon_bird-mammal.graph",
+    "n": 96
+   },
+   {
+    "path": "/erddap/tabledap/farallon_bird-mammal.subset",
+    "n": 92
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_phytoplankton.graph",
+    "n": 90
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_phytoplankton.subset",
+    "n": 89
+   },
+   {
+    "path": "/erddap/index.html",
+    "n": 57
    }
   ]
  }

@@ -7,23 +7,23 @@
  "first_day": "2026-05-07",
  "last_day": "2026-12-07",
  "totals_28d": {
-  "activeUsers": 97.0,
-  "newUsers": 89.0,
-  "sessions": 99.0,
+  "activeUsers": 98.0,
+  "newUsers": 90.0,
+  "sessions": 100.0,
   "engagedSessions": 12.0,
-  "screenPageViews": 101.0,
-  "eventCount": 316.0,
+  "screenPageViews": 102.0,
+  "eventCount": 319.0,
   "userEngagementDuration": 161.0,
-  "avgEngagementSeconds": 1.7,
+  "avgEngagementSeconds": 1.6,
   "engagedSessionRate": 0.1,
   "viewsPerUser": 1.0
  },
  "delta_28d": {
-  "activeUsers": -34.9,
-  "sessions": -33.6,
+  "activeUsers": -34.2,
+  "sessions": -32.9,
   "engagedSessions": 100.0,
-  "avgEngagementSeconds": 88.9,
-  "screenPageViews": -33.1
+  "avgEngagementSeconds": 77.8,
+  "screenPageViews": -32.5
  },
  "daily": [
   {
@@ -878,8 +878,8 @@
   },
   {
    "date": "2026-12-07",
-   "activeUsers": 6.0,
-   "sessions": 6.0
+   "activeUsers": 7.0,
+   "sessions": 7.0
   }
  ],
  "daily_mean7": [
@@ -1053,13 +1053,13 @@
   4.29,
   4.14,
   3.71,
-  4.43
+  4.57
  ],
  "geo_country": [
   {
    "country": "Singapore",
    "countryId": "SG",
-   "activeUsers": 366.0
+   "activeUsers": 367.0
   },
   {
    "country": "United States",
@@ -1196,15 +1196,15 @@
    "activeUsers": 5.0
   },
   {
-   "country": "Mexico",
-   "countryId": "MX",
-   "region": "Other",
-   "activeUsers": 4.0
-  },
-  {
    "country": "Singapore",
    "countryId": "SG",
    "region": "",
+   "activeUsers": 5.0
+  },
+  {
+   "country": "Mexico",
+   "countryId": "MX",
+   "region": "Other",
    "activeUsers": 4.0
   },
   {
@@ -1319,18 +1319,18 @@
  "events": [
   {
    "name": "page_view",
-   "count": 411.0,
-   "users": 357.0
+   "count": 412.0,
+   "users": 358.0
   },
   {
    "name": "session_start",
-   "count": 368.0,
-   "users": 355.0
+   "count": 369.0,
+   "users": 356.0
   },
   {
    "name": "first_visit",
-   "count": 347.0,
-   "users": 347.0
+   "count": 348.0,
+   "users": 348.0
   },
   {
    "name": "user_engagement",
