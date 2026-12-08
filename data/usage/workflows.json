@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-07-28",
- "last_day": "2026-12-04",
+ "last_day": "2026-12-07",
  "totals_28d": {
-  "activeUsers": 14.0,
+  "activeUsers": 15.0,
   "newUsers": 3.0,
-  "sessions": 17.0,
-  "engagedSessions": 12.0,
-  "screenPageViews": 16.0,
-  "eventCount": 48.0,
-  "userEngagementDuration": 225.0,
-  "avgEngagementSeconds": 16.1,
+  "sessions": 18.0,
+  "engagedSessions": 13.0,
+  "screenPageViews": 17.0,
+  "eventCount": 50.0,
+  "userEngagementDuration": 237.0,
+  "avgEngagementSeconds": 15.8,
   "engagedSessionRate": 0.7,
   "viewsPerUser": 1.1
  },
  "delta_28d": {
-  "activeUsers": 40.0,
-  "sessions": 13.3,
-  "engagedSessions": 33.3,
-  "avgEngagementSeconds": 46.4,
-  "screenPageViews": 33.3
+  "activeUsers": 36.4,
+  "sessions": 12.5,
+  "engagedSessions": 44.4,
+  "avgEngagementSeconds": 58.0,
+  "screenPageViews": 30.8
  },
  "daily": [
   {
@@ -325,6 +325,11 @@
    "date": "2026-12-04",
    "activeUsers": 2.0,
    "sessions": 2.0
+  },
+  {
+   "date": "2026-12-07",
+   "activeUsers": 2.0,
+   "sessions": 2.0
   }
  ],
  "daily_mean7": [
@@ -387,13 +392,14 @@
   1.14,
   1.0,
   1.0,
-  1.14
+  1.14,
+  1.29
  ],
  "geo_country": [
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 23.0
+   "activeUsers": 24.0
   },
   {
    "country": "Italy",
@@ -426,7 +432,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Other",
-   "activeUsers": 12.0
+   "activeUsers": 13.0
   },
   {
    "country": "United States",
@@ -474,23 +480,23 @@
  "events": [
   {
    "name": "page_view",
-   "count": 44.0,
-   "users": 9.0
+   "count": 45.0,
+   "users": 11.0
   },
   {
    "name": "user_engagement",
-   "count": 31.0,
+   "count": 30.0,
    "users": 5.0
   },
   {
    "name": "session_start",
-   "count": 21.0,
-   "users": 7.0
+   "count": 22.0,
+   "users": 8.0
   },
   {
    "name": "scroll",
-   "count": 18.0,
-   "users": 4.0
+   "count": 19.0,
+   "users": 5.0
   },
   {
    "name": "click",
@@ -499,8 +505,8 @@
   },
   {
    "name": "first_visit",
-   "count": 4.0,
-   "users": 4.0
+   "count": 5.0,
+   "users": 5.0
   }
  ]
 }

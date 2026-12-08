@@ -7,23 +7,23 @@
  "first_day": "2026-07-01",
  "last_day": "20260727",
  "totals_28d": {
-  "activeUsers": 26.0,
-  "newUsers": 19.0,
-  "sessions": 29.0,
-  "engagedSessions": 12.0,
-  "screenPageViews": 29.0,
-  "eventCount": 213.0,
-  "userEngagementDuration": 1126.0,
-  "avgEngagementSeconds": 43.3,
+  "activeUsers": 25.0,
+  "newUsers": 18.0,
+  "sessions": 27.0,
+  "engagedSessions": 11.0,
+  "screenPageViews": 28.0,
+  "eventCount": 188.0,
+  "userEngagementDuration": 916.0,
+  "avgEngagementSeconds": 36.6,
   "engagedSessionRate": 0.4,
   "viewsPerUser": 1.1
  },
  "delta_28d": {
-  "activeUsers": -29.7,
-  "sessions": -35.6,
-  "engagedSessions": -42.9,
-  "avgEngagementSeconds": -34.3,
-  "screenPageViews": -32.6
+  "activeUsers": -30.6,
+  "sessions": -38.6,
+  "engagedSessions": -45.0,
+  "avgEngagementSeconds": -44.0,
+  "screenPageViews": -33.3
  },
  "daily": [
   {
@@ -962,53 +962,53 @@
  "events": [
   {
    "name": "session_start",
-   "count": 209.0,
-   "users": 80.0
+   "count": 183.0,
+   "users": 77.0
   },
   {
    "name": "page_view",
-   "count": 138.0,
-   "users": 80.0
+   "count": 112.0,
+   "users": 77.0
   },
   {
    "name": "filter_submit",
-   "count": 116.0,
-   "users": 27.0
+   "count": 104.0,
+   "users": 26.0
   },
   {
    "name": "map_query_env",
-   "count": 116.0,
-   "users": 27.0
+   "count": 104.0,
+   "users": 26.0
   },
   {
    "name": "map_query_sp",
-   "count": 116.0,
-   "users": 27.0
+   "count": 104.0,
+   "users": 26.0
   },
   {
    "name": "scroll",
-   "count": 110.0,
-   "users": 73.0
+   "count": 93.0,
+   "users": 70.0
   },
   {
    "name": "start_tour",
-   "count": 91.0,
-   "users": 61.0
+   "count": 81.0,
+   "users": 60.0
   },
   {
    "name": "first_visit",
-   "count": 66.0,
-   "users": 65.0
+   "count": 65.0,
+   "users": 64.0
   },
   {
    "name": "user_engagement",
-   "count": 62.0,
-   "users": 37.0
+   "count": 52.0,
+   "users": 35.0
   },
   {
    "name": "select_tab",
-   "count": 46.0,
-   "users": 15.0
+   "count": 41.0,
+   "users": 14.0
   },
   {
    "name": "select_agg_unit",

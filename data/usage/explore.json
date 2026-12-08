@@ -5,25 +5,25 @@
  "property": "apps",
  "has_data": true,
  "first_day": "2026-08-28",
- "last_day": "2026-12-06",
+ "last_day": "2026-12-07",
  "totals_28d": {
-  "activeUsers": 333.0,
-  "newUsers": 236.0,
-  "sessions": 460.0,
-  "engagedSessions": 245.0,
-  "screenPageViews": 4315.0,
-  "eventCount": 6131.0,
-  "userEngagementDuration": 60745.0,
-  "avgEngagementSeconds": 182.4,
-  "engagedSessionRate": 0.5,
-  "viewsPerUser": 13.0
+  "activeUsers": 292.0,
+  "newUsers": 194.0,
+  "sessions": 419.0,
+  "engagedSessions": 241.0,
+  "screenPageViews": 3447.0,
+  "eventCount": 4963.0,
+  "userEngagementDuration": 41883.0,
+  "avgEngagementSeconds": 143.4,
+  "engagedSessionRate": 0.6,
+  "viewsPerUser": 11.8
  },
  "delta_28d": {
-  "activeUsers": -92.4,
-  "sessions": -89.8,
-  "engagedSessions": -71.8,
-  "avgEngagementSeconds": 1359.2,
-  "screenPageViews": -52.2
+  "activeUsers": -93.4,
+  "sessions": -90.8,
+  "engagedSessions": -72.5,
+  "avgEngagementSeconds": 790.7,
+  "screenPageViews": -64.9
  },
  "daily": [
   {
@@ -500,6 +500,11 @@
    "date": "2026-12-06",
    "activeUsers": 9.0,
    "sessions": 21.0
+  },
+  {
+   "date": "2026-12-07",
+   "activeUsers": 12.0,
+   "sessions": 24.0
   }
  ],
  "daily_mean7": [
@@ -597,18 +602,19 @@
   11.43,
   13.29,
   14.0,
-  9.57
+  9.57,
+  8.43
  ],
  "geo_country": [
   {
    "country": "Singapore",
    "countryId": "SG",
-   "activeUsers": 2703.0
+   "activeUsers": 2706.0
   },
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 365.0
+   "activeUsers": 370.0
   },
   {
    "country": "Brazil",
@@ -756,6 +762,11 @@
    "activeUsers": 12.0
   },
   {
+   "country": "France",
+   "countryId": "FR",
+   "activeUsers": 11.0
+  },
+  {
    "country": "Philippines",
    "countryId": "PH",
    "activeUsers": 11.0
@@ -768,11 +779,6 @@
   {
    "country": "Belgium",
    "countryId": "BE",
-   "activeUsers": 10.0
-  },
-  {
-   "country": "France",
-   "countryId": "FR",
    "activeUsers": 10.0
   },
   {
@@ -1026,13 +1032,13 @@
    "country": "Singapore",
    "countryId": "SG",
    "region": "(not set)",
-   "activeUsers": 2691.0
+   "activeUsers": 2694.0
   },
   {
    "country": "United States",
    "countryId": "US",
    "region": "California",
-   "activeUsers": 178.0
+   "activeUsers": 180.0
   },
   {
    "country": "Brazil",
@@ -1050,7 +1056,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Other",
-   "activeUsers": 68.0
+   "activeUsers": 70.0
   },
   {
    "country": "Russia",
@@ -1104,7 +1110,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Virginia",
-   "activeUsers": 32.0
+   "activeUsers": 33.0
   },
   {
    "country": "Brazil",
@@ -1401,6 +1407,12 @@
    "activeUsers": 11.0
   },
   {
+   "country": "France",
+   "countryId": "FR",
+   "region": "Other",
+   "activeUsers": 11.0
+  },
+  {
    "country": "Indonesia",
    "countryId": "ID",
    "region": "Special Region of Yogyakarta",
@@ -1464,12 +1476,6 @@
    "country": "China",
    "countryId": "CN",
    "region": "Zhejiang",
-   "activeUsers": 10.0
-  },
-  {
-   "country": "France",
-   "countryId": "FR",
-   "region": "Other",
    "activeUsers": 10.0
   },
   {
@@ -1944,42 +1950,42 @@
  "events": [
   {
    "name": "page_view",
-   "count": 16155.0,
-   "users": 4663.0
+   "count": 16202.0,
+   "users": 4664.0
   },
   {
    "name": "session_start",
-   "count": 5166.0,
-   "users": 4651.0
+   "count": 5180.0,
+   "users": 4652.0
   },
   {
    "name": "first_visit",
-   "count": 4631.0,
-   "users": 4627.0
+   "count": 4634.0,
+   "users": 4630.0
   },
   {
    "name": "scroll",
-   "count": 1979.0,
-   "users": 1019.0
+   "count": 1987.0,
+   "users": 1020.0
   },
   {
    "name": "user_engagement",
-   "count": 900.0,
+   "count": 899.0,
    "users": 167.0
   },
   {
    "name": "export",
-   "count": 114.0,
+   "count": 113.0,
    "users": 23.0
   },
   {
    "name": "cite_ack",
-   "count": 88.0,
-   "users": 81.0
+   "count": 87.0,
+   "users": 80.0
   },
   {
    "name": "view_search_results",
-   "count": 69.0,
+   "count": 67.0,
    "users": 13.0
   },
   {
@@ -1993,14 +1999,14 @@
    "users": 3.0
   },
   {
+   "name": "share",
+   "count": 9.0,
+   "users": 5.0
+  },
+  {
    "name": "cite",
    "count": 7.0,
    "users": 3.0
-  },
-  {
-   "name": "share",
-   "count": 6.0,
-   "users": 4.0
   }
  ]
 }

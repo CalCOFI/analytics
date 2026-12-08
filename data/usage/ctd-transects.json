@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-08-10",
- "last_day": "2026-12-06",
+ "last_day": "2026-12-07",
  "totals_28d": {
-  "activeUsers": 158.0,
-  "newUsers": 134.0,
-  "sessions": 184.0,
+  "activeUsers": 154.0,
+  "newUsers": 129.0,
+  "sessions": 181.0,
   "engagedSessions": 80.0,
-  "screenPageViews": 499.0,
-  "eventCount": 1022.0,
-  "userEngagementDuration": 6452.0,
-  "avgEngagementSeconds": 40.8,
+  "screenPageViews": 500.0,
+  "eventCount": 1012.0,
+  "userEngagementDuration": 6557.0,
+  "avgEngagementSeconds": 42.6,
   "engagedSessionRate": 0.4,
   "viewsPerUser": 3.2
  },
  "delta_28d": {
-  "activeUsers": 113.5,
-  "sessions": 85.9,
+  "activeUsers": 102.6,
+  "sessions": 79.2,
   "engagedSessions": 33.3,
-  "avgEngagementSeconds": -72.7,
-  "screenPageViews": -45.1
+  "avgEngagementSeconds": -70.7,
+  "screenPageViews": -45.0
  },
  "daily": [
   {
@@ -510,6 +510,11 @@
    "date": "2026-12-06",
    "activeUsers": 4.0,
    "sessions": 4.0
+  },
+  {
+   "date": "2026-12-07",
+   "activeUsers": 1.0,
+   "sessions": 2.0
   }
  ],
  "daily_mean7": [
@@ -609,6 +614,7 @@
   3.14,
   2.86,
   2.86,
+  3.29,
   3.29
  ],
  "geo_country": [
@@ -620,7 +626,7 @@
   {
    "country": "China",
    "countryId": "CN",
-   "activeUsers": 19.0
+   "activeUsers": 20.0
   },
   {
    "country": "Singapore",
@@ -750,14 +756,14 @@
    "activeUsers": 6.0
   },
   {
-   "country": "Canada",
-   "countryId": "CA",
-   "region": "Other",
-   "activeUsers": 4.0
-  },
-  {
    "country": "China",
    "countryId": "CN",
+   "region": "Other",
+   "activeUsers": 5.0
+  },
+  {
+   "country": "Canada",
+   "countryId": "CA",
    "region": "Other",
    "activeUsers": 4.0
   },
@@ -837,17 +843,17 @@
  "events": [
   {
    "name": "page_view",
-   "count": 2280.0,
+   "count": 2282.0,
    "users": 219.0
   },
   {
    "name": "scroll",
-   "count": 366.0,
+   "count": 365.0,
    "users": 186.0
   },
   {
    "name": "session_start",
-   "count": 360.0,
+   "count": 362.0,
    "users": 211.0
   },
   {

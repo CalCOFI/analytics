@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-05-07",
- "last_day": "2026-12-06",
+ "last_day": "2026-12-07",
  "totals_28d": {
-  "activeUsers": 250.0,
-  "newUsers": 249.0,
-  "sessions": 250.0,
+  "activeUsers": 241.0,
+  "newUsers": 240.0,
+  "sessions": 241.0,
   "engagedSessions": 5.0,
-  "screenPageViews": 255.0,
-  "eventCount": 768.0,
+  "screenPageViews": 246.0,
+  "eventCount": 741.0,
   "userEngagementDuration": 172.0,
   "avgEngagementSeconds": 0.7,
   "engagedSessionRate": 0.0,
   "viewsPerUser": 1.0
  },
  "delta_28d": {
-  "activeUsers": -44.4,
-  "sessions": -45.7,
+  "activeUsers": -47.7,
+  "sessions": -48.6,
   "engagedSessions": -16.7,
   "avgEngagementSeconds": 75.0,
-  "screenPageViews": -44.6
+  "screenPageViews": -47.5
  },
  "daily": [
   {
@@ -820,6 +820,11 @@
    "date": "2026-12-06",
    "activeUsers": 8.0,
    "sessions": 8.0
+  },
+  {
+   "date": "2026-12-07",
+   "activeUsers": 5.0,
+   "sessions": 5.0
   }
  ],
  "daily_mean7": [
@@ -981,13 +986,14 @@
   16.57,
   17.43,
   18.43,
-  14.57
+  14.57,
+  11.43
  ],
  "geo_country": [
   {
    "country": "Singapore",
    "countryId": "SG",
-   "activeUsers": 1575.0
+   "activeUsers": 1579.0
   },
   {
    "country": "United States",
@@ -1225,7 +1231,7 @@
    "country": "Singapore",
    "countryId": "SG",
    "region": "(not set)",
-   "activeUsers": 1567.0
+   "activeUsers": 1574.0
   },
   {
    "country": "China",
@@ -1276,12 +1282,6 @@
    "activeUsers": 10.0
   },
   {
-   "country": "Singapore",
-   "countryId": "SG",
-   "region": "",
-   "activeUsers": 7.0
-  },
-  {
    "country": "Chile",
    "countryId": "CL",
    "region": "Other",
@@ -1304,6 +1304,12 @@
    "countryId": "AE",
    "region": "Other",
    "activeUsers": 5.0
+  },
+  {
+   "country": "Singapore",
+   "countryId": "SG",
+   "region": "",
+   "activeUsers": 4.0
   },
   {
    "country": "T\u00fcrkiye",
@@ -1573,18 +1579,18 @@
  "events": [
   {
    "name": "page_view",
-   "count": 1531.0,
-   "users": 1510.0
+   "count": 1535.0,
+   "users": 1514.0
   },
   {
    "name": "session_start",
-   "count": 1517.0,
-   "users": 1507.0
+   "count": 1521.0,
+   "users": 1511.0
   },
   {
    "name": "first_visit",
-   "count": 1505.0,
-   "users": 1505.0
+   "count": 1509.0,
+   "users": 1509.0
   },
   {
    "name": "scroll",
