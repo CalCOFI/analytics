@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-07-30",
- "last_day": "2026-12-07",
+ "last_day": "2026-12-08",
  "totals_28d": {
-  "activeUsers": 2050.0,
-  "newUsers": 2037.0,
-  "sessions": 2054.0,
-  "engagedSessions": 54.0,
-  "screenPageViews": 2060.0,
-  "eventCount": 6418.0,
-  "userEngagementDuration": 394.0,
-  "avgEngagementSeconds": 0.2,
+  "activeUsers": 1271.0,
+  "newUsers": 1258.0,
+  "sessions": 1273.0,
+  "engagedSessions": 33.0,
+  "screenPageViews": 1281.0,
+  "eventCount": 3989.0,
+  "userEngagementDuration": 368.0,
+  "avgEngagementSeconds": 0.3,
   "engagedSessionRate": 0.0,
   "viewsPerUser": 1.0
  },
  "delta_28d": {
-  "activeUsers": -71.9,
-  "sessions": -71.8,
-  "engagedSessions": -86.4,
-  "avgEngagementSeconds": -33.3,
-  "screenPageViews": -72.7
+  "activeUsers": -84.2,
+  "sessions": -84.2,
+  "engagedSessions": -92.1,
+  "avgEngagementSeconds": 0.0,
+  "screenPageViews": -84.6
  },
  "daily": [
   {
@@ -535,6 +535,11 @@
    "date": "2026-12-07",
    "activeUsers": 8.0,
    "sessions": 8.0
+  },
+  {
+   "date": "2026-12-08",
+   "activeUsers": 4.0,
+   "sessions": 4.0
   }
  ],
  "daily_mean7": [
@@ -639,7 +644,8 @@
   2.86,
   5.57,
   6.71,
-  7.71
+  7.71,
+  7.86
  ],
  "geo_country": [
   {
@@ -660,7 +666,7 @@
   {
    "country": "Brazil",
    "countryId": "BR",
-   "activeUsers": 26.0
+   "activeUsers": 28.0
   },
   {
    "country": "Colombia",
@@ -675,7 +681,7 @@
   {
    "country": "Ecuador",
    "countryId": "EC",
-   "activeUsers": 9.0
+   "activeUsers": 10.0
   },
   {
    "country": "Malaysia",
@@ -952,13 +958,13 @@
    "country": "Brazil",
    "countryId": "BR",
    "region": "Other",
-   "activeUsers": 13.0
+   "activeUsers": 14.0
   },
   {
    "country": "Brazil",
    "countryId": "BR",
    "region": "State of Sao Paulo",
-   "activeUsers": 13.0
+   "activeUsers": 14.0
   },
   {
    "country": "United States",
@@ -982,7 +988,7 @@
    "country": "Ecuador",
    "countryId": "EC",
    "region": "Other",
-   "activeUsers": 9.0
+   "activeUsers": 10.0
   },
   {
    "country": "Malaysia",
@@ -1288,18 +1294,18 @@
  "events": [
   {
    "name": "page_view",
-   "count": 9771.0,
-   "users": 9306.0
+   "count": 9774.0,
+   "users": 9308.0
   },
   {
    "name": "session_start",
-   "count": 9331.0,
-   "users": 9282.0
+   "count": 9334.0,
+   "users": 9283.0
   },
   {
    "name": "first_visit",
-   "count": 9310.0,
-   "users": 9275.0
+   "count": 9313.0,
+   "users": 9276.0
   },
   {
    "name": "scroll",
@@ -1996,11 +2002,11 @@
    }
   ],
   "totals_28d": {
-   "requests": 118212.0,
-   "bytes": 6076266755.0,
+   "requests": 111656.0,
+   "bytes": 5887975062.0,
    "clients": 4151.0,
-   "tool": 53010.0,
-   "browser": 65202.0
+   "tool": 51564.0,
+   "browser": 60092.0
   },
   "first_day": "2026-07-29",
   "top_paths": [

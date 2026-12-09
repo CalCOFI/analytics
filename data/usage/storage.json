@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-07-29",
- "last_day": "2026-12-07",
+ "last_day": "2026-12-08",
  "totals_28d": {
   "activeUsers": 34.0,
-  "newUsers": 27.0,
+  "newUsers": 26.0,
   "sessions": 39.0,
   "engagedSessions": 10.0,
-  "screenPageViews": 40.0,
-  "eventCount": 118.0,
-  "userEngagementDuration": 97.0,
-  "avgEngagementSeconds": 2.9,
+  "screenPageViews": 38.0,
+  "eventCount": 114.0,
+  "userEngagementDuration": 69.0,
+  "avgEngagementSeconds": 2.0,
   "engagedSessionRate": 0.3,
-  "viewsPerUser": 1.2
+  "viewsPerUser": 1.1
  },
  "delta_28d": {
   "activeUsers": -87.9,
-  "sessions": -86.2,
-  "engagedSessions": -28.6,
-  "avgEngagementSeconds": 141.7,
-  "screenPageViews": -86.4
+  "sessions": -86.1,
+  "engagedSessions": -16.7,
+  "avgEngagementSeconds": 100.0,
+  "screenPageViews": -86.9
  },
  "daily": [
   {
@@ -370,6 +370,11 @@
    "date": "2026-12-07",
    "activeUsers": 2.0,
    "sessions": 2.0
+  },
+  {
+   "date": "2026-12-08",
+   "activeUsers": 2.0,
+   "sessions": 3.0
   }
  ],
  "daily_mean7": [
@@ -441,13 +446,14 @@
   2.0,
   2.57,
   2.86,
+  2.57,
   2.57
  ],
  "geo_country": [
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 312.0
+   "activeUsers": 313.0
   },
   {
    "country": "China",
@@ -526,7 +532,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Other",
-   "activeUsers": 20.0
+   "activeUsers": 21.0
   },
   {
    "country": "United States",
@@ -640,18 +646,18 @@
  "events": [
   {
    "name": "page_view",
-   "count": 427.0,
-   "users": 325.0
-  },
-  {
-   "name": "session_start",
-   "count": 330.0,
+   "count": 421.0,
    "users": 319.0
   },
   {
+   "name": "session_start",
+   "count": 324.0,
+   "users": 312.0
+  },
+  {
    "name": "first_visit",
-   "count": 313.0,
-   "users": 313.0
+   "count": 306.0,
+   "users": 306.0
   },
   {
    "name": "user_engagement",
@@ -660,8 +666,8 @@
   },
   {
    "name": "scroll",
-   "count": 58.0,
-   "users": 20.0
+   "count": 57.0,
+   "users": 19.0
   },
   {
    "name": "click",
@@ -1343,11 +1349,11 @@
    }
   ],
   "totals_28d": {
-   "requests": 85826.0,
-   "bytes": 10650195148.0,
+   "requests": 83356.0,
+   "bytes": 9469662793.0,
    "clients": 1356.0,
-   "tool": 27984.0,
-   "browser": 57842.0
+   "tool": 27351.0,
+   "browser": 56005.0
   },
   "first_day": "2026-07-29",
   "top_paths": [

@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-07-28",
- "last_day": "2026-12-07",
+ "last_day": "2026-12-08",
  "totals_28d": {
   "activeUsers": 15.0,
   "newUsers": 3.0,
   "sessions": 18.0,
-  "engagedSessions": 13.0,
-  "screenPageViews": 17.0,
-  "eventCount": 50.0,
-  "userEngagementDuration": 237.0,
-  "avgEngagementSeconds": 15.8,
+  "engagedSessions": 12.0,
+  "screenPageViews": 16.0,
+  "eventCount": 47.0,
+  "userEngagementDuration": 231.0,
+  "avgEngagementSeconds": 15.4,
   "engagedSessionRate": 0.7,
   "viewsPerUser": 1.1
  },
  "delta_28d": {
-  "activeUsers": 36.4,
-  "sessions": 12.5,
-  "engagedSessions": 44.4,
-  "avgEngagementSeconds": 58.0,
-  "screenPageViews": 30.8
+  "activeUsers": 25.0,
+  "sessions": 5.9,
+  "engagedSessions": 20.0,
+  "avgEngagementSeconds": 52.5,
+  "screenPageViews": 14.3
  },
  "daily": [
   {
@@ -330,6 +330,11 @@
    "date": "2026-12-07",
    "activeUsers": 2.0,
    "sessions": 2.0
+  },
+  {
+   "date": "2026-12-08",
+   "activeUsers": 1.0,
+   "sessions": 1.0
   }
  ],
  "daily_mean7": [
@@ -393,6 +398,7 @@
   1.0,
   1.0,
   1.14,
+  1.29,
   1.29
  ],
  "geo_country": [
@@ -409,7 +415,7 @@
   {
    "country": "Singapore",
    "countryId": "SG",
-   "activeUsers": 2.0
+   "activeUsers": 3.0
   },
   {
    "country": "Belgium",
@@ -447,6 +453,12 @@
    "activeUsers": 7.0
   },
   {
+   "country": "Singapore",
+   "countryId": "SG",
+   "region": "Other",
+   "activeUsers": 2.0
+  },
+  {
    "country": "Belgium",
    "countryId": "BE",
    "region": "Other",
@@ -469,12 +481,6 @@
    "countryId": "SG",
    "region": "",
    "activeUsers": 1.0
-  },
-  {
-   "country": "Singapore",
-   "countryId": "SG",
-   "region": "Other",
-   "activeUsers": 1.0
   }
  ],
  "events": [
@@ -485,8 +491,8 @@
   },
   {
    "name": "user_engagement",
-   "count": 30.0,
-   "users": 5.0
+   "count": 31.0,
+   "users": 6.0
   },
   {
    "name": "session_start",
