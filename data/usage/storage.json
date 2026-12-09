@@ -1344,58 +1344,63 @@
    },
    {
     "date": "2026-12-08",
-    "requests": 2570.0,
-    "bytes": 11058320.0
+    "requests": 3759.0,
+    "bytes": 23677232.0
+   },
+   {
+    "date": "2026-12-09",
+    "requests": 1048.0,
+    "bytes": 262684922.0
    }
   ],
   "totals_28d": {
-   "requests": 83356.0,
-   "bytes": 9469662793.0,
+   "requests": 85593.0,
+   "bytes": 9744966627.0,
    "clients": 1356.0,
-   "tool": 27351.0,
-   "browser": 56005.0
+   "tool": 27733.0,
+   "browser": 57860.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
    {
+    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
+    "n": 82
+   },
+   {
     "path": "/",
-    "n": 55
+    "n": 53
    },
    {
     "path": "/robots.txt",
-    "n": 37
+    "n": 23
    },
    {
-    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
-    "n": 10
-   },
-   {
-    "path": "/calcofi-db/ducklake-staging/releases/v2026.11.14/parquet/obs_ctd_full/cruise_key=2006-02-31JD/",
-    "n": 5
-   },
-   {
-    "path": "/calcofi-db/ducklake-staging/releases/v2026.09.04/parquet/obs_ctd_full/cruise_key=2016-11-33P4/",
+    "path": "/calcofi-files-public/netcdf/calcofi_ctd-cast/",
     "n": 4
    },
    {
-    "path": "/calcofi-db/ducklake-staging/releases/v2026.09.04/parquet/obs_ctd_full/cruise_key=2019-07-39C2/",
+    "path": "/calcofi-files-public/manifests/",
     "n": 4
    },
    {
-    "path": "/calcofi-db/ducklake-staging/releases/v2026.09.04/parquet/obs_env/measurement_type=oxygen_ml_l_1/",
+    "path": "/calcofi-db/ducklake-staging/tables/climatology/measurement_type=oxygen_ml_l_1_cruise_corr/d4449871f1885052bfd016b8/",
     "n": 4
    },
    {
-    "path": "/calcofi-db/ducklake-staging/releases/v2026.09.04/parquet/obs_mets_full/cruise_key=2013-11-32NM/",
-    "n": 4
+    "path": "/calcofi-db/ducklake-staging/releases/v2026.11.26/",
+    "n": 3
    },
    {
-    "path": "/calcofi-db/ducklake-staging/releases/v2026.09.04/parquet/obs_mets_full/cruise_key=2017-08-33P4/",
-    "n": 4
+    "path": "/calcofi-files-public/archive/cce-lter/iron/",
+    "n": 3
    },
    {
-    "path": "/calcofi-db/ducklake-staging/releases/v2026.09.04/parquet/obs_ctd_full/cruise_key=2006-10-33RR/",
-    "n": 4
+    "path": "/calcofi-db/ducklake/releases/latest.txt",
+    "n": 3
+   },
+   {
+    "path": "/calcofi-projects/",
+    "n": 3
    }
   ]
  }

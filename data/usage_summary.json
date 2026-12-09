@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-09T07:57:44+00:00",
+ "generated": "2026-12-09T11:17:47+00:00",
  "has_data": true,
  "n_products": 24,
  "totals_28d": {
-  "engagedSessions": 798.0,
-  "activeUsers": 2836.0,
-  "sessions": 3160.0
+  "engagedSessions": 800.0,
+  "activeUsers": 2842.0,
+  "sessions": 3171.0
  },
  "n_mostly_automated": 2,
  "products": [
   {
    "slug": "explore",
    "title": "explore",
-   "engagedSessions": 220.0,
-   "activeUsers": 264.0,
-   "sessions": 388.0,
+   "engagedSessions": 221.0,
+   "activeUsers": 265.0,
+   "sessions": 390.0,
    "engagementRate": 0.6,
-   "avgEngagementSeconds": 144.8,
-   "delta": -74.9,
+   "avgEngagementSeconds": 144.4,
+   "delta": -74.8,
    "spark": [
     2.0,
     2.0,
@@ -108,19 +108,19 @@
     9.0,
     9.0,
     14.0,
-    8.0
+    9.0
    ],
    "mostly_automated": false
   },
   {
    "slug": "datasets",
    "title": "Dataset Catalog",
-   "engagedSessions": 185.0,
-   "activeUsers": 284.0,
-   "sessions": 360.0,
+   "engagedSessions": 186.0,
+   "activeUsers": 287.0,
+   "sessions": 366.0,
    "engagementRate": 0.5,
-   "avgEngagementSeconds": 36.3,
-   "delta": 60.9,
+   "avgEngagementSeconds": 36.0,
+   "delta": 61.7,
    "spark": [
     18.0,
     8.0,
@@ -211,7 +211,7 @@
     7.0,
     5.0,
     20.0,
-    17.0
+    20.0
    ],
    "mostly_automated": false
   },
@@ -219,10 +219,10 @@
    "slug": "docs",
    "title": "docs",
    "engagedSessions": 108.0,
-   "activeUsers": 187.0,
-   "sessions": 209.0,
+   "activeUsers": 189.0,
+   "sessions": 211.0,
    "engagementRate": 0.5,
-   "avgEngagementSeconds": 12.9,
+   "avgEngagementSeconds": 12.8,
    "delta": 71.4,
    "spark": [
     1.0,
@@ -314,7 +314,7 @@
     2.0,
     1.0,
     13.0,
-    12.0
+    14.0
    ],
    "mostly_automated": false
   },
@@ -426,7 +426,7 @@
    "title": "db-viz-station",
    "engagedSessions": 62.0,
    "activeUsers": 75.0,
-   "sessions": 91.0,
+   "sessions": 92.0,
    "engagementRate": 0.7,
    "avgEngagementSeconds": 71.1,
    "delta": -6.1,
