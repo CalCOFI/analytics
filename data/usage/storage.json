@@ -7,23 +7,23 @@
  "first_day": "2026-07-29",
  "last_day": "2026-12-08",
  "totals_28d": {
-  "activeUsers": 34.0,
-  "newUsers": 26.0,
-  "sessions": 39.0,
-  "engagedSessions": 10.0,
-  "screenPageViews": 38.0,
-  "eventCount": 114.0,
-  "userEngagementDuration": 69.0,
-  "avgEngagementSeconds": 2.0,
-  "engagedSessionRate": 0.3,
+  "activeUsers": 31.0,
+  "newUsers": 25.0,
+  "sessions": 33.0,
+  "engagedSessions": 7.0,
+  "screenPageViews": 33.0,
+  "eventCount": 99.0,
+  "userEngagementDuration": 50.0,
+  "avgEngagementSeconds": 1.6,
+  "engagedSessionRate": 0.2,
   "viewsPerUser": 1.1
  },
  "delta_28d": {
-  "activeUsers": -87.9,
-  "sessions": -86.1,
-  "engagedSessions": -16.7,
-  "avgEngagementSeconds": 100.0,
-  "screenPageViews": -86.9
+  "activeUsers": -89.0,
+  "sessions": -88.4,
+  "engagedSessions": -50.0,
+  "avgEngagementSeconds": 77.8,
+  "screenPageViews": -88.6
  },
  "daily": [
   {
@@ -646,22 +646,22 @@
  "events": [
   {
    "name": "page_view",
-   "count": 421.0,
-   "users": 319.0
+   "count": 417.0,
+   "users": 318.0
   },
   {
    "name": "session_start",
-   "count": 324.0,
-   "users": 312.0
+   "count": 323.0,
+   "users": 311.0
   },
   {
    "name": "first_visit",
-   "count": 306.0,
-   "users": 306.0
+   "count": 305.0,
+   "users": 305.0
   },
   {
    "name": "user_engagement",
-   "count": 95.0,
+   "count": 94.0,
    "users": 17.0
   },
   {
@@ -671,7 +671,7 @@
   },
   {
    "name": "click",
-   "count": 24.0,
+   "count": 23.0,
    "users": 3.0
   },
   {
@@ -1349,58 +1349,63 @@
    },
    {
     "date": "2026-12-09",
-    "requests": 1048.0,
-    "bytes": 262684922.0
+    "requests": 2915.0,
+    "bytes": 300654573.0
+   },
+   {
+    "date": "2026-12-10",
+    "requests": 3334.0,
+    "bytes": 484740382.0
    }
   ],
   "totals_28d": {
-   "requests": 85593.0,
-   "bytes": 9744966627.0,
+   "requests": 88519.0,
+   "bytes": 9740425115.0,
    "clients": 1356.0,
-   "tool": 27733.0,
-   "browser": 57860.0
+   "tool": 27512.0,
+   "browser": 61007.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
    {
-    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
-    "n": 82
-   },
-   {
     "path": "/",
-    "n": 53
+    "n": 58
    },
    {
     "path": "/robots.txt",
-    "n": 23
+    "n": 30
    },
    {
-    "path": "/calcofi-files-public/netcdf/calcofi_ctd-cast/",
-    "n": 4
+    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
+    "n": 13
    },
    {
-    "path": "/calcofi-files-public/manifests/",
-    "n": 4
+    "path": "/calcofi-files-public/netcdf/calcofi_bottle/4ae442303d6dda485a27fce1/calcofi_bottle.nc",
+    "n": 5
    },
    {
-    "path": "/calcofi-db/ducklake-staging/tables/climatology/measurement_type=oxygen_ml_l_1_cruise_corr/d4449871f1885052bfd016b8/",
-    "n": 4
+    "path": "/calcofi-files-public/netcdf/calcofi_dic/879961f32fa8f1ac0f32716e/calcofi_dic.nc",
+    "n": 5
    },
    {
-    "path": "/calcofi-db/ducklake-staging/releases/v2026.11.26/",
-    "n": 3
+    "path": "/calcofi-db/ducklake/tables/climatology/measurement_type=c14_dark/9b1248ab3ed007ed97ef2ef0/",
+    "n": 5
    },
    {
-    "path": "/calcofi-files-public/archive/cce-lter/iron/",
-    "n": 3
+    "path": "/calcofi-files-public/netcdf/cce-lter_iron/",
+    "n": 5
    },
    {
-    "path": "/calcofi-db/ducklake/releases/latest.txt",
-    "n": 3
+    "path": "/calcofi-db/ducklake/tables/climatology/measurement_type=oxygen_umol_kg/f2d779e50b6707a12f73fab0/",
+    "n": 5
    },
    {
-    "path": "/calcofi-projects/",
-    "n": 3
+    "path": "/calcofi-db/ducklake/tables/climatology/measurement_type=oxygen_umol_kg/ed4dbfb9231bb160dbc081ca/",
+    "n": 5
+   },
+   {
+    "path": "/calcofi-db/ducklake/tables/climatology/measurement_type=salinity_1/dc32c731ff4e2d5f64f16dd6/",
+    "n": 5
    }
   ]
  }

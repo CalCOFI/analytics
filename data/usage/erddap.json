@@ -7,23 +7,23 @@
  "first_day": "2026-07-30",
  "last_day": "2026-12-08",
  "totals_28d": {
-  "activeUsers": 1271.0,
-  "newUsers": 1258.0,
-  "sessions": 1273.0,
-  "engagedSessions": 33.0,
-  "screenPageViews": 1281.0,
-  "eventCount": 3989.0,
-  "userEngagementDuration": 368.0,
-  "avgEngagementSeconds": 0.3,
+  "activeUsers": 1074.0,
+  "newUsers": 1063.0,
+  "sessions": 1076.0,
+  "engagedSessions": 25.0,
+  "screenPageViews": 1083.0,
+  "eventCount": 3365.0,
+  "userEngagementDuration": 215.0,
+  "avgEngagementSeconds": 0.2,
   "engagedSessionRate": 0.0,
   "viewsPerUser": 1.0
  },
  "delta_28d": {
-  "activeUsers": -84.2,
-  "sessions": -84.2,
-  "engagedSessions": -92.1,
-  "avgEngagementSeconds": 0.0,
-  "screenPageViews": -84.6
+  "activeUsers": -87.0,
+  "sessions": -87.0,
+  "engagedSessions": -94.0,
+  "avgEngagementSeconds": -33.3,
+  "screenPageViews": -87.2
  },
  "daily": [
   {
@@ -1294,18 +1294,18 @@
  "events": [
   {
    "name": "page_view",
-   "count": 9774.0,
-   "users": 9308.0
+   "count": 9770.0,
+   "users": 9305.0
   },
   {
    "name": "session_start",
-   "count": 9334.0,
-   "users": 9283.0
+   "count": 9332.0,
+   "users": 9282.0
   },
   {
    "name": "first_visit",
-   "count": 9313.0,
-   "users": 9276.0
+   "count": 9311.0,
+   "users": 9275.0
   },
   {
    "name": "scroll",
@@ -1314,8 +1314,8 @@
   },
   {
    "name": "user_engagement",
-   "count": 310.0,
-   "users": 64.0
+   "count": 308.0,
+   "users": 63.0
   },
   {
    "name": "form_start",
@@ -2002,58 +2002,63 @@
    },
    {
     "date": "2026-12-09",
-    "requests": 1917.0,
-    "bytes": 65352908.0
+    "requests": 4122.0,
+    "bytes": 123882018.0
+   },
+   {
+    "date": "2026-12-10",
+    "requests": 2146.0,
+    "bytes": 61923508.0
    }
   ],
   "totals_28d": {
-   "requests": 121098.0,
-   "bytes": 6477788418.0,
+   "requests": 119086.0,
+   "bytes": 6430208520.0,
    "clients": 4151.0,
-   "tool": 59343.0,
-   "browser": 61755.0
+   "tool": 59061.0,
+   "browser": 60025.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
    {
-    "path": "/erddap/tabledap/swfsc_ichthyo.subset",
-    "n": 461
+    "path": "/erddap/tabledap/swfsc_ichthyo.graph",
+    "n": 278
    },
    {
     "path": "/erddap/tabledap/swfsc_ichthyo.html",
-    "n": 457
+    "n": 258
    },
    {
-    "path": "/erddap/tabledap/calcofi_phytoplankton.html",
-    "n": 98
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_phytoplankton.subset",
-    "n": 90
+    "path": "/erddap/tabledap/swfsc_ichthyo.subset",
+    "n": 240
    },
    {
     "path": "/erddap/index.html",
-    "n": 53
+    "n": 64
    },
    {
-    "path": "/erddap/tabledap/swfsc_ichthyo.graph",
+    "path": "/erddap/tabledap/calcofi_phytoplankton.graph",
     "n": 40
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_phytoplankton.html",
+    "n": 38
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_phytoplankton.subset",
+    "n": 37
+   },
+   {
+    "path": "/robots.txt",
+    "n": 30
    },
    {
     "path": "/favicon.ico",
     "n": 29
    },
    {
-    "path": "/robots.txt",
-    "n": 25
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_bottle.csv",
-    "n": 17
-   },
-   {
-    "path": "/erddap/tabledap/sio_mesopelagic-fish.html",
-    "n": 16
+    "path": "/erddap/images/erddap2.css",
+    "n": 24
    }
   ]
  }

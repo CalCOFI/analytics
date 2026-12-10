@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-07-28",
- "last_day": "2026-12-08",
+ "last_day": "2026-12-09",
  "totals_28d": {
-  "activeUsers": 30.0,
+  "activeUsers": 28.0,
   "newUsers": 23.0,
-  "sessions": 30.0,
-  "engagedSessions": 9.0,
-  "screenPageViews": 32.0,
-  "eventCount": 92.0,
-  "userEngagementDuration": 423.0,
-  "avgEngagementSeconds": 14.1,
-  "engagedSessionRate": 0.3,
+  "sessions": 28.0,
+  "engagedSessions": 7.0,
+  "screenPageViews": 30.0,
+  "eventCount": 88.0,
+  "userEngagementDuration": 367.0,
+  "avgEngagementSeconds": 13.1,
+  "engagedSessionRate": 0.2,
   "viewsPerUser": 1.1
  },
  "delta_28d": {
-  "activeUsers": -25.0,
-  "sessions": -30.2,
-  "engagedSessions": -57.1,
-  "avgEngagementSeconds": -58.3,
-  "screenPageViews": -31.9
+  "activeUsers": -31.7,
+  "sessions": -36.4,
+  "engagedSessions": -68.2,
+  "avgEngagementSeconds": -62.2,
+  "screenPageViews": -37.5
  },
  "daily": [
   {
@@ -455,6 +455,11 @@
    "date": "2026-12-08",
    "activeUsers": 2.0,
    "sessions": 2.0
+  },
+  {
+   "date": "2026-12-09",
+   "activeUsers": 1.0,
+   "sessions": 1.0
   }
  ],
  "daily_mean7": [
@@ -543,7 +548,8 @@
   1.43,
   1.86,
   2.0,
-  2.14
+  2.14,
+  1.86
  ],
  "geo_country": [
   {
@@ -599,6 +605,11 @@
   {
    "country": "North Macedonia",
    "countryId": "MK",
+   "activeUsers": 1.0
+  },
+  {
+   "country": "Portugal",
+   "countryId": "PT",
    "activeUsers": 1.0
   }
  ],
@@ -700,6 +711,12 @@
    "activeUsers": 1.0
   },
   {
+   "country": "Portugal",
+   "countryId": "PT",
+   "region": "Other",
+   "activeUsers": 1.0
+  },
+  {
    "country": "Singapore",
    "countryId": "SG",
    "region": "",
@@ -709,27 +726,27 @@
  "events": [
   {
    "name": "page_view",
-   "count": 124.0,
-   "users": 96.0
+   "count": 120.0,
+   "users": 93.0
   },
   {
    "name": "session_start",
-   "count": 79.0,
-   "users": 77.0
+   "count": 76.0,
+   "users": 74.0
   },
   {
    "name": "first_visit",
-   "count": 73.0,
-   "users": 73.0
+   "count": 69.0,
+   "users": 69.0
   },
   {
    "name": "user_engagement",
-   "count": 60.0,
-   "users": 37.0
+   "count": 57.0,
+   "users": 36.0
   },
   {
    "name": "scroll",
-   "count": 25.0,
+   "count": 24.0,
    "users": 20.0
   },
   {

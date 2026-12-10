@@ -5,25 +5,25 @@
  "property": "apps",
  "has_data": true,
  "first_day": "2026-08-28",
- "last_day": "2026-12-08",
+ "last_day": "2026-12-09",
  "totals_28d": {
-  "activeUsers": 265.0,
-  "newUsers": 170.0,
-  "sessions": 390.0,
-  "engagedSessions": 221.0,
-  "screenPageViews": 3134.0,
-  "eventCount": 4502.0,
-  "userEngagementDuration": 38271.0,
-  "avgEngagementSeconds": 144.4,
+  "activeUsers": 255.0,
+  "newUsers": 166.0,
+  "sessions": 372.0,
+  "engagedSessions": 207.0,
+  "screenPageViews": 3019.0,
+  "eventCount": 4331.0,
+  "userEngagementDuration": 36984.0,
+  "avgEngagementSeconds": 145.0,
   "engagedSessionRate": 0.6,
   "viewsPerUser": 11.8
  },
  "delta_28d": {
-  "activeUsers": -94.0,
-  "sessions": -91.4,
-  "engagedSessions": -74.8,
-  "avgEngagementSeconds": 796.9,
-  "screenPageViews": -68.1
+  "activeUsers": -94.3,
+  "sessions": -91.9,
+  "engagedSessions": -76.7,
+  "avgEngagementSeconds": 800.6,
+  "screenPageViews": -69.4
  },
  "daily": [
   {
@@ -510,6 +510,11 @@
    "date": "2026-12-08",
    "activeUsers": 9.0,
    "sessions": 17.0
+  },
+  {
+   "date": "2026-12-09",
+   "activeUsers": 7.0,
+   "sessions": 9.0
   }
  ],
  "daily_mean7": [
@@ -609,7 +614,8 @@
   14.0,
   9.57,
   8.71,
-  9.14
+  9.14,
+  9.43
  ],
  "geo_country": [
   {
@@ -620,7 +626,7 @@
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 373.0
+   "activeUsers": 379.0
   },
   {
    "country": "Brazil",
@@ -1044,7 +1050,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "California",
-   "activeUsers": 182.0
+   "activeUsers": 186.0
   },
   {
    "country": "Brazil",
@@ -1062,7 +1068,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Other",
-   "activeUsers": 70.0
+   "activeUsers": 71.0
   },
   {
    "country": "Russia",
@@ -1365,6 +1371,12 @@
    "activeUsers": 13.0
   },
   {
+   "country": "United States",
+   "countryId": "US",
+   "region": "Washington",
+   "activeUsers": 13.0
+  },
+  {
    "country": "Belarus",
    "countryId": "BY",
    "region": "Other",
@@ -1386,12 +1398,6 @@
    "country": "Tunisia",
    "countryId": "TN",
    "region": "Tunis Governorate",
-   "activeUsers": 12.0
-  },
-  {
-   "country": "United States",
-   "countryId": "US",
-   "region": "Washington",
    "activeUsers": 12.0
   },
   {
@@ -1956,47 +1962,47 @@
  "events": [
   {
    "name": "page_view",
-   "count": 16112.0,
-   "users": 4670.0
+   "count": 15970.0,
+   "users": 4663.0
   },
   {
    "name": "session_start",
-   "count": 5193.0,
-   "users": 4658.0
+   "count": 5180.0,
+   "users": 4652.0
   },
   {
    "name": "first_visit",
-   "count": 4640.0,
-   "users": 4636.0
+   "count": 4634.0,
+   "users": 4629.0
   },
   {
    "name": "scroll",
-   "count": 1984.0,
-   "users": 1024.0
+   "count": 1970.0,
+   "users": 1016.0
   },
   {
    "name": "user_engagement",
-   "count": 901.0,
-   "users": 168.0
+   "count": 886.0,
+   "users": 166.0
   },
   {
    "name": "export",
-   "count": 114.0,
+   "count": 113.0,
    "users": 24.0
   },
   {
    "name": "cite_ack",
-   "count": 89.0,
-   "users": 82.0
+   "count": 87.0,
+   "users": 80.0
   },
   {
    "name": "view_search_results",
-   "count": 67.0,
+   "count": 66.0,
    "users": 13.0
   },
   {
    "name": "click",
-   "count": 26.0,
+   "count": 30.0,
    "users": 9.0
   },
   {
