@@ -7,23 +7,23 @@
  "first_day": "2026-07-30",
  "last_day": "2026-12-08",
  "totals_28d": {
-  "activeUsers": 1074.0,
-  "newUsers": 1063.0,
-  "sessions": 1076.0,
-  "engagedSessions": 25.0,
-  "screenPageViews": 1083.0,
-  "eventCount": 3365.0,
-  "userEngagementDuration": 215.0,
-  "avgEngagementSeconds": 0.2,
-  "engagedSessionRate": 0.0,
-  "viewsPerUser": 1.0
+  "activeUsers": 109.0,
+  "newUsers": 98.0,
+  "sessions": 111.0,
+  "engagedSessions": 10.0,
+  "screenPageViews": 118.0,
+  "eventCount": 356.0,
+  "userEngagementDuration": 200.0,
+  "avgEngagementSeconds": 1.8,
+  "engagedSessionRate": 0.1,
+  "viewsPerUser": 1.1
  },
  "delta_28d": {
-  "activeUsers": -87.0,
-  "sessions": -87.0,
-  "engagedSessions": -94.0,
-  "avgEngagementSeconds": -33.3,
-  "screenPageViews": -87.2
+  "activeUsers": -98.8,
+  "sessions": -98.8,
+  "engagedSessions": -97.7,
+  "avgEngagementSeconds": 500.0,
+  "screenPageViews": -98.7
  },
  "daily": [
   {
@@ -2007,58 +2007,63 @@
    },
    {
     "date": "2026-12-10",
-    "requests": 2146.0,
-    "bytes": 61923508.0
+    "requests": 5705.0,
+    "bytes": 154834432.0
+   },
+   {
+    "date": "2026-12-11",
+    "requests": 1034.0,
+    "bytes": 22193447.0
    }
   ],
   "totals_28d": {
-   "requests": 119086.0,
-   "bytes": 6430208520.0,
+   "requests": 118476.0,
+   "bytes": 6153563104.0,
    "clients": 4151.0,
-   "tool": 59061.0,
-   "browser": 60025.0
+   "tool": 59710.0,
+   "browser": 58766.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
    {
     "path": "/erddap/tabledap/swfsc_ichthyo.graph",
-    "n": 278
+    "n": 119
    },
    {
     "path": "/erddap/tabledap/swfsc_ichthyo.html",
-    "n": 258
+    "n": 99
    },
    {
     "path": "/erddap/tabledap/swfsc_ichthyo.subset",
-    "n": 240
+    "n": 90
    },
    {
     "path": "/erddap/index.html",
-    "n": 64
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_phytoplankton.graph",
-    "n": 40
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_phytoplankton.html",
-    "n": 38
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_phytoplankton.subset",
-    "n": 37
-   },
-   {
-    "path": "/robots.txt",
-    "n": 30
+    "n": 49
    },
    {
     "path": "/favicon.ico",
     "n": 29
    },
    {
+    "path": "/robots.txt",
+    "n": 29
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_ctd-cast.graph",
+    "n": 22
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_ctd-cast.html",
+    "n": 21
+   },
+   {
     "path": "/erddap/images/erddap2.css",
-    "n": 24
+    "n": 20
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_ctd-cast.subset",
+    "n": 19
    }
   ]
  }

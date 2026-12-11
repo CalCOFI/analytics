@@ -1354,58 +1354,63 @@
    },
    {
     "date": "2026-12-10",
-    "requests": 3334.0,
-    "bytes": 484740382.0
+    "requests": 6236.0,
+    "bytes": 675025308.0
+   },
+   {
+    "date": "2026-12-11",
+    "requests": 2082.0,
+    "bytes": 726802740.0
    }
   ],
   "totals_28d": {
-   "requests": 88519.0,
-   "bytes": 9740425115.0,
+   "requests": 91173.0,
+   "bytes": 9820300051.0,
    "clients": 1356.0,
-   "tool": 27512.0,
-   "browser": 61007.0
+   "tool": 27851.0,
+   "browser": 63322.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
    {
     "path": "/",
-    "n": 58
+    "n": 50
    },
    {
     "path": "/robots.txt",
-    "n": 30
+    "n": 43
    },
    {
-    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
+    "path": "/calcofi-db/ducklake-staging/tables/climatology/measurement_type=oxygen_ml_l_ave_cruise_corr/9f74515be43228ae841bb7e3/",
     "n": 13
    },
    {
-    "path": "/calcofi-files-public/netcdf/calcofi_bottle/4ae442303d6dda485a27fce1/calcofi_bottle.nc",
+    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
+    "n": 6
+   },
+   {
+    "path": "/calcofi-files-public/netcdf/calcofi_bottle/ca499d69722438cf55c8f819/calcofi_bottle.nc",
+    "n": 6
+   },
+   {
+    "path": "/calcofi-db/ducklake/tables/obs_ctd_full/cruise_key=2023-01-33UD/c3da834197ff6fb89a5e112d/",
     "n": 5
    },
    {
-    "path": "/calcofi-files-public/netcdf/calcofi_dic/879961f32fa8f1ac0f32716e/calcofi_dic.nc",
-    "n": 5
+    "path": "/calcofi-db/ducklake/tables/obs_ctd_full/cruise_key=1998-02-31JD/ac8c8f41e60102619a950561/",
+    "n": 4
    },
    {
-    "path": "/calcofi-db/ducklake/tables/climatology/measurement_type=c14_dark/9b1248ab3ed007ed97ef2ef0/",
-    "n": 5
+    "path": "/calcofi-db/ducklake/tables/obs_ctd_full/cruise_key=1998-12-32QU/be96e7bcdb6f5c02010de6dd/",
+    "n": 4
    },
    {
-    "path": "/calcofi-files-public/netcdf/cce-lter_iron/",
-    "n": 5
+    "path": "/calcofi-files-public/netcdf/calcofi_ctd-cast/v2026.08.04/",
+    "n": 4
    },
    {
-    "path": "/calcofi-db/ducklake/tables/climatology/measurement_type=oxygen_umol_kg/f2d779e50b6707a12f73fab0/",
-    "n": 5
-   },
-   {
-    "path": "/calcofi-db/ducklake/tables/climatology/measurement_type=oxygen_umol_kg/ed4dbfb9231bb160dbc081ca/",
-    "n": 5
-   },
-   {
-    "path": "/calcofi-db/ducklake/tables/climatology/measurement_type=salinity_1/dc32c731ff4e2d5f64f16dd6/",
-    "n": 5
+    "path": "/calcofi-db/ducklake/tables/obs_ctd_full/cruise_key=2020-01-33UD/23ec5de9903b13cf0886a294/",
+    "n": 4
    }
   ]
  }

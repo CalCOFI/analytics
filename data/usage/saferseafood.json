@@ -7,23 +7,23 @@
  "first_day": "2026-05-07",
  "last_day": "20260727",
  "totals_28d": {
-  "activeUsers": 11.0,
+  "activeUsers": 10.0,
   "newUsers": 7.0,
-  "sessions": 13.0,
-  "engagedSessions": 7.0,
-  "screenPageViews": 19.0,
-  "eventCount": 58.0,
-  "userEngagementDuration": 280.0,
-  "avgEngagementSeconds": 25.5,
+  "sessions": 12.0,
+  "engagedSessions": 6.0,
+  "screenPageViews": 18.0,
+  "eventCount": 55.0,
+  "userEngagementDuration": 339.0,
+  "avgEngagementSeconds": 33.9,
   "engagedSessionRate": 0.5,
-  "viewsPerUser": 1.7
+  "viewsPerUser": 1.8
  },
  "delta_28d": {
-  "activeUsers": -45.0,
-  "sessions": -43.5,
-  "engagedSessions": 16.7,
-  "avgEngagementSeconds": 13.8,
-  "screenPageViews": -13.6
+  "activeUsers": -54.5,
+  "sessions": -52.0,
+  "engagedSessions": -25.0,
+  "avgEngagementSeconds": 50.0,
+  "screenPageViews": -28.0
  },
  "daily": [
   {
@@ -322,6 +322,11 @@
    "sessions": 1.0
   },
   {
+   "date": "2026-12-10",
+   "activeUsers": 1.0,
+   "sessions": 1.0
+  },
+  {
    "date": "20260507",
    "activeUsers": 2.0,
    "sessions": 3.0
@@ -517,8 +522,9 @@
   1.43,
   1.43,
   1.29,
-  1.43,
   1.29,
+  1.29,
+  1.14,
   1.14,
   1.29,
   1.29,
@@ -549,7 +555,7 @@
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 42.0
+   "activeUsers": 43.0
   },
   {
    "country": "Canada",
@@ -582,7 +588,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "California",
-   "activeUsers": 24.0
+   "activeUsers": 25.0
   },
   {
    "country": "United States",
@@ -636,23 +642,23 @@
  "events": [
   {
    "name": "page_view",
-   "count": 49.0,
-   "users": 32.0
+   "count": 51.0,
+   "users": 33.0
   },
   {
    "name": "session_start",
-   "count": 45.0,
-   "users": 32.0
+   "count": 46.0,
+   "users": 33.0
   },
   {
    "name": "first_visit",
-   "count": 31.0,
-   "users": 31.0
+   "count": 32.0,
+   "users": 32.0
   },
   {
    "name": "user_engagement",
-   "count": 24.0,
-   "users": 17.0
+   "count": 26.0,
+   "users": 18.0
   },
   {
    "name": "scroll",

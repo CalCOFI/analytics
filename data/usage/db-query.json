@@ -7,23 +7,23 @@
  "first_day": "2026-05-19",
  "last_day": "20260728",
  "totals_28d": {
-  "activeUsers": 51.0,
-  "newUsers": 45.0,
-  "sessions": 54.0,
-  "engagedSessions": 8.0,
-  "screenPageViews": 55.0,
-  "eventCount": 321.0,
-  "userEngagementDuration": 631.0,
-  "avgEngagementSeconds": 12.4,
+  "activeUsers": 47.0,
+  "newUsers": 43.0,
+  "sessions": 50.0,
+  "engagedSessions": 7.0,
+  "screenPageViews": 51.0,
+  "eventCount": 303.0,
+  "userEngagementDuration": 627.0,
+  "avgEngagementSeconds": 13.3,
   "engagedSessionRate": 0.1,
   "viewsPerUser": 1.1
  },
  "delta_28d": {
-  "activeUsers": -49.0,
-  "sessions": -48.1,
-  "engagedSessions": -46.7,
-  "avgEngagementSeconds": 30.5,
-  "screenPageViews": -50.0
+  "activeUsers": -55.7,
+  "sessions": -54.5,
+  "engagedSessions": -56.2,
+  "avgEngagementSeconds": 47.8,
+  "screenPageViews": -56.0
  },
  "daily": [
   {
@@ -597,6 +597,11 @@
    "sessions": 2.0
   },
   {
+   "date": "2026-12-10",
+   "activeUsers": 2.0,
+   "sessions": 2.0
+  },
+  {
    "date": "20260519",
    "activeUsers": 1.0,
    "sessions": 1.0
@@ -882,10 +887,11 @@
   1.0,
   1.14,
   1.29,
+  1.43,
+  1.43,
+  1.43,
   1.29,
   1.29,
-  1.14,
-  1.14,
   1.14,
   1.0,
   1.0,
@@ -921,7 +927,7 @@
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 138.0
+   "activeUsers": 140.0
   },
   {
    "country": "Singapore",
@@ -974,7 +980,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Oregon",
-   "activeUsers": 97.0
+   "activeUsers": 99.0
   },
   {
    "country": "United States",
@@ -1076,23 +1082,23 @@
  "events": [
   {
    "name": "page_view",
-   "count": 205.0,
-   "users": 164.0
+   "count": 204.0,
+   "users": 166.0
   },
   {
    "name": "scroll",
-   "count": 189.0,
-   "users": 149.0
-  },
-  {
-   "name": "query_view",
-   "count": 177.0,
-   "users": 113.0
+   "count": 188.0,
+   "users": 151.0
   },
   {
    "name": "session_start",
+   "count": 175.0,
+   "users": 162.0
+  },
+  {
+   "name": "query_view",
    "count": 174.0,
-   "users": 160.0
+   "users": 113.0
   },
   {
    "name": "query_run",
@@ -1101,8 +1107,8 @@
   },
   {
    "name": "first_visit",
-   "count": 152.0,
-   "users": 152.0
+   "count": 154.0,
+   "users": 154.0
   },
   {
    "name": "query_success",
@@ -1116,7 +1122,7 @@
   },
   {
    "name": "user_engagement",
-   "count": 73.0,
+   "count": 71.0,
    "users": 43.0
   },
   {
