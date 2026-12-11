@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-11T11:18:43+00:00",
+ "generated": "2026-12-11T12:20:14+00:00",
  "has_data": true,
  "n_products": 24,
  "totals_28d": {
-  "engagedSessions": 698.0,
-  "activeUsers": 1542.0,
-  "sessions": 1844.0
+  "engagedSessions": 717.0,
+  "activeUsers": 1573.0,
+  "sessions": 1890.0
  },
  "n_mostly_automated": 1,
  "products": [
@@ -115,14 +115,13 @@
   {
    "slug": "datasets",
    "title": "Dataset Catalog",
-   "engagedSessions": 183.0,
-   "activeUsers": 285.0,
-   "sessions": 367.0,
+   "engagedSessions": 196.0,
+   "activeUsers": 295.0,
+   "sessions": 391.0,
    "engagementRate": 0.5,
-   "avgEngagementSeconds": 37.4,
-   "delta": 56.4,
+   "avgEngagementSeconds": 43.2,
+   "delta": 67.5,
    "spark": [
-    2.0,
     2.0,
     12.0,
     6.0,
@@ -211,6 +210,7 @@
     20.0,
     20.0,
     13.0,
+    10.0,
     1.0
    ],
    "mostly_automated": false
@@ -219,14 +219,12 @@
    "slug": "docs",
    "title": "docs",
    "engagedSessions": 93.0,
-   "activeUsers": 162.0,
-   "sessions": 176.0,
+   "activeUsers": 165.0,
+   "sessions": 179.0,
    "engagementRate": 0.5,
-   "avgEngagementSeconds": 13.9,
+   "avgEngagementSeconds": 13.7,
    "delta": 22.4,
    "spark": [
-    3.0,
-    3.0,
     4.0,
     23.0,
     15.0,
@@ -314,21 +312,22 @@
     1.0,
     13.0,
     14.0,
-    2.0
+    2.0,
+    2.0,
+    1.0
    ],
    "mostly_automated": false
   },
   {
    "slug": "db-viz-station",
    "title": "db-viz-station",
-   "engagedSessions": 59.0,
-   "activeUsers": 71.0,
-   "sessions": 90.0,
+   "engagedSessions": 61.0,
+   "activeUsers": 73.0,
+   "sessions": 92.0,
    "engagementRate": 0.7,
-   "avgEngagementSeconds": 71.6,
-   "delta": -13.2,
+   "avgEngagementSeconds": 73.9,
+   "delta": -10.3,
    "spark": [
-    6.0,
     2.0,
     3.0,
     2.0,
@@ -417,21 +416,21 @@
     1.0,
     9.0,
     4.0,
-    3.0
+    3.0,
+    2.0
    ],
    "mostly_automated": false
   },
   {
    "slug": "ctd-transects",
    "title": "ctd-transects",
-   "engagedSessions": 44.0,
-   "activeUsers": 94.0,
-   "sessions": 109.0,
+   "engagedSessions": 46.0,
+   "activeUsers": 97.0,
+   "sessions": 113.0,
    "engagementRate": 0.4,
-   "avgEngagementSeconds": 33.6,
-   "delta": -50.6,
+   "avgEngagementSeconds": 34.9,
+   "delta": -48.3,
    "spark": [
-    1.0,
     1.0,
     5.0,
     13.0,
@@ -520,21 +519,21 @@
     4.0,
     4.0,
     1.0,
-    2.0
+    2.0,
+    3.0
    ],
    "mostly_automated": false
   },
   {
    "slug": "ucla-monitoring-map",
    "title": "CA Ocean & Coastal Monitoring Map",
-   "engagedSessions": 24.0,
-   "activeUsers": 61.0,
-   "sessions": 93.0,
+   "engagedSessions": 25.0,
+   "activeUsers": 64.0,
+   "sessions": 96.0,
    "engagementRate": 0.3,
-   "avgEngagementSeconds": 19.4,
-   "delta": -20.0,
+   "avgEngagementSeconds": 18.5,
+   "delta": -16.7,
    "spark": [
-    16.0,
     14.0,
     3.0,
     4.0,
@@ -623,21 +622,21 @@
     1.0,
     2.0,
     3.0,
-    1.0
+    1.0,
+    3.0
    ],
    "mostly_automated": false
   },
   {
    "slug": "erddap",
    "title": "erddap",
-   "engagedSessions": 10.0,
-   "activeUsers": 109.0,
-   "sessions": 111.0,
+   "engagedSessions": 11.0,
+   "activeUsers": 111.0,
+   "sessions": 113.0,
    "engagementRate": 0.1,
-   "avgEngagementSeconds": 1.8,
-   "delta": -97.7,
+   "avgEngagementSeconds": 4.8,
+   "delta": -97.5,
    "spark": [
-    1.0,
     1.0,
     4.0,
     4.0,
@@ -726,7 +725,8 @@
     21.0,
     9.0,
     8.0,
-    4.0
+    4.0,
+    2.0
    ],
    "mostly_automated": false
   },
@@ -734,13 +734,12 @@
    "slug": "calcofi4r",
    "title": "calcofi4r",
    "engagedSessions": 10.0,
-   "activeUsers": 94.0,
-   "sessions": 95.0,
+   "activeUsers": 95.0,
+   "sessions": 96.0,
    "engagementRate": 0.1,
    "avgEngagementSeconds": 1.5,
    "delta": 42.9,
    "spark": [
-    6.0,
     3.0,
     1.0,
     2.0,
@@ -829,7 +828,8 @@
     2.0,
     7.0,
     2.0,
-    8.0
+    8.0,
+    1.0
    ],
    "mostly_automated": false
   },
@@ -1304,10 +1304,10 @@
    "slug": "db-schema",
    "title": "db-schema",
    "engagedSessions": 7.0,
-   "activeUsers": 28.0,
-   "sessions": 28.0,
+   "activeUsers": 29.0,
+   "sessions": 29.0,
    "engagementRate": 0.2,
-   "avgEngagementSeconds": 13.1,
+   "avgEngagementSeconds": 12.7,
    "delta": -66.7,
    "spark": [
     1.0,
@@ -1396,6 +1396,7 @@
     4.0,
     2.0,
     2.0,
+    1.0,
     1.0
    ],
    "mostly_automated": false
@@ -1504,13 +1505,12 @@
    "slug": "calcofi4db",
    "title": "calcofi4db",
    "engagedSessions": 5.0,
-   "activeUsers": 223.0,
-   "sessions": 224.0,
+   "activeUsers": 229.0,
+   "sessions": 230.0,
    "engagementRate": 0.0,
    "avgEngagementSeconds": 0.8,
    "delta": 25.0,
    "spark": [
-    3.0,
     153.0,
     23.0,
     255.0,
@@ -1599,7 +1599,8 @@
     8.0,
     6.0,
     11.0,
-    5.0
+    5.0,
+    6.0
    ],
    "mostly_automated": true
   },
