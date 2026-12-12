@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-07-30",
- "last_day": "2026-12-10",
+ "last_day": "2026-12-11",
  "totals_28d": {
-  "activeUsers": 111.0,
-  "newUsers": 99.0,
-  "sessions": 113.0,
-  "engagedSessions": 11.0,
-  "screenPageViews": 134.0,
-  "eventCount": 401.0,
-  "userEngagementDuration": 532.0,
-  "avgEngagementSeconds": 4.8,
+  "activeUsers": 99.0,
+  "newUsers": 88.0,
+  "sessions": 101.0,
+  "engagedSessions": 10.0,
+  "screenPageViews": 119.0,
+  "eventCount": 359.0,
+  "userEngagementDuration": 512.0,
+  "avgEngagementSeconds": 5.2,
   "engagedSessionRate": 0.1,
   "viewsPerUser": 1.2
  },
  "delta_28d": {
-  "activeUsers": -98.8,
-  "sessions": -98.8,
-  "engagedSessions": -97.5,
-  "avgEngagementSeconds": 1500.0,
-  "screenPageViews": -98.6
+  "activeUsers": -98.9,
+  "sessions": -98.9,
+  "engagedSessions": -97.7,
+  "avgEngagementSeconds": 2500.0,
+  "screenPageViews": -98.7
  },
  "daily": [
   {
@@ -545,6 +545,11 @@
    "date": "2026-12-10",
    "activeUsers": 2.0,
    "sessions": 2.0
+  },
+  {
+   "date": "2026-12-11",
+   "activeUsers": 2.0,
+   "sessions": 2.0
   }
  ],
  "daily_mean7": [
@@ -651,6 +656,7 @@
   6.71,
   7.71,
   7.86,
+  7.71,
   7.71
  ],
  "geo_country": [
@@ -667,7 +673,7 @@
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 281.0
+   "activeUsers": 282.0
   },
   {
    "country": "Brazil",
@@ -934,7 +940,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Other",
-   "activeUsers": 93.0
+   "activeUsers": 94.0
   },
   {
    "country": "China",
@@ -1306,18 +1312,18 @@
  "events": [
   {
    "name": "page_view",
-   "count": 9772.0,
-   "users": 9306.0
+   "count": 9774.0,
+   "users": 9310.0
   },
   {
    "name": "session_start",
-   "count": 9332.0,
-   "users": 9283.0
+   "count": 9334.0,
+   "users": 9287.0
   },
   {
    "name": "first_visit",
-   "count": 9311.0,
-   "users": 9276.0
+   "count": 9313.0,
+   "users": 9280.0
   },
   {
    "name": "scroll",
@@ -2024,58 +2030,63 @@
    },
    {
     "date": "2026-12-11",
-    "requests": 1034.0,
-    "bytes": 22193447.0
+    "requests": 2913.0,
+    "bytes": 52749354.0
+   },
+   {
+    "date": "2026-12-12",
+    "requests": 1194.0,
+    "bytes": 14311396.0
    }
   ],
   "totals_28d": {
-   "requests": 118476.0,
-   "bytes": 6153563104.0,
+   "requests": 118228.0,
+   "bytes": 6119322686.0,
    "clients": 4151.0,
-   "tool": 59710.0,
-   "browser": 58766.0
+   "tool": 60038.0,
+   "browser": 58190.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
    {
-    "path": "/erddap/tabledap/swfsc_ichthyo.graph",
-    "n": 119
-   },
-   {
-    "path": "/erddap/tabledap/swfsc_ichthyo.html",
-    "n": 99
+    "path": "/erddap/index.html",
+    "n": 52
    },
    {
     "path": "/erddap/tabledap/swfsc_ichthyo.subset",
-    "n": 90
+    "n": 44
    },
    {
-    "path": "/erddap/index.html",
-    "n": 49
+    "path": "/erddap/tabledap/swfsc_ichthyo.graph",
+    "n": 43
    },
    {
     "path": "/favicon.ico",
-    "n": 29
+    "n": 33
    },
    {
     "path": "/robots.txt",
+    "n": 32
+   },
+   {
+    "path": "/erddap/tabledap/swfsc_ichthyo.html",
     "n": 29
    },
    {
-    "path": "/erddap/tabledap/calcofi_ctd-cast.graph",
-    "n": 22
+    "path": "/erddap/tabledap/documentation.html",
+    "n": 23
    },
    {
-    "path": "/erddap/tabledap/calcofi_ctd-cast.html",
-    "n": 21
+    "path": "/erddap/subscriptions/add.html",
+    "n": 14
    },
    {
-    "path": "/erddap/images/erddap2.css",
-    "n": 20
+    "path": "/erddap/tabledap/calcofi_phytoplankton.html",
+    "n": 13
    },
    {
-    "path": "/erddap/tabledap/calcofi_ctd-cast.subset",
-    "n": 19
+    "path": "/erddap/images/QuestionMark.png",
+    "n": 12
    }
   ]
  }

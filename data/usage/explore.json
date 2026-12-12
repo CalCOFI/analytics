@@ -5,25 +5,25 @@
  "property": "apps",
  "has_data": true,
  "first_day": "2026-08-28",
- "last_day": "2026-12-10",
+ "last_day": "2026-12-11",
  "totals_28d": {
-  "activeUsers": 256.0,
+  "activeUsers": 260.0,
   "newUsers": 169.0,
-  "sessions": 376.0,
-  "engagedSessions": 209.0,
-  "screenPageViews": 3188.0,
-  "eventCount": 4552.0,
-  "userEngagementDuration": 40479.0,
-  "avgEngagementSeconds": 158.1,
+  "sessions": 379.0,
+  "engagedSessions": 215.0,
+  "screenPageViews": 3272.0,
+  "eventCount": 4646.0,
+  "userEngagementDuration": 43224.0,
+  "avgEngagementSeconds": 166.2,
   "engagedSessionRate": 0.6,
-  "viewsPerUser": 12.4
+  "viewsPerUser": 12.6
  },
  "delta_28d": {
-  "activeUsers": -94.3,
-  "sessions": -91.8,
-  "engagedSessions": -76.6,
-  "avgEngagementSeconds": 894.3,
-  "screenPageViews": -67.4
+  "activeUsers": -94.2,
+  "sessions": -91.7,
+  "engagedSessions": -75.9,
+  "avgEngagementSeconds": 945.3,
+  "screenPageViews": -66.6
  },
  "daily": [
   {
@@ -520,6 +520,11 @@
    "date": "2026-12-10",
    "activeUsers": 10.0,
    "sessions": 18.0
+  },
+  {
+   "date": "2026-12-11",
+   "activeUsers": 7.0,
+   "sessions": 7.0
   }
  ],
  "daily_mean7": [
@@ -621,7 +626,8 @@
   8.71,
   9.14,
   9.43,
-  10.29
+  10.29,
+  9.29
  ],
  "geo_country": [
   {
@@ -632,7 +638,7 @@
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 384.0
+   "activeUsers": 385.0
   },
   {
    "country": "Brazil",
@@ -702,7 +708,7 @@
   {
    "country": "India",
    "countryId": "IN",
-   "activeUsers": 31.0
+   "activeUsers": 32.0
   },
   {
    "country": "Venezuela",
@@ -1128,12 +1134,18 @@
    "country": "United States",
    "countryId": "US",
    "region": "Virginia",
-   "activeUsers": 34.0
+   "activeUsers": 35.0
   },
   {
    "country": "Brazil",
    "countryId": "BR",
    "region": "State of Rio de Janeiro",
+   "activeUsers": 31.0
+  },
+  {
+   "country": "India",
+   "countryId": "IN",
+   "region": "Other",
    "activeUsers": 31.0
   },
   {
@@ -1145,12 +1157,6 @@
   {
    "country": "Ecuador",
    "countryId": "EC",
-   "region": "Other",
-   "activeUsers": 30.0
-  },
-  {
-   "country": "India",
-   "countryId": "IN",
    "region": "Other",
    "activeUsers": 30.0
   },
@@ -1968,28 +1974,28 @@
  "events": [
   {
    "name": "page_view",
-   "count": 16132.0,
-   "users": 4667.0
+   "count": 16223.0,
+   "users": 4669.0
   },
   {
    "name": "session_start",
-   "count": 5193.0,
-   "users": 4656.0
+   "count": 5200.0,
+   "users": 4658.0
   },
   {
    "name": "first_visit",
-   "count": 4638.0,
-   "users": 4633.0
+   "count": 4640.0,
+   "users": 4635.0
   },
   {
    "name": "scroll",
-   "count": 2001.0,
-   "users": 1019.0
+   "count": 2012.0,
+   "users": 1021.0
   },
   {
    "name": "user_engagement",
-   "count": 907.0,
-   "users": 166.0
+   "count": 912.0,
+   "users": 167.0
   },
   {
    "name": "export",

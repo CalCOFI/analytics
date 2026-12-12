@@ -1359,57 +1359,62 @@
    },
    {
     "date": "2026-12-11",
-    "requests": 2082.0,
-    "bytes": 726802740.0
+    "requests": 3277.0,
+    "bytes": 817472168.0
+   },
+   {
+    "date": "2026-12-12",
+    "requests": 1280.0,
+    "bytes": 23506551.0
    }
   ],
   "totals_28d": {
-   "requests": 91173.0,
-   "bytes": 9820300051.0,
+   "requests": 90288.0,
+   "bytes": 9617663158.0,
    "clients": 1356.0,
-   "tool": 27851.0,
-   "browser": 63322.0
+   "tool": 26047.0,
+   "browser": 64241.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
    {
     "path": "/",
-    "n": 50
+    "n": 52
    },
    {
     "path": "/robots.txt",
-    "n": 43
+    "n": 33
    },
    {
-    "path": "/calcofi-db/ducklake-staging/tables/climatology/measurement_type=oxygen_ml_l_ave_cruise_corr/9f74515be43228ae841bb7e3/",
+    "path": "/calcofi-db/ducklake-staging/tables/obs_env/measurement_type=oxygen_btl_umol_kg/337ef95b2fc4368a71203d04/",
     "n": 13
    },
    {
     "path": "/calcofi-db/ducklake/releases/RELEASES.html",
-    "n": 6
+    "n": 8
    },
    {
-    "path": "/calcofi-files-public/netcdf/calcofi_bottle/ca499d69722438cf55c8f819/calcofi_bottle.nc",
-    "n": 6
-   },
-   {
-    "path": "/calcofi-db/ducklake/tables/obs_ctd_full/cruise_key=2023-01-33UD/c3da834197ff6fb89a5e112d/",
-    "n": 5
-   },
-   {
-    "path": "/calcofi-db/ducklake/tables/obs_ctd_full/cruise_key=1998-02-31JD/ac8c8f41e60102619a950561/",
+    "path": "/calcofi-files-public/netcdf/calcofi_phyllosoma/",
     "n": 4
    },
    {
-    "path": "/calcofi-db/ducklake/tables/obs_ctd_full/cruise_key=1998-12-32QU/be96e7bcdb6f5c02010de6dd/",
+    "path": "/calcofi-files-public/_spatial/",
     "n": 4
    },
    {
-    "path": "/calcofi-files-public/netcdf/calcofi_ctd-cast/v2026.08.04/",
+    "path": "/calcofi-files-public/netcdf/",
     "n": 4
    },
    {
-    "path": "/calcofi-db/ducklake/tables/obs_ctd_full/cruise_key=2020-01-33UD/23ec5de9903b13cf0886a294/",
+    "path": "/calcofi-files-public/netcdf/farallon_bird-mammal/",
+    "n": 4
+   },
+   {
+    "path": "/calcofi-files-public/netcdf/farallon_bird-mammal/v2026.11.26/",
+    "n": 4
+   },
+   {
+    "path": "/calcofi-files-public/",
     "n": 4
    }
   ]
