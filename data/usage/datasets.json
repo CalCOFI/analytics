@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-09-05",
- "last_day": "2026-12-11",
+ "last_day": "2026-12-12",
  "totals_28d": {
-  "activeUsers": 296.0,
-  "newUsers": 178.0,
-  "sessions": 393.0,
+  "activeUsers": 298.0,
+  "newUsers": 180.0,
+  "sessions": 395.0,
   "engagedSessions": 199.0,
-  "screenPageViews": 842.0,
-  "eventCount": 2296.0,
+  "screenPageViews": 844.0,
+  "eventCount": 2302.0,
   "userEngagementDuration": 13148.0,
-  "avgEngagementSeconds": 44.4,
+  "avgEngagementSeconds": 44.1,
   "engagedSessionRate": 0.5,
   "viewsPerUser": 2.8
  },
  "delta_28d": {
-  "activeUsers": 55.0,
-  "sessions": 66.5,
+  "activeUsers": 56.0,
+  "sessions": 67.4,
   "engagedSessions": 70.1,
-  "avgEngagementSeconds": 6.0,
-  "screenPageViews": 154.4
+  "avgEngagementSeconds": 5.3,
+  "screenPageViews": 155.0
  },
  "daily": [
   {
@@ -515,6 +515,11 @@
    "date": "2026-12-11",
    "activeUsers": 11.0,
    "sessions": 16.0
+  },
+  {
+   "date": "2026-12-12",
+   "activeUsers": 2.0,
+   "sessions": 2.0
   }
  ],
  "daily_mean7": [
@@ -615,7 +620,8 @@
   14.29,
   14.0,
   14.86,
-  12.29
+  12.29,
+  11.57
  ],
  "geo_country": [
   {
@@ -626,7 +632,7 @@
   {
    "country": "Singapore",
    "countryId": "SG",
-   "activeUsers": 117.0
+   "activeUsers": 118.0
   },
   {
    "country": "China",
@@ -936,6 +942,12 @@
    "activeUsers": 4.0
   },
   {
+   "country": "Singapore",
+   "countryId": "SG",
+   "region": "",
+   "activeUsers": 4.0
+  },
+  {
    "country": "South Korea",
    "countryId": "KR",
    "region": "Other",
@@ -951,12 +963,6 @@
    "country": "Israel",
    "countryId": "IL",
    "region": "Other",
-   "activeUsers": 3.0
-  },
-  {
-   "country": "Singapore",
-   "countryId": "SG",
-   "region": "",
    "activeUsers": 3.0
   },
   {
@@ -1137,8 +1143,8 @@
  "events": [
   {
    "name": "page_view",
-   "count": 1482.0,
-   "users": 481.0
+   "count": 1484.0,
+   "users": 483.0
   },
   {
    "name": "user_engagement",
@@ -1147,8 +1153,8 @@
   },
   {
    "name": "session_start",
-   "count": 604.0,
-   "users": 417.0
+   "count": 606.0,
+   "users": 419.0
   },
   {
    "name": "scroll",
@@ -1157,8 +1163,8 @@
   },
   {
    "name": "first_visit",
-   "count": 373.0,
-   "users": 373.0
+   "count": 375.0,
+   "users": 375.0
   },
   {
    "name": "click",
