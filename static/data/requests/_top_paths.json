@@ -1,46 +1,46 @@
 {
  "erddap.calcofi.io": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "top_paths": [
+   {
+    "path": "/erddap/tabledap/calcofi_mets_full.csv",
+    "n": 131
+   },
+   {
+    "path": "/erddap/subscriptions/add.html",
+    "n": 65
+   },
    {
     "path": "/erddap/index.html",
     "n": 52
    },
    {
     "path": "/erddap/tabledap/swfsc_ichthyo.subset",
-    "n": 44
-   },
-   {
-    "path": "/erddap/tabledap/swfsc_ichthyo.graph",
-    "n": 43
-   },
-   {
-    "path": "/favicon.ico",
-    "n": 33
-   },
-   {
-    "path": "/robots.txt",
-    "n": 32
+    "n": 52
    },
    {
     "path": "/erddap/tabledap/swfsc_ichthyo.html",
-    "n": 29
+    "n": 52
    },
    {
-    "path": "/erddap/tabledap/documentation.html",
-    "n": 23
-   },
-   {
-    "path": "/erddap/subscriptions/add.html",
-    "n": 14
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_phytoplankton.html",
-    "n": 13
+    "path": "/erddap/tabledap/swfsc_ichthyo.graph",
+    "n": 50
    },
    {
     "path": "/erddap/images/QuestionMark.png",
-    "n": 12
+    "n": 42
+   },
+   {
+    "path": "/erddap/images/envelope.gif",
+    "n": 42
+   },
+   {
+    "path": "/erddap/images/external.png",
+    "n": 41
+   },
+   {
+    "path": "/erddap/images/erddap2.css",
+    "n": 39
    }
   ]
  },
@@ -107,47 +107,47 @@
   ]
  },
  "storage.calcofi.io": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "top_paths": [
    {
     "path": "/",
-    "n": 52
+    "n": 48
    },
    {
     "path": "/robots.txt",
-    "n": 33
+    "n": 43
    },
    {
-    "path": "/calcofi-db/ducklake-staging/tables/obs_env/measurement_type=oxygen_btl_umol_kg/337ef95b2fc4368a71203d04/",
+    "path": "/calcofi-db/ducklake-staging/tables/obs_ctd_full/cruise_key=1998-09-32NM/413794526f2ea090deddedf9/",
     "n": 13
    },
    {
     "path": "/calcofi-db/ducklake/releases/RELEASES.html",
-    "n": 8
+    "n": 12
    },
    {
-    "path": "/calcofi-files-public/netcdf/calcofi_phyllosoma/",
+    "path": "/sitemap.xml",
+    "n": 10
+   },
+   {
+    "path": "/calcofi-db/ducklake-staging/tables/obs_mets_full/cruise_key=2018-02-3322/9f84cfe63abe762090705a82/",
     "n": 4
    },
    {
-    "path": "/calcofi-files-public/_spatial/",
+    "path": "/calcofi-db/ducklake/tables/obs_ctd_full/cruise_key=2008-08-32NM/c2728b63d292751ccd112928/",
     "n": 4
    },
    {
-    "path": "/calcofi-files-public/netcdf/",
-    "n": 4
+    "path": "/calcofi-db/ducklake/releases/",
+    "n": 3
    },
    {
-    "path": "/calcofi-files-public/netcdf/farallon_bird-mammal/",
-    "n": 4
+    "path": "/calcofi-db/ducklake/tables/obs_env/measurement_type=transmissometer/f27810f9c7e33eaee532309d/",
+    "n": 3
    },
    {
-    "path": "/calcofi-files-public/netcdf/farallon_bird-mammal/v2026.11.26/",
-    "n": 4
-   },
-   {
-    "path": "/calcofi-files-public/",
-    "n": 4
+    "path": "/calcofi-files-public/archive/2026-06-08_170035/calcofi/ctd-cast/download/20-2501RL_CTDPrelim/csvs-plots/",
+    "n": 3
    }
   ]
  },

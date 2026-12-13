@@ -5,14 +5,14 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-09-05",
- "last_day": "2026-12-12",
+ "last_day": "2026-12-13",
  "totals_28d": {
   "activeUsers": 293.0,
   "newUsers": 174.0,
-  "sessions": 393.0,
+  "sessions": 394.0,
   "engagedSessions": 202.0,
-  "screenPageViews": 851.0,
-  "eventCount": 2320.0,
+  "screenPageViews": 852.0,
+  "eventCount": 2322.0,
   "userEngagementDuration": 13184.0,
   "avgEngagementSeconds": 45.0,
   "engagedSessionRate": 0.5,
@@ -20,10 +20,10 @@
  },
  "delta_28d": {
   "activeUsers": 48.7,
-  "sessions": 63.1,
+  "sessions": 63.5,
   "engagedSessions": 74.1,
   "avgEngagementSeconds": 13.6,
-  "screenPageViews": 156.3
+  "screenPageViews": 156.6
  },
  "daily": [
   {
@@ -520,6 +520,11 @@
    "date": "2026-12-12",
    "activeUsers": 6.0,
    "sessions": 9.0
+  },
+  {
+   "date": "2026-12-13",
+   "activeUsers": 0.0,
+   "sessions": 1.0
   }
  ],
  "daily_mean7": [
@@ -621,13 +626,14 @@
   14.0,
   14.86,
   12.29,
-  12.14
+  12.14,
+  11.43
  ],
  "geo_country": [
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 265.0
+   "activeUsers": 264.0
   },
   {
    "country": "Singapore",
@@ -1128,22 +1134,22 @@
    "activeUsers": 1.0
   },
   {
-   "country": "United States",
-   "countryId": "US",
-   "region": "",
-   "activeUsers": 1.0
-  },
-  {
    "country": "Vietnam",
    "countryId": "VN",
    "region": "Other",
    "activeUsers": 1.0
+  },
+  {
+   "country": "United States",
+   "countryId": "US",
+   "region": "",
+   "activeUsers": 0.0
   }
  ],
  "events": [
   {
    "name": "page_view",
-   "count": 1496.0,
+   "count": 1497.0,
    "users": 485.0
   },
   {
@@ -1153,7 +1159,7 @@
   },
   {
    "name": "session_start",
-   "count": 611.0,
+   "count": 612.0,
    "users": 422.0
   },
   {
