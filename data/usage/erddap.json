@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-07-30",
- "last_day": "2026-12-11",
+ "last_day": "2026-12-12",
  "totals_28d": {
-  "activeUsers": 99.0,
-  "newUsers": 88.0,
-  "sessions": 101.0,
-  "engagedSessions": 10.0,
-  "screenPageViews": 119.0,
-  "eventCount": 359.0,
-  "userEngagementDuration": 512.0,
-  "avgEngagementSeconds": 5.2,
+  "activeUsers": 91.0,
+  "newUsers": 81.0,
+  "sessions": 93.0,
+  "engagedSessions": 9.0,
+  "screenPageViews": 110.0,
+  "eventCount": 331.0,
+  "userEngagementDuration": 460.0,
+  "avgEngagementSeconds": 5.1,
   "engagedSessionRate": 0.1,
   "viewsPerUser": 1.2
  },
  "delta_28d": {
-  "activeUsers": -98.9,
-  "sessions": -98.9,
-  "engagedSessions": -97.7,
-  "avgEngagementSeconds": 2500.0,
-  "screenPageViews": -98.7
+  "activeUsers": -99.0,
+  "sessions": -99.0,
+  "engagedSessions": -97.9,
+  "avgEngagementSeconds": 1600.0,
+  "screenPageViews": -98.8
  },
  "daily": [
   {
@@ -550,6 +550,11 @@
    "date": "2026-12-11",
    "activeUsers": 2.0,
    "sessions": 2.0
+  },
+  {
+   "date": "2026-12-12",
+   "activeUsers": 2.0,
+   "sessions": 2.0
   }
  ],
  "daily_mean7": [
@@ -657,13 +662,14 @@
   7.71,
   7.86,
   7.71,
-  7.71
+  7.71,
+  6.86
  ],
  "geo_country": [
   {
    "country": "Singapore",
    "countryId": "SG",
-   "activeUsers": 8602.0
+   "activeUsers": 8605.0
   },
   {
    "country": "China",
@@ -916,7 +922,7 @@
    "country": "Singapore",
    "countryId": "SG",
    "region": "(not set)",
-   "activeUsers": 8595.0
+   "activeUsers": 8597.0
   },
   {
    "country": "China",
@@ -1147,6 +1153,12 @@
    "activeUsers": 2.0
   },
   {
+   "country": "Singapore",
+   "countryId": "SG",
+   "region": "",
+   "activeUsers": 2.0
+  },
+  {
    "country": "Ukraine",
    "countryId": "UA",
    "region": "Other",
@@ -1267,12 +1279,6 @@
    "activeUsers": 1.0
   },
   {
-   "country": "Singapore",
-   "countryId": "SG",
-   "region": "",
-   "activeUsers": 1.0
-  },
-  {
    "country": "Spain",
    "countryId": "ES",
    "region": "Other",
@@ -1312,18 +1318,18 @@
  "events": [
   {
    "name": "page_view",
-   "count": 9774.0,
-   "users": 9310.0
+   "count": 9776.0,
+   "users": 9312.0
   },
   {
    "name": "session_start",
-   "count": 9334.0,
-   "users": 9287.0
+   "count": 9336.0,
+   "users": 9289.0
   },
   {
    "name": "first_visit",
-   "count": 9313.0,
-   "users": 9280.0
+   "count": 9315.0,
+   "users": 9282.0
   },
   {
    "name": "scroll",
@@ -2040,11 +2046,11 @@
    }
   ],
   "totals_28d": {
-   "requests": 118228.0,
-   "bytes": 6119322686.0,
+   "requests": 113515.0,
+   "bytes": 6004607256.0,
    "clients": 4151.0,
-   "tool": 60038.0,
-   "browser": 58190.0
+   "tool": 57420.0,
+   "browser": 56095.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
