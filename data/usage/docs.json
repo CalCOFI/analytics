@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-05-07",
- "last_day": "2026-12-12",
+ "last_day": "2026-12-13",
  "totals_28d": {
-  "activeUsers": 161.0,
-  "newUsers": 76.0,
-  "sessions": 175.0,
-  "engagedSessions": 91.0,
-  "screenPageViews": 176.0,
-  "eventCount": 481.0,
-  "userEngagementDuration": 2258.0,
-  "avgEngagementSeconds": 14.0,
+  "activeUsers": 139.0,
+  "newUsers": 64.0,
+  "sessions": 150.0,
+  "engagedSessions": 78.0,
+  "screenPageViews": 148.0,
+  "eventCount": 399.0,
+  "userEngagementDuration": 1716.0,
+  "avgEngagementSeconds": 12.3,
   "engagedSessionRate": 0.5,
   "viewsPerUser": 1.1
  },
  "delta_28d": {
-  "activeUsers": -67.7,
-  "sessions": -67.0,
-  "engagedSessions": 16.7,
-  "avgEngagementSeconds": 169.2,
-  "screenPageViews": -67.0
+  "activeUsers": -73.2,
+  "sessions": -72.8,
+  "engagedSessions": -13.3,
+  "avgEngagementSeconds": 101.6,
+  "screenPageViews": -73.5
  },
  "daily": [
   {
@@ -820,6 +820,11 @@
    "date": "2026-12-12",
    "activeUsers": 2.0,
    "sessions": 2.0
+  },
+  {
+   "date": "2026-12-13",
+   "activeUsers": 2.0,
+   "sessions": 2.0
   }
  ],
  "daily_mean7": [
@@ -981,7 +986,8 @@
   7.29,
   5.71,
   5.43,
-  5.43
+  5.43,
+  5.57
  ],
  "geo_country": [],
  "geo": [],

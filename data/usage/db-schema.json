@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-07-28",
- "last_day": "2026-12-10",
+ "last_day": "2026-12-13",
  "totals_28d": {
-  "activeUsers": 28.0,
+  "activeUsers": 27.0,
   "newUsers": 23.0,
-  "sessions": 28.0,
+  "sessions": 27.0,
   "engagedSessions": 7.0,
   "screenPageViews": 30.0,
   "eventCount": 88.0,
-  "userEngagementDuration": 367.0,
-  "avgEngagementSeconds": 13.1,
-  "engagedSessionRate": 0.2,
+  "userEngagementDuration": 377.0,
+  "avgEngagementSeconds": 14.0,
+  "engagedSessionRate": 0.3,
   "viewsPerUser": 1.1
  },
  "delta_28d": {
-  "activeUsers": -24.3,
-  "sessions": -30.0,
-  "engagedSessions": -63.2,
-  "avgEngagementSeconds": -64.6,
-  "screenPageViews": -31.8
+  "activeUsers": -30.8,
+  "sessions": -35.7,
+  "engagedSessions": -65.0,
+  "avgEngagementSeconds": -60.2,
+  "screenPageViews": -33.3
  },
  "daily": [
   {
@@ -465,6 +465,11 @@
    "date": "2026-12-10",
    "activeUsers": 1.0,
    "sessions": 1.0
+  },
+  {
+   "date": "2026-12-13",
+   "activeUsers": 2.0,
+   "sessions": 2.0
   }
  ],
  "daily_mean7": [
@@ -555,13 +560,14 @@
   2.0,
   2.14,
   1.86,
-  1.86
+  1.86,
+  2.0
  ],
  "geo_country": [
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 49.0
+   "activeUsers": 50.0
   },
   {
    "country": "Singapore",
@@ -636,7 +642,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "California",
-   "activeUsers": 20.0
+   "activeUsers": 21.0
   },
   {
    "country": "United States",
@@ -732,23 +738,23 @@
  "events": [
   {
    "name": "page_view",
-   "count": 119.0,
-   "users": 94.0
+   "count": 121.0,
+   "users": 96.0
   },
   {
    "name": "session_start",
-   "count": 77.0,
-   "users": 75.0
+   "count": 79.0,
+   "users": 77.0
   },
   {
    "name": "first_visit",
-   "count": 70.0,
-   "users": 70.0
+   "count": 72.0,
+   "users": 72.0
   },
   {
    "name": "user_engagement",
-   "count": 55.0,
-   "users": 36.0
+   "count": 56.0,
+   "users": 37.0
   },
   {
    "name": "scroll",

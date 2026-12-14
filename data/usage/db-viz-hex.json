@@ -7,23 +7,23 @@
  "first_day": "2026-07-01",
  "last_day": "20260727",
  "totals_28d": {
-  "activeUsers": 18.0,
-  "newUsers": 13.0,
-  "sessions": 19.0,
-  "engagedSessions": 9.0,
-  "screenPageViews": 21.0,
-  "eventCount": 153.0,
-  "userEngagementDuration": 903.0,
-  "avgEngagementSeconds": 50.2,
-  "engagedSessionRate": 0.5,
+  "activeUsers": 13.0,
+  "newUsers": 8.0,
+  "sessions": 14.0,
+  "engagedSessions": 10.0,
+  "screenPageViews": 16.0,
+  "eventCount": 135.0,
+  "userEngagementDuration": 915.0,
+  "avgEngagementSeconds": 70.4,
+  "engagedSessionRate": 0.7,
   "viewsPerUser": 1.2
  },
  "delta_28d": {
-  "activeUsers": -56.1,
-  "sessions": -60.4,
-  "engagedSessions": -57.1,
-  "avgEngagementSeconds": -5.1,
-  "screenPageViews": -53.3
+  "activeUsers": -72.3,
+  "sessions": -73.6,
+  "engagedSessions": -52.4,
+  "avgEngagementSeconds": 52.4,
+  "screenPageViews": -68.0
  },
  "daily": [
   {
@@ -517,6 +517,11 @@
    "sessions": 1.0
   },
   {
+   "date": "2026-12-13",
+   "activeUsers": 1.0,
+   "sessions": 1.0
+  },
+  {
    "date": "20260701",
    "activeUsers": 1.0,
    "sessions": 1.0
@@ -688,9 +693,10 @@
   1.43,
   1.43,
   1.43,
-  1.86,
+  1.43,
   1.71,
   1.71,
+  1.43,
   1.86,
   2.0,
   2.14,
@@ -968,12 +974,12 @@
  "events": [
   {
    "name": "session_start",
-   "count": 182.0,
+   "count": 184.0,
    "users": 76.0
   },
   {
    "name": "page_view",
-   "count": 111.0,
+   "count": 112.0,
    "users": 76.0
   },
   {
@@ -993,12 +999,12 @@
   },
   {
    "name": "scroll",
-   "count": 93.0,
+   "count": 94.0,
    "users": 70.0
   },
   {
    "name": "start_tour",
-   "count": 80.0,
+   "count": 81.0,
    "users": 59.0
   },
   {
@@ -1008,7 +1014,7 @@
   },
   {
    "name": "user_engagement",
-   "count": 52.0,
+   "count": 53.0,
    "users": 35.0
   },
   {
@@ -1759,6 +1765,15 @@
     "p95_ms": ""
    },
    {
+    "date": "2026-12-14",
+    "events": "2",
+    "distinct_sessions": "1",
+    "distinct_clients": "1",
+    "errors": "0",
+    "p50_ms": "",
+    "p95_ms": ""
+   },
+   {
     "date": "7/15/2026 ",
     "events": "24",
     "distinct_sessions": "0",
@@ -2026,7 +2041,7 @@
    },
    {
     "event": "session_start",
-    "n": "401",
+    "n": "402",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "0.0",
@@ -2034,7 +2049,7 @@
    },
    {
     "event": "start_tour",
-    "n": "330",
+    "n": "331",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "0.0",
@@ -2491,9 +2506,9 @@
    },
    {
     "app_version": "fbe0941",
-    "n": "221",
+    "n": "223",
     "first_seen": "2026-11-02",
-    "last_seen": "2026-12-04"
+    "last_seen": "2026-12-14"
    },
    {
     "app_version": "latest",

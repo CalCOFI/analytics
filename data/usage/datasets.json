@@ -7,23 +7,23 @@
  "first_day": "2026-09-05",
  "last_day": "2026-12-13",
  "totals_28d": {
-  "activeUsers": 293.0,
-  "newUsers": 174.0,
-  "sessions": 394.0,
-  "engagedSessions": 202.0,
-  "screenPageViews": 852.0,
-  "eventCount": 2322.0,
-  "userEngagementDuration": 13184.0,
-  "avgEngagementSeconds": 45.0,
+  "activeUsers": 288.0,
+  "newUsers": 172.0,
+  "sessions": 388.0,
+  "engagedSessions": 195.0,
+  "screenPageViews": 840.0,
+  "eventCount": 2292.0,
+  "userEngagementDuration": 12938.0,
+  "avgEngagementSeconds": 44.9,
   "engagedSessionRate": 0.5,
   "viewsPerUser": 2.9
  },
  "delta_28d": {
-  "activeUsers": 48.7,
-  "sessions": 63.5,
-  "engagedSessions": 74.1,
-  "avgEngagementSeconds": 13.6,
-  "screenPageViews": 156.6
+  "activeUsers": 49.2,
+  "sessions": 62.3,
+  "engagedSessions": 62.5,
+  "avgEngagementSeconds": 9.5,
+  "screenPageViews": 150.0
  },
  "daily": [
   {
@@ -523,8 +523,8 @@
   },
   {
    "date": "2026-12-13",
-   "activeUsers": 0.0,
-   "sessions": 1.0
+   "activeUsers": 3.0,
+   "sessions": 10.0
   }
  ],
  "daily_mean7": [
@@ -627,23 +627,28 @@
   14.86,
   12.29,
   12.14,
-  11.43
+  11.86
  ],
  "geo_country": [
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 264.0
+   "activeUsers": 265.0
   },
   {
    "country": "Singapore",
    "countryId": "SG",
-   "activeUsers": 119.0
+   "activeUsers": 121.0
   },
   {
    "country": "China",
    "countryId": "CN",
-   "activeUsers": 56.0
+   "activeUsers": 57.0
+  },
+  {
+   "country": "Canada",
+   "countryId": "CA",
+   "activeUsers": 11.0
   },
   {
    "country": "India",
@@ -653,11 +658,6 @@
   {
    "country": "Russia",
    "countryId": "RU",
-   "activeUsers": 10.0
-  },
-  {
-   "country": "Canada",
-   "countryId": "CA",
    "activeUsers": 10.0
   },
   {
@@ -683,6 +683,11 @@
   {
    "country": "Pakistan",
    "countryId": "PK",
+   "activeUsers": 5.0
+  },
+  {
+   "country": "Hong Kong",
+   "countryId": "HK",
    "activeUsers": 5.0
   },
   {
@@ -718,11 +723,6 @@
   {
    "country": "T\u00fcrkiye",
    "countryId": "TR",
-   "activeUsers": 3.0
-  },
-  {
-   "country": "Hong Kong",
-   "countryId": "HK",
    "activeUsers": 3.0
   },
   {
@@ -831,25 +831,25 @@
    "country": "United States",
    "countryId": "US",
    "region": "California",
-   "activeUsers": 126.0
+   "activeUsers": 127.0
   },
   {
    "country": "Singapore",
    "countryId": "SG",
    "region": "(not set)",
-   "activeUsers": 111.0
+   "activeUsers": 113.0
+  },
+  {
+   "country": "China",
+   "countryId": "CN",
+   "region": "Other",
+   "activeUsers": 56.0
   },
   {
    "country": "United States",
    "countryId": "US",
    "region": "Other",
    "activeUsers": 56.0
-  },
-  {
-   "country": "China",
-   "countryId": "CN",
-   "region": "Other",
-   "activeUsers": 55.0
   },
   {
    "country": "United States",
@@ -882,6 +882,12 @@
    "activeUsers": 12.0
   },
   {
+   "country": "Canada",
+   "countryId": "CA",
+   "region": "Other",
+   "activeUsers": 10.0
+  },
+  {
    "country": "India",
    "countryId": "IN",
    "region": "Other",
@@ -892,12 +898,6 @@
    "countryId": "RU",
    "region": "Other",
    "activeUsers": 10.0
-  },
-  {
-   "country": "Canada",
-   "countryId": "CA",
-   "region": "Other",
-   "activeUsers": 9.0
   },
   {
    "country": "Japan",
@@ -956,6 +956,12 @@
   {
    "country": "Brazil",
    "countryId": "BR",
+   "region": "Other",
+   "activeUsers": 3.0
+  },
+  {
+   "country": "Hong Kong",
+   "countryId": "HK",
    "region": "Other",
    "activeUsers": 3.0
   },
@@ -1086,12 +1092,6 @@
    "activeUsers": 1.0
   },
   {
-   "country": "Hong Kong",
-   "countryId": "HK",
-   "region": "Other",
-   "activeUsers": 1.0
-  },
-  {
    "country": "Malta",
    "countryId": "MT",
    "region": "",
@@ -1149,38 +1149,38 @@
  "events": [
   {
    "name": "page_view",
-   "count": 1497.0,
-   "users": 485.0
+   "count": 1485.0,
+   "users": 478.0
   },
   {
    "name": "user_engagement",
-   "count": 1081.0,
-   "users": 238.0
+   "count": 1071.0,
+   "users": 234.0
   },
   {
    "name": "session_start",
-   "count": 612.0,
-   "users": 422.0
+   "count": 613.0,
+   "users": 416.0
   },
   {
    "name": "scroll",
-   "count": 406.0,
-   "users": 152.0
+   "count": 405.0,
+   "users": 151.0
   },
   {
    "name": "first_visit",
-   "count": 376.0,
-   "users": 376.0
+   "count": 372.0,
+   "users": 372.0
   },
   {
    "name": "click",
-   "count": 151.0,
-   "users": 67.0
+   "count": 149.0,
+   "users": 65.0
   },
   {
    "name": "file_download",
-   "count": 102.0,
-   "users": 45.0
+   "count": 101.0,
+   "users": 44.0
   },
   {
    "name": "dataset_download",
