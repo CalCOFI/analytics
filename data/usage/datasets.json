@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-09-05",
- "last_day": "2026-12-14",
+ "last_day": "2026-12-15",
  "totals_28d": {
-  "activeUsers": 285.0,
-  "newUsers": 173.0,
-  "sessions": 383.0,
-  "engagedSessions": 190.0,
-  "screenPageViews": 827.0,
-  "eventCount": 2251.0,
-  "userEngagementDuration": 12492.0,
-  "avgEngagementSeconds": 43.8,
+  "activeUsers": 287.0,
+  "newUsers": 175.0,
+  "sessions": 385.0,
+  "engagedSessions": 191.0,
+  "screenPageViews": 829.0,
+  "eventCount": 2259.0,
+  "userEngagementDuration": 12521.0,
+  "avgEngagementSeconds": 43.6,
   "engagedSessionRate": 0.5,
   "viewsPerUser": 2.9
  },
  "delta_28d": {
-  "activeUsers": 49.2,
-  "sessions": 58.9,
-  "engagedSessions": 48.4,
-  "avgEngagementSeconds": -6.0,
-  "screenPageViews": 127.8
+  "activeUsers": 50.3,
+  "sessions": 59.8,
+  "engagedSessions": 49.2,
+  "avgEngagementSeconds": -6.4,
+  "screenPageViews": 128.4
  },
  "daily": [
   {
@@ -530,6 +530,11 @@
    "date": "2026-12-14",
    "activeUsers": 8.0,
    "sessions": 10.0
+  },
+  {
+   "date": "2026-12-15",
+   "activeUsers": 2.0,
+   "sessions": 2.0
   }
  ],
  "daily_mean7": [
@@ -633,7 +638,8 @@
   12.29,
   12.14,
   11.86,
-  10.14
+  10.14,
+  7.57
  ],
  "geo_country": [
   {
@@ -649,7 +655,7 @@
   {
    "country": "China",
    "countryId": "CN",
-   "activeUsers": 57.0
+   "activeUsers": 59.0
   },
   {
    "country": "India",
@@ -846,16 +852,16 @@
    "activeUsers": 113.0
   },
   {
+   "country": "China",
+   "countryId": "CN",
+   "region": "Other",
+   "activeUsers": 58.0
+  },
+  {
    "country": "United States",
    "countryId": "US",
    "region": "Other",
    "activeUsers": 57.0
-  },
-  {
-   "country": "China",
-   "countryId": "CN",
-   "region": "Other",
-   "activeUsers": 56.0
   },
   {
    "country": "United States",
@@ -1155,8 +1161,8 @@
  "events": [
   {
    "name": "page_view",
-   "count": 1504.0,
-   "users": 476.0
+   "count": 1506.0,
+   "users": 478.0
   },
   {
    "name": "user_engagement",
@@ -1165,23 +1171,23 @@
   },
   {
    "name": "session_start",
-   "count": 618.0,
-   "users": 416.0
+   "count": 620.0,
+   "users": 418.0
   },
   {
    "name": "scroll",
-   "count": 413.0,
-   "users": 153.0
+   "count": 414.0,
+   "users": 154.0
   },
   {
    "name": "first_visit",
-   "count": 370.0,
-   "users": 370.0
+   "count": 372.0,
+   "users": 372.0
   },
   {
    "name": "click",
-   "count": 148.0,
-   "users": 64.0
+   "count": 149.0,
+   "users": 65.0
   },
   {
    "name": "file_download",

@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-05-07",
- "last_day": "2026-12-14",
+ "last_day": "2026-12-15",
  "totals_28d": {
-  "activeUsers": 257.0,
-  "newUsers": 255.0,
-  "sessions": 258.0,
+  "activeUsers": 259.0,
+  "newUsers": 257.0,
+  "sessions": 261.0,
   "engagedSessions": 6.0,
-  "screenPageViews": 265.0,
-  "eventCount": 792.0,
+  "screenPageViews": 268.0,
+  "eventCount": 800.0,
   "userEngagementDuration": 172.0,
   "avgEngagementSeconds": 0.7,
   "engagedSessionRate": 0.0,
   "viewsPerUser": 1.0
  },
  "delta_28d": {
-  "activeUsers": -32.4,
-  "sessions": -33.0,
+  "activeUsers": -31.8,
+  "sessions": -32.2,
   "engagedSessions": 100.0,
   "avgEngagementSeconds": 250.0,
-  "screenPageViews": -31.2
+  "screenPageViews": -30.4
  },
  "daily": [
   {
@@ -860,6 +860,11 @@
    "date": "2026-12-14",
    "activeUsers": 4.0,
    "sessions": 4.0
+  },
+  {
+   "date": "2026-12-15",
+   "activeUsers": 2.0,
+   "sessions": 3.0
   }
  ],
  "daily_mean7": [
@@ -1029,13 +1034,14 @@
   10.43,
   10.43,
   10.0,
-  9.71
+  9.71,
+  8.43
  ],
  "geo_country": [
   {
    "country": "Singapore",
    "countryId": "SG",
-   "activeUsers": 1648.0
+   "activeUsers": 1649.0
   },
   {
    "country": "United States",
@@ -1342,16 +1348,16 @@
    "activeUsers": 5.0
   },
   {
+   "country": "Singapore",
+   "countryId": "SG",
+   "region": "",
+   "activeUsers": 5.0
+  },
+  {
    "country": "United Arab Emirates",
    "countryId": "AE",
    "region": "Other",
    "activeUsers": 5.0
-  },
-  {
-   "country": "Singapore",
-   "countryId": "SG",
-   "region": "",
-   "activeUsers": 4.0
   },
   {
    "country": "T\u00fcrkiye",
@@ -1621,18 +1627,18 @@
  "events": [
   {
    "name": "page_view",
-   "count": 1155.0,
-   "users": 1132.0
+   "count": 1157.0,
+   "users": 1133.0
   },
   {
    "name": "session_start",
-   "count": 1141.0,
-   "users": 1129.0
+   "count": 1143.0,
+   "users": 1130.0
   },
   {
    "name": "first_visit",
-   "count": 1127.0,
-   "users": 1127.0
+   "count": 1128.0,
+   "users": 1128.0
   },
   {
    "name": "scroll",
