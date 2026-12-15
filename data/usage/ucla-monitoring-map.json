@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-07-29",
- "last_day": "2026-12-13",
+ "last_day": "2026-12-14",
  "totals_28d": {
-  "activeUsers": 55.0,
-  "newUsers": 33.0,
-  "sessions": 81.0,
-  "engagedSessions": 22.0,
-  "screenPageViews": 78.0,
-  "eventCount": 282.0,
-  "userEngagementDuration": 990.0,
+  "activeUsers": 54.0,
+  "newUsers": 34.0,
+  "sessions": 79.0,
+  "engagedSessions": 21.0,
+  "screenPageViews": 77.0,
+  "eventCount": 280.0,
+  "userEngagementDuration": 972.0,
   "avgEngagementSeconds": 18.0,
   "engagedSessionRate": 0.3,
   "viewsPerUser": 1.4
  },
  "delta_28d": {
-  "activeUsers": -35.3,
-  "sessions": -40.0,
-  "engagedSessions": -26.7,
-  "avgEngagementSeconds": 24.1,
-  "screenPageViews": -34.5
+  "activeUsers": -35.7,
+  "sessions": -41.5,
+  "engagedSessions": -30.0,
+  "avgEngagementSeconds": 23.3,
+  "screenPageViews": -33.0
  },
  "daily": [
   {
@@ -590,6 +590,11 @@
    "date": "2026-12-13",
    "activeUsers": 2.0,
    "sessions": 2.0
+  },
+  {
+   "date": "2026-12-14",
+   "activeUsers": 1.0,
+   "sessions": 2.0
   }
  ],
  "daily_mean7": [
@@ -705,13 +710,14 @@
   3.0,
   3.14,
   2.0,
+  1.86,
   1.86
  ],
  "geo_country": [
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 1054.0
+   "activeUsers": 1055.0
   },
   {
    "country": "Mexico",
@@ -885,7 +891,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Other",
-   "activeUsers": 70.0
+   "activeUsers": 71.0
   },
   {
    "country": "United States",
@@ -1173,28 +1179,28 @@
  "events": [
   {
    "name": "page_view",
-   "count": 475.0,
-   "users": 225.0
+   "count": 464.0,
+   "users": 219.0
   },
   {
    "name": "session_start",
-   "count": 443.0,
-   "users": 211.0
+   "count": 433.0,
+   "users": 206.0
   },
   {
    "name": "scroll",
-   "count": 419.0,
-   "users": 191.0
+   "count": 410.0,
+   "users": 186.0
   },
   {
    "name": "user_engagement",
-   "count": 249.0,
+   "count": 248.0,
    "users": 109.0
   },
   {
    "name": "first_visit",
-   "count": 181.0,
-   "users": 181.0
+   "count": 177.0,
+   "users": 177.0
   },
   {
    "name": "click",

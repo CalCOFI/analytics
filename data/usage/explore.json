@@ -5,25 +5,25 @@
  "property": "apps",
  "has_data": true,
  "first_day": "2026-08-28",
- "last_day": "2026-12-13",
+ "last_day": "2026-12-14",
  "totals_28d": {
-  "activeUsers": 250.0,
-  "newUsers": 172.0,
-  "sessions": 353.0,
-  "engagedSessions": 199.0,
-  "screenPageViews": 3061.0,
-  "eventCount": 4345.0,
-  "userEngagementDuration": 39044.0,
-  "avgEngagementSeconds": 156.2,
+  "activeUsers": 246.0,
+  "newUsers": 171.0,
+  "sessions": 342.0,
+  "engagedSessions": 190.0,
+  "screenPageViews": 2961.0,
+  "eventCount": 4201.0,
+  "userEngagementDuration": 38551.0,
+  "avgEngagementSeconds": 156.7,
   "engagedSessionRate": 0.6,
-  "viewsPerUser": 12.2
+  "viewsPerUser": 12.0
  },
  "delta_28d": {
-  "activeUsers": -94.4,
-  "sessions": -92.3,
-  "engagedSessions": -78.0,
-  "avgEngagementSeconds": 824.3,
-  "screenPageViews": -69.5
+  "activeUsers": -94.5,
+  "sessions": -92.6,
+  "engagedSessions": -79.3,
+  "avgEngagementSeconds": 827.2,
+  "screenPageViews": -70.7
  },
  "daily": [
   {
@@ -535,6 +535,11 @@
    "date": "2026-12-13",
    "activeUsers": 1.0,
    "sessions": 1.0
+  },
+  {
+   "date": "2026-12-14",
+   "activeUsers": 6.0,
+   "sessions": 6.0
   }
  ],
  "daily_mean7": [
@@ -639,7 +644,8 @@
   10.29,
   9.29,
   8.43,
-  7.29
+  7.29,
+  6.14
  ],
  "geo_country": [
   {
@@ -650,7 +656,7 @@
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 389.0
+   "activeUsers": 393.0
   },
   {
    "country": "Brazil",
@@ -1074,7 +1080,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "California",
-   "activeUsers": 191.0
+   "activeUsers": 192.0
   },
   {
    "country": "Brazil",
@@ -1092,7 +1098,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Other",
-   "activeUsers": 72.0
+   "activeUsers": 73.0
   },
   {
    "country": "Russia",
@@ -1293,6 +1299,12 @@
    "activeUsers": 17.0
   },
   {
+   "country": "United States",
+   "countryId": "US",
+   "region": "New York",
+   "activeUsers": 17.0
+  },
+  {
    "country": "Colombia",
    "countryId": "CO",
    "region": "Antioquia",
@@ -1302,12 +1314,6 @@
    "country": "South Africa",
    "countryId": "ZA",
    "region": "Western Cape",
-   "activeUsers": 16.0
-  },
-  {
-   "country": "United States",
-   "countryId": "US",
-   "region": "New York",
    "activeUsers": 16.0
   },
   {
@@ -1337,6 +1343,12 @@
   {
    "country": "United States",
    "countryId": "US",
+   "region": "Florida",
+   "activeUsers": 15.0
+  },
+  {
+   "country": "United States",
+   "countryId": "US",
    "region": "Illinois",
    "activeUsers": 15.0
   },
@@ -1350,12 +1362,6 @@
    "country": "Mexico",
    "countryId": "MX",
    "region": "Mexico City",
-   "activeUsers": 14.0
-  },
-  {
-   "country": "United States",
-   "countryId": "US",
-   "region": "Florida",
    "activeUsers": 14.0
   },
   {
@@ -1986,28 +1992,28 @@
  "events": [
   {
    "name": "page_view",
-   "count": 16061.0,
-   "users": 4666.0
+   "count": 16068.0,
+   "users": 4668.0
   },
   {
    "name": "session_start",
-   "count": 5188.0,
-   "users": 4655.0
+   "count": 5191.0,
+   "users": 4657.0
   },
   {
    "name": "first_visit",
-   "count": 4635.0,
-   "users": 4630.0
+   "count": 4637.0,
+   "users": 4632.0
   },
   {
    "name": "scroll",
-   "count": 2000.0,
-   "users": 1015.0
+   "count": 2003.0,
+   "users": 1016.0
   },
   {
    "name": "user_engagement",
-   "count": 907.0,
-   "users": 165.0
+   "count": 908.0,
+   "users": 167.0
   },
   {
    "name": "export",
@@ -2016,8 +2022,8 @@
   },
   {
    "name": "cite_ack",
-   "count": 83.0,
-   "users": 76.0
+   "count": 82.0,
+   "users": 75.0
   },
   {
    "name": "view_search_results",

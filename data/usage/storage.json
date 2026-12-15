@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-07-29",
- "last_day": "2026-12-13",
+ "last_day": "2026-12-14",
  "totals_28d": {
-  "activeUsers": 32.0,
-  "newUsers": 27.0,
-  "sessions": 34.0,
-  "engagedSessions": 8.0,
-  "screenPageViews": 37.0,
-  "eventCount": 118.0,
-  "userEngagementDuration": 84.0,
-  "avgEngagementSeconds": 2.6,
+  "activeUsers": 35.0,
+  "newUsers": 30.0,
+  "sessions": 37.0,
+  "engagedSessions": 9.0,
+  "screenPageViews": 40.0,
+  "eventCount": 130.0,
+  "userEngagementDuration": 100.0,
+  "avgEngagementSeconds": 2.9,
   "engagedSessionRate": 0.2,
-  "viewsPerUser": 1.2
+  "viewsPerUser": 1.1
  },
  "delta_28d": {
-  "activeUsers": -88.7,
-  "sessions": -88.1,
-  "engagedSessions": -46.7,
-  "avgEngagementSeconds": 188.9,
-  "screenPageViews": -87.3
+  "activeUsers": -87.6,
+  "sessions": -87.0,
+  "engagedSessions": -40.0,
+  "avgEngagementSeconds": 222.2,
+  "screenPageViews": -86.3
  },
  "daily": [
   {
@@ -385,6 +385,11 @@
    "date": "2026-12-13",
    "activeUsers": 1.0,
    "sessions": 1.0
+  },
+  {
+   "date": "2026-12-14",
+   "activeUsers": 3.0,
+   "sessions": 3.0
   }
  ],
  "daily_mean7": [
@@ -459,13 +464,14 @@
   2.57,
   2.57,
   2.29,
-  2.29
+  2.29,
+  2.43
  ],
  "geo_country": [
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 314.0
+   "activeUsers": 316.0
   },
   {
    "country": "China",
@@ -473,24 +479,24 @@
    "activeUsers": 10.0
   },
   {
+   "country": "Singapore",
+   "countryId": "SG",
+   "activeUsers": 8.0
+  },
+  {
    "country": "Italy",
    "countryId": "IT",
    "activeUsers": 7.0
   },
   {
-   "country": "Singapore",
-   "countryId": "SG",
-   "activeUsers": 7.0
+   "country": "Germany",
+   "countryId": "DE",
+   "activeUsers": 3.0
   },
   {
    "country": "United Kingdom",
    "countryId": "GB",
    "activeUsers": 3.0
-  },
-  {
-   "country": "Germany",
-   "countryId": "DE",
-   "activeUsers": 2.0
   },
   {
    "country": "Hong Kong",
@@ -544,7 +550,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Other",
-   "activeUsers": 22.0
+   "activeUsers": 24.0
   },
   {
    "country": "United States",
@@ -568,7 +574,13 @@
    "country": "Singapore",
    "countryId": "SG",
    "region": "Other",
-   "activeUsers": 6.0
+   "activeUsers": 7.0
+  },
+  {
+   "country": "Germany",
+   "countryId": "DE",
+   "region": "Other",
+   "activeUsers": 3.0
   },
   {
    "country": "United Kingdom",
@@ -580,12 +592,6 @@
    "country": "China",
    "countryId": "CN",
    "region": "",
-   "activeUsers": 2.0
-  },
-  {
-   "country": "Germany",
-   "countryId": "DE",
-   "region": "Other",
    "activeUsers": 2.0
   },
   {
@@ -659,27 +665,27 @@
   {
    "name": "page_view",
    "count": 410.0,
-   "users": 318.0
+   "users": 319.0
   },
   {
    "name": "session_start",
-   "count": 323.0,
-   "users": 312.0
+   "count": 324.0,
+   "users": 313.0
   },
   {
    "name": "first_visit",
-   "count": 306.0,
-   "users": 306.0
+   "count": 308.0,
+   "users": 308.0
   },
   {
    "name": "user_engagement",
-   "count": 87.0,
+   "count": 85.0,
    "users": 17.0
   },
   {
    "name": "scroll",
    "count": 59.0,
-   "users": 20.0
+   "users": 21.0
   },
   {
    "name": "click",
@@ -1386,58 +1392,63 @@
    },
    {
     "date": "2026-12-14",
-    "requests": 9901.0,
-    "bytes": 4057794804.0
+    "requests": 17874.0,
+    "bytes": 4820317956.0
+   },
+   {
+    "date": "2026-12-15",
+    "requests": 903.0,
+    "bytes": 99608928.0
    }
   ],
   "totals_28d": {
-   "requests": 122399.0,
-   "bytes": 13917089588.0,
-   "clients": 1356.0,
-   "tool": 35990.0,
-   "browser": 86409.0
+   "requests": 131259.0,
+   "bytes": 14779165201.0,
+   "clients": 1471.0,
+   "tool": 41674.0,
+   "browser": 89585.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
    {
     "path": "/",
-    "n": 147
+    "n": 50
    },
    {
     "path": "/robots.txt",
-    "n": 43
+    "n": 30
    },
    {
-    "path": "/index.php",
-    "n": 13
-   },
-   {
-    "path": "/calcofi-db/explore-dev-root/explore-dev/tables/obs_env/measurement_type=picoeukaryotes/",
-    "n": 12
-   },
-   {
-    "path": "/calcofi-db/ducklake/tables/obs_env/measurement_type=uws_flow/",
-    "n": 12
-   },
-   {
-    "path": "/download.php",
-    "n": 12
-   },
-   {
-    "path": "/.svn/wc.db",
+    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
     "n": 9
    },
    {
-    "path": "/download",
-    "n": 9
+    "path": "/calcofi-files-public/_spatial/",
+    "n": 3
    },
    {
-    "path": "/.hg/requires",
-    "n": 8
+    "path": "/calcofi-files-public/netcdf/cce-lter_zoodb/v2026.09.11/",
+    "n": 3
    },
    {
-    "path": "/.git/HEAD",
-    "n": 7
+    "path": "/calcofi-files-public/netcdf/calcofi_bottle/v2026.07.30/",
+    "n": 3
+   },
+   {
+    "path": "/calcofi-files-public/netcdf/swfsc_ichthyo/v2026.09.11/",
+    "n": 2
+   },
+   {
+    "path": "/calcofi-files-public/netcdf/calcofi_phytoplankton/v2026.09.06/",
+    "n": 2
+   },
+   {
+    "path": "/calcofi-db/ducklake-staging/tables/obs_env/measurement_type=oxygen_ml_l_1/d90117a772db9d8cb5f5ca6a/",
+    "n": 2
+   },
+   {
+    "path": "/sitemap.xml",
+    "n": 2
    }
   ]
  }

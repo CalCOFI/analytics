@@ -5,16 +5,16 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-07-30",
- "last_day": "2026-12-13",
+ "last_day": "2026-12-14",
  "totals_28d": {
-  "activeUsers": 90.0,
-  "newUsers": 82.0,
-  "sessions": 91.0,
+  "activeUsers": 91.0,
+  "newUsers": 83.0,
+  "sessions": 92.0,
   "engagedSessions": 7.0,
-  "screenPageViews": 106.0,
-  "eventCount": 322.0,
+  "screenPageViews": 107.0,
+  "eventCount": 325.0,
   "userEngagementDuration": 457.0,
-  "avgEngagementSeconds": 5.1,
+  "avgEngagementSeconds": 5.0,
   "engagedSessionRate": 0.1,
   "viewsPerUser": 1.2
  },
@@ -22,8 +22,8 @@
   "activeUsers": -99.0,
   "sessions": -99.0,
   "engagedSessions": -98.4,
-  "avgEngagementSeconds": 2450.0,
-  "screenPageViews": -98.9
+  "avgEngagementSeconds": 2400.0,
+  "screenPageViews": -98.8
  },
  "daily": [
   {
@@ -560,6 +560,11 @@
    "date": "2026-12-13",
    "activeUsers": 2.0,
    "sessions": 2.0
+  },
+  {
+   "date": "2026-12-14",
+   "activeUsers": 1.0,
+   "sessions": 1.0
   }
  ],
  "daily_mean7": [
@@ -669,7 +674,8 @@
   7.71,
   7.71,
   7.0,
-  4.29
+  4.29,
+  3.14
  ],
  "geo_country": [
   {
@@ -1324,7 +1330,7 @@
  "events": [
   {
    "name": "page_view",
-   "count": 9777.0,
+   "count": 9773.0,
    "users": 9313.0
   },
   {
@@ -1339,12 +1345,12 @@
   },
   {
    "name": "scroll",
-   "count": 1762.0,
+   "count": 1760.0,
    "users": 1515.0
   },
   {
    "name": "user_engagement",
-   "count": 311.0,
+   "count": 307.0,
    "users": 63.0
   },
   {
@@ -2057,58 +2063,63 @@
    },
    {
     "date": "2026-12-14",
-    "requests": 3136.0,
-    "bytes": 78589791.0
+    "requests": 6897.0,
+    "bytes": 157808177.0
+   },
+   {
+    "date": "2026-12-15",
+    "requests": 10876.0,
+    "bytes": 286629998.0
    }
   ],
   "totals_28d": {
-   "requests": 118597.0,
-   "bytes": 6454826474.0,
+   "requests": 133207.0,
+   "bytes": 6820355152.0,
    "clients": 4151.0,
-   "tool": 59271.0,
-   "browser": 59326.0
+   "tool": 61409.0,
+   "browser": 71798.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
    {
-    "path": "/erddap/index.html",
-    "n": 114
+    "path": "/erddap/tabledap/swfsc_ichthyo.html",
+    "n": 1281
    },
    {
-    "path": "/",
-    "n": 114
+    "path": "/erddap/tabledap/swfsc_ichthyo.graph",
+    "n": 1265
    },
    {
-    "path": "/erddap",
-    "n": 72
+    "path": "/erddap/tabledap/swfsc_ichthyo.subset",
+    "n": 1256
    },
    {
-    "path": "/erddap/images/QuestionMark.png",
-    "n": 65
+    "path": "/erddap/tabledap/calcofi_phytoplankton.graph",
+    "n": 560
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_phytoplankton.html",
+    "n": 548
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_phytoplankton.subset",
+    "n": 521
+   },
+   {
+    "path": "/erddap/tabledap/farallon_bird-mammal.html",
+    "n": 210
+   },
+   {
+    "path": "/erddap/tabledap/farallon_bird-mammal.graph",
+    "n": 208
+   },
+   {
+    "path": "/erddap/tabledap/farallon_bird-mammal.subset",
+    "n": 202
    },
    {
     "path": "/erddap/subscriptions/add.html",
-    "n": 64
-   },
-   {
-    "path": "/erddap/images/envelope.gif",
-    "n": 64
-   },
-   {
-    "path": "/erddap/info/index.html",
-    "n": 64
-   },
-   {
-    "path": "/erddap/categorize/keywords/index.html",
-    "n": 63
-   },
-   {
-    "path": "/erddap/categorize/institution/index.html",
-    "n": 63
-   },
-   {
-    "path": "/erddap/tabledap/index.html",
-    "n": 63
+    "n": 158
    }
   ]
  }
