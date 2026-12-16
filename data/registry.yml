@@ -5,12 +5,19 @@
 # CalCOFI.github.io/_data/products.yml, because that is what the card links to:
 #   https://calcofi.io/analytics/<slug>/
 #
-# ATTRIBUTION — a GA4 row belongs to a product if either matches:
+# ATTRIBUTION — a GA4 hit belongs to a product if either matches:
 #   1. contentGroup ∈ content_groups   (preferred; set by the site/app itself)
 #   2. hostName == host AND pagePath starts with any of path_prefixes
-# The path leg is not redundant: `docs` is built by Quarto and `calcofi4r` /
-# `calcofi4db` by pkgdown, none of which emit a content group we control, and
-# every product's history *before* it was tagged is path-only.
+#      (or equals any of path_exact)
+# The two are OR-ed into one GA4 filter (scripts/ga4.py `product_filter`), so a
+# hit that matches both is counted once. The path leg is not redundant: `docs`
+# is built by Quarto and `calcofi4r` / `calcofi4db` by pkgdown, none of which
+# emit a content group we control, and every product's history *before* it was
+# tagged is path-only. Matching is case-sensitive.
+#
+# Changing a product's rule changes what its PAST years should have counted, but
+# closed years in static/data/annual/ are never rewritten by the daily run —
+# re-read them with the "Refresh usage data" workflow and `backfill` ticked.
 #
 # `content_groups` is a LIST because the app id and the card slug are not always
 # the same string — see ucsb-larvae-dashboard.
@@ -31,7 +38,27 @@ properties:
   # in 2026-07.
   site: "353746301"
 
+# How each property is named on the index page's by-year table. A property total
+# is the only figure that counts a person once across all of its products.
+property_labels:
+  apps: "Apps — the Shiny apps on app.calcofi.io, plus explore and db-query"
+  site: "Sites — calcofi.io and everything under it, plus the erddap and storage pages"
+
 products:
+  # ── the landing site ───────────────────────────────────────────────────────
+  # calcofi.io's own front page (CalCOFI.github.io). It sends no content group —
+  # only its /datasets/ pages do — so it is claimed by exact path, which keeps
+  # /docs/, /explore/ and the rest out of it. Not a card on calcofi.io and not
+  # a check on status.calcofi.io, hence `status: false`.
+  - slug: home
+    title: calcofi.io home page
+    property: site
+    content_groups: []
+    live_url: https://calcofi.io/
+    host: calcofi.io
+    path_exact: ["/", "/index.html"]
+    status: false
+
   # ── apps ───────────────────────────────────────────────────────────────────
   - slug: db-viz-hex
     title: db-viz-hex

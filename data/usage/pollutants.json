@@ -3,9 +3,11 @@
  "title": "pollutants",
  "live_url": "https://app.calcofi.io/pollutants/",
  "property": "apps",
+ "status": true,
  "has_data": true,
  "first_day": "2026-05-07",
- "last_day": "20260713",
+ "last_day": "2026-12-03",
+ "users_exact": false,
  "totals_28d": {
   "activeUsers": 3.0,
   "newUsers": 1.0,
@@ -25,6 +27,9 @@
   "avgEngagementSeconds": 402.2,
   "screenPageViews": -17.6
  },
+ "mostly_automated": false,
+ "totals_365d": null,
+ "annual": [],
  "daily": [
   {
    "date": "2026-05-07",
@@ -95,31 +100,6 @@
    "date": "2026-12-03",
    "activeUsers": 1.0,
    "sessions": 1.0
-  },
-  {
-   "date": "20260507",
-   "activeUsers": 1.0,
-   "sessions": 2.0
-  },
-  {
-   "date": "20260508",
-   "activeUsers": 1.0,
-   "sessions": 1.0
-  },
-  {
-   "date": "20260608",
-   "activeUsers": 1.0,
-   "sessions": 2.0
-  },
-  {
-   "date": "20260620",
-   "activeUsers": 1.0,
-   "sessions": 1.0
-  },
-  {
-   "date": "20260713",
-   "activeUsers": 1.0,
-   "sessions": 1.0
   }
  ],
  "daily_mean7": [
@@ -136,12 +116,7 @@
   1.43,
   1.43,
   1.43,
-  1.43,
-  1.43,
-  1.43,
-  1.0,
-  1.0,
-  1.0
+  1.43
  ],
  "geo_country": [
   {

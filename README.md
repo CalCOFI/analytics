@@ -40,12 +40,23 @@ db-viz-hex Sheet ───┘        (attribution)      (accumulated)           
 - CSVs are **accumulated, not re-queried**: GA4's default retention is 2 months,
   so re-fetching the whole history each run would quietly lose the past. Each
   run re-reads a trailing 35-day window and upserts by date.
-- **Attribution is `contentGroup` first, page path second.** `contentGroup` is a
-  built-in Data API dimension already emitted by every CalCOFI app
-  (`calcofi4r::cc_ga_js`) and by the static sites via
-  [`snippets/gtag-site.html`](snippets/gtag-site.html). The path fallback covers
+- **Attribution is one GA4 filter per product: its `contentGroup`, or its host
+  and page paths.** `contentGroup` is a built-in Data API dimension already
+  emitted by every CalCOFI app (`calcofi4r::cc_ga_js`) and by the static sites
+  via [`snippets/gtag-site.html`](snippets/gtag-site.html). The path leg covers
   Quarto/pkgdown pages that emit no group of ours, plus each product's history
-  from before it was tagged.
+  from before it was tagged. GA4 applies the filter before it counts, so a hit
+  that matches both legs is counted once.
+- **Users are counted by GA4, never added up here.** A person active on 20 days
+  is 20 in a sum of daily active users and 1 in the truth, so every user figure
+  for a window (28 days, 365 days) or a calendar year is one row GA4
+  de-duplicated itself. Sessions, views and events do add up; users do not —
+  not over days, not over products.
+- **Calendar years are archived** in `static/data/annual/`: one row per product
+  per year, plus one per whole GA4 property. Once a year has ended its row is
+  written and then left alone, so the yearly totals outlive Google's copy. The
+  per-property rows are the only figures that count a person once across every
+  product in the property.
 - **Not** `app_name`: it is an event parameter, so the Data API can only reach it
   as `customEvent:app_name` after someone registers a custom dimension in the
   GA4 UI, and it backfills nothing.
@@ -58,9 +69,11 @@ The index page says so in a footnote.
 ## Local development
 
 ```bash
+python3 -m venv .venv && source .venv/bin/activate
 pip install -r scripts/requirements.txt
-python3 scripts/build.py     # regenerate pages + JSON from whatever CSVs exist
-hugo server                  # http://localhost:1313/analytics/
+python -m unittest discover -s tests    # the pipeline's rules; no network or credentials
+python scripts/build.py                 # regenerate pages + JSON from whatever CSVs exist
+hugo server                             # http://localhost:1313/analytics/
 ```
 
 `build.py` runs with no credentials and no data — the site builds and every
@@ -84,4 +97,6 @@ others migrate, the port is mostly copy-paste.
 Charts are **inline SVG rendered by Hugo at build time**; the only client-side
 code is [`assets/js/app.js`](assets/js/app.js), which adds hover tooltips (one
 delegated listener for the whole page), table sorting and the Leaflet map. There
-is no charting library.
+is no charting library. The map's basemap is CARTO's vector GL style, drawn in
+Leaflet by maplibre-gl-leaflet: CARTO's raster PNG tiles have needed an API key
+since 2026-09, and the vector styles do not.

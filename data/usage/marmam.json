@@ -3,9 +3,11 @@
  "title": "Marine Mammal App",
  "live_url": "https://app.calcofi.io/marmam/",
  "property": "apps",
+ "status": true,
  "has_data": true,
  "first_day": "2026-05-07",
- "last_day": "20260727",
+ "last_day": "2026-12-02",
+ "users_exact": false,
  "totals_28d": {
   "activeUsers": 1.0,
   "newUsers": 1.0,
@@ -25,6 +27,9 @@
   "avgEngagementSeconds": -100.0,
   "screenPageViews": -97.1
  },
+ "mostly_automated": false,
+ "totals_365d": null,
+ "annual": [],
  "daily": [
   {
    "date": "2026-05-07",
@@ -285,106 +290,6 @@
    "date": "2026-12-02",
    "activeUsers": 1.0,
    "sessions": 1.0
-  },
-  {
-   "date": "20260507",
-   "activeUsers": 1.0,
-   "sessions": 2.0
-  },
-  {
-   "date": "20260512",
-   "activeUsers": 1.0,
-   "sessions": 1.0
-  },
-  {
-   "date": "20260513",
-   "activeUsers": 1.0,
-   "sessions": 2.0
-  },
-  {
-   "date": "20260519",
-   "activeUsers": 2.0,
-   "sessions": 2.0
-  },
-  {
-   "date": "20260520",
-   "activeUsers": 0.0,
-   "sessions": 1.0
-  },
-  {
-   "date": "20260528",
-   "activeUsers": 2.0,
-   "sessions": 2.0
-  },
-  {
-   "date": "20260529",
-   "activeUsers": 1.0,
-   "sessions": 2.0
-  },
-  {
-   "date": "20260604",
-   "activeUsers": 2.0,
-   "sessions": 2.0
-  },
-  {
-   "date": "20260608",
-   "activeUsers": 3.0,
-   "sessions": 4.0
-  },
-  {
-   "date": "20260618",
-   "activeUsers": 2.0,
-   "sessions": 2.0
-  },
-  {
-   "date": "20260622",
-   "activeUsers": 1.0,
-   "sessions": 1.0
-  },
-  {
-   "date": "20260623",
-   "activeUsers": 2.0,
-   "sessions": 3.0
-  },
-  {
-   "date": "20260624",
-   "activeUsers": 0.0,
-   "sessions": 1.0
-  },
-  {
-   "date": "20260629",
-   "activeUsers": 3.0,
-   "sessions": 3.0
-  },
-  {
-   "date": "20260630",
-   "activeUsers": 1.0,
-   "sessions": 2.0
-  },
-  {
-   "date": "20260701",
-   "activeUsers": 0.0,
-   "sessions": 1.0
-  },
-  {
-   "date": "20260713",
-   "activeUsers": 1.0,
-   "sessions": 1.0
-  },
-  {
-   "date": "20260716",
-   "activeUsers": 1.0,
-   "sessions": 1.0
-  },
-  {
-   "date": "20260717",
-   "activeUsers": 0.0,
-   "sessions": 1.0
-  },
-  {
-   "date": "20260727",
-   "activeUsers": 2.0,
-   "sessions": 2.0
   }
  ],
  "daily_mean7": [
@@ -439,27 +344,7 @@
   3.14,
   3.29,
   2.86,
-  2.71,
-  1.43,
-  1.29,
-  1.29,
-  1.43,
-  1.14,
-  1.14,
-  1.14,
-  1.29,
-  1.57,
-  1.71,
-  1.57,
-  1.86,
-  1.57,
-  1.86,
-  1.71,
-  1.29,
-  1.14,
-  1.14,
-  0.86,
-  1.14
+  2.71
  ],
  "geo_country": [
   {

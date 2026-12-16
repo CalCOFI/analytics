@@ -3,9 +3,11 @@
  "title": "db-viz-cruise",
  "live_url": "https://app.calcofi.io/db-viz-cruise/",
  "property": "apps",
+ "status": true,
  "has_data": true,
  "first_day": "2026-08-04",
  "last_day": "2026-12-06",
+ "users_exact": false,
  "totals_28d": {
   "activeUsers": 1.0,
   "newUsers": 1.0,
@@ -25,6 +27,9 @@
   "avgEngagementSeconds": -100.0,
   "screenPageViews": -93.8
  },
+ "mostly_automated": false,
+ "totals_365d": null,
+ "annual": [],
  "daily": [
   {
    "date": "2026-08-04",

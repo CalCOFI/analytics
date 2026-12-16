@@ -84,6 +84,25 @@ key. This is that checklist, plus the things that will confuse you later.
    retention (step 6), not by the request: the API accepts no start date earlier
    than **2015-08-14**, and `scripts/ga4.py` clamps to it.
 
+## The yearly archive, and when to backfill it
+
+`static/data/annual/<slug>.csv` holds one row per calendar year, and
+`static/data/annual/_properties.csv` one per year for each whole property. Every
+run asks GA4 for all years, but `common.merge_annual` only **writes** a row if
+its year is still open (the current year, plus the one before it until
+January 15) or the file has no row for it yet. A finished year is never
+rewritten by the daily run — that is the point: if GA4 later returns less of
+2026 than it once did, the 2026 on record must not shrink.
+
+The cost is that a finished year does not pick up a later change to
+`data/registry.yml`. After changing what a product claims (a new content-group
+alias, a new path prefix), run **Refresh usage data** with **backfill** ticked:
+that re-reads every year, and the whole daily series, from whatever GA4 still
+holds. Do it soon after the change, not years later — a backfill overwrites the
+archived row with what GA4 returns *now*.
+
+Each row's `pulled` column is the day it was last read from GA4.
+
 ## ⚠️ The daily trigger is Cloud Scheduler, not GitHub cron
 
 GitHub silently drops most `schedule:` runs on public repos — the same problem
@@ -158,7 +177,8 @@ has exactly this bug today. Keep fetch → commit → build → deploy in one wo
 ## Adding or renaming a product
 
 1. Add it to `data/registry.yml` (`slug`, `property`, `content_groups`,
-   `path_prefixes`).
+   `path_prefixes`). A product with no check on status.calcofi.io also needs
+   `status: false`, or its page links to a status history that does not exist.
 2. Make sure the product actually emits that content group — Shiny apps get it
    from `calcofi4r::cc_ga_head()`, static sites from `snippets/gtag-site.html`.
 3. Add `usage: <slug>` to its card in

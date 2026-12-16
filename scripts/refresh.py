@@ -2,21 +2,33 @@
 
     GCP_SA_KEY=... USAGE_SHEET_ID=... python3 scripts/refresh.py [--backfill]
 
-Attribution happens here, once, so the site never has to reason about it: each
-GA4 row is assigned to a product by content group, else by host + path prefix
-(see data/registry.yml). A row that matches nothing is ignored rather than
-guessed at.
+Attribution happens in GA4, once per product: every report is asked with the
+product's own filter (`ga4.product_filter`, from data/registry.yml), so GA4
+counts each person once however many days or pages they came for. Nothing here
+adds user counts up — see the note at the top of ga4.py.
+
+What is written, per product, under static/data/:
+  daily/<slug>.csv     accumulated by date           (upsert)
+  annual/<slug>.csv    one row per calendar year     (archive: closed years are kept)
+  periods/<slug>.csv   last 28 / previous 28 / last 365 days   (replaced each run)
+  geo/<slug>.csv       last 365 days by country and region     (replaced each run)
+  events/<slug>.csv    last 90 days by event                   (replaced each run)
+and the same daily-less totals for each whole property in
+annual/_properties.csv and periods/_properties.csv.
 """
 
 from __future__ import annotations
 
+import datetime as dt
 import os
 import sys
 
 import ga4
-from common import DATA, load_registry, upsert_csv
+from common import DATA, load_registry, merge_annual, upsert_csv, write_csv
 
 DAILY_FIELDS = ["date"] + ga4.METRICS
+ANNUAL_FIELDS = ["year"] + ga4.METRICS + ["pulled"]
+PERIOD_FIELDS = ["period", "start", "end"] + ga4.METRICS
 GEO_FIELDS = ["country", "countryId", "region", "activeUsers", "sessions"]
 EVENT_FIELDS = ["eventName", "eventCount", "activeUsers"]
 
@@ -26,20 +38,8 @@ EVENT_FIELDS = ["eventName", "eventCount", "activeUsers"]
 MIN_REGION_USERS = 10
 
 
-def matches(prod: dict, row: dict) -> bool:
-    cg = row.get("contentGroup", "")
-    if cg and cg in (prod.get("content_groups") or []):
-        return True
-    host, path = row.get("hostName", ""), row.get("pagePath", "")
-    if not path:
-        return False
-    if prod.get("host") and host and host != prod["host"]:
-        return False
-    return any(path.startswith(pfx) for pfx in (prod.get("path_prefixes") or []))
-
-
 def collapse(rows: list[dict], keys: list[str], metrics: list[str]) -> list[dict]:
-    """Sum metrics over duplicate key tuples (many paths → one product-day)."""
+    """Sum metrics over duplicate key tuples, and tidy the numbers GA4 sends as text."""
     acc: dict[tuple, dict] = {}
     for r in rows:
         k = tuple(r.get(x, "") for x in keys)
@@ -56,13 +56,75 @@ def collapse(rows: list[dict], keys: list[str], metrics: list[str]) -> list[dict
     return list(acc.values())
 
 
+def fold_small_regions(geo: list[dict], floor: int = MIN_REGION_USERS) -> list[dict]:
+    """Small-cell suppression, on top of GA4's own.
+
+    A named region carrying a handful of users describes a person more than it
+    describes usage, so it is renamed "Other" and summed with its country's
+    other small regions.
+    """
+    geo = collapse(geo, ["country", "countryId", "region"], ["activeUsers", "sessions"])
+    for g in geo:
+        if g.get("region") and float(g.get("activeUsers") or 0) < floor:
+            g["region"] = "Other"
+    return collapse(geo, ["country", "countryId", "region"], ["activeUsers", "sessions"])
+
+
+def period_rows(rows: list[dict], today: dt.date) -> list[dict]:
+    """One row per trailing window, with its dates — zeros where GA4 sent none.
+
+    GA4 omits a date range that has no data at all, and "no row" must not be
+    read downstream as "not pulled": a product nobody visited in 28 days had
+    0 users, exactly.
+    """
+    got = {r.get("dateRange", ""): r for r in collapse(rows, ["dateRange"], ga4.METRICS)}
+    out = []
+    for name, start, end in ga4.period_ranges(today):
+        r = got.get(name, {m: 0 for m in ga4.METRICS})
+        out.append({"period": name, "start": start, "end": end,
+                    **{m: r.get(m, 0) for m in ga4.METRICS}})
+    return out
+
+
+def store(rep: dict, slug: str, today: dt.date, backfill: bool) -> None:
+    """Write one product's reports. Each file's write rule is in the module docstring."""
+    upsert_csv(DATA / "daily" / f"{slug}.csv",
+               collapse(rep["daily"], ["date"], ga4.METRICS), ["date"], DAILY_FIELDS)
+    merge_annual(DATA / "annual" / f"{slug}.csv",
+                 collapse(rep["yearly"], ["year"], ga4.METRICS), ["year"], ANNUAL_FIELDS,
+                 today=today, force=backfill)
+    write_csv(DATA / "periods" / f"{slug}.csv", period_rows(rep["periods"], today), PERIOD_FIELDS)
+    geo = sorted(fold_small_regions(rep["geo"]),
+                 key=lambda g: (g["country"], g["countryId"], g["region"]))
+    write_csv(DATA / "geo" / f"{slug}.csv", geo, GEO_FIELDS)
+    ev = sorted(collapse(rep["events"], ["eventName"], ["eventCount", "activeUsers"]),
+                key=lambda e: e["eventName"])
+    write_csv(DATA / "events" / f"{slug}.csv", ev, EVENT_FIELDS)
+
+
+def store_property(rep: dict, name: str, today: dt.date, backfill: bool) -> None:
+    """Whole-property totals: the only honest "everything" figure.
+
+    Product totals cannot be added into one — a person who opens two products is
+    one user of the property and two of the sum.
+    """
+    merge_annual(DATA / "annual" / "_properties.csv",
+                 [{"property": name, **r} for r in collapse(rep["yearly"], ["year"], ga4.METRICS)],
+                 ["property", "year"], ["property"] + ANNUAL_FIELDS,
+                 today=today, force=backfill)
+    upsert_csv(DATA / "periods" / "_properties.csv",
+               [{"property": name, **r} for r in period_rows(rep["periods"], today)],
+               ["property", "period"], ["property"] + PERIOD_FIELDS)
+
+
 def main() -> int:
     backfill = "--backfill" in sys.argv
+    today = dt.date.today()
     reg = load_registry()
     props = reg["properties"]
 
     cli = ga4.client()
-    pulled, failed = {}, []
+    failed = []
     for name, pid in props.items():
         if not pid:
             print(f"! property '{name}' has no id in registry.yml — skipped. "
@@ -70,13 +132,23 @@ def main() -> int:
                   file=sys.stderr)
             failed.append(name)
             continue
+        done = 0
         try:
-            pulled[name] = ga4.fetch_all(cli, pid, backfill)
+            store_property(ga4.fetch(cli, pid, None, backfill, detail=False, today=today),
+                           name, today, backfill)
+            for prod in reg["products"]:
+                if prod.get("property") != name:
+                    continue
+                rep = ga4.fetch(cli, pid, ga4.product_filter(prod), backfill, today=today)
+                store(rep, prod["slug"], today, backfill)
+                done += 1
         except Exception as e:
             # one property being misconfigured (wrong id, Viewer not granted)
             # must not cost the other its daily pull — carry on and go red at
-            # the end, with the commit step still running on failure
-            print(f"! property '{name}' ({pid}) failed: {e}", file=sys.stderr)
+            # the end, with the commit step still running on failure. Products
+            # already stored for this property keep what was just written.
+            print(f"! property '{name}' ({pid}) failed after {done} products: {e}",
+                  file=sys.stderr)
             # the overwhelmingly common cause: GA4 shows three numbers and only
             # one of them is the property id
             print(f"  NOTE: '{pid}' must be the numeric PROPERTY id — not the "
@@ -85,47 +157,7 @@ def main() -> int:
                   f"account can read.", file=sys.stderr)
             failed.append(name)
             continue
-        print(f"  {name}: " + ", ".join(f"{k}={len(v)}" for k, v in pulled[name].items()),
-              file=sys.stderr)
-
-    for prod in reg["products"]:
-        slug, pname = prod["slug"], prod.get("property")
-        rep = pulled.get(pname)
-        if not rep:
-            continue
-
-        # Time series: content group is authoritative; page paths fill in only
-        # the dates it does not cover (history from before the product was
-        # tagged, and Quarto/pkgdown pages that emit no group of ours).
-        #
-        # These must NOT be summed. A tagged product matches its own content
-        # group AND its own path prefix, so adding them double-counts every
-        # day — which looks plausible on a chart and is wrong by 2x.
-        grp = collapse([r for r in rep["daily_group"] if matches(prod, r)],
-                       ["date"], ga4.METRICS)
-        pth = collapse([r for r in rep["daily_path"] if matches(prod, r)],
-                       ["date"], ga4.METRICS)
-        covered = {r["date"] for r in grp}
-        daily = grp + [r for r in pth if r["date"] not in covered]
-        if daily:
-            upsert_csv(DATA / "daily" / f"{slug}.csv", daily, ["date"], DAILY_FIELDS)
-
-        geo = collapse([r for r in rep["geo"] if matches(prod, r)],
-                       ["country", "countryId", "region"], ["activeUsers", "sessions"])
-        # small-cell suppression, on top of GA4's own: a named region carrying a
-        # handful of users describes a person more than it describes usage
-        for g in geo:
-            if g.get("region") and float(g.get("activeUsers") or 0) < MIN_REGION_USERS:
-                g["region"] = "Other"
-        geo = collapse(geo, ["country", "countryId", "region"], ["activeUsers", "sessions"])
-        if geo:
-            upsert_csv(DATA / "geo" / f"{slug}.csv", geo,
-                       ["country", "countryId", "region"], GEO_FIELDS)
-
-        ev = collapse([r for r in rep["events"] if matches(prod, r)],
-                      ["eventName"], ["eventCount", "activeUsers"])
-        if ev:
-            upsert_csv(DATA / "events" / f"{slug}.csv", ev, ["eventName"], EVENT_FIELDS)
+        print(f"  {name}: {done} products", file=sys.stderr)
 
     # ── request counts from the Caddy access logs ─────────────────────────────
     # GA4 cannot see erddap or storage: their traffic is curl/R/Python pulling

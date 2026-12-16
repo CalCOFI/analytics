@@ -1,13 +1,32 @@
 {
- "generated": "2026-12-16T11:18:00+00:00",
+ "generated": "2026-12-16T13:31:52+00:00",
  "has_data": true,
- "n_products": 24,
+ "n_products": 25,
  "totals_28d": {
   "engagedSessions": 615.0,
   "activeUsers": 1550.0,
   "sessions": 1800.0
  },
+ "users_exact": false,
  "n_mostly_automated": 1,
+ "this_year": "2026",
+ "years": [],
+ "properties": [
+  {
+   "name": "apps",
+   "label": "Apps \u2014 the Shiny apps on app.calcofi.io, plus explore and db-query",
+   "totals_28d": null,
+   "totals_365d": null,
+   "annual": []
+  },
+  {
+   "name": "site",
+   "label": "Sites \u2014 calcofi.io and everything under it, plus the erddap and storage pages",
+   "totals_28d": null,
+   "totals_365d": null,
+   "annual": []
+  }
+ ],
  "products": [
   {
    "slug": "explore",
@@ -110,7 +129,9 @@
     6.0,
     107.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "datasets",
@@ -213,7 +234,9 @@
     8.0,
     15.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "docs",
@@ -316,7 +339,9 @@
     4.0,
     2.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "db-viz-station",
@@ -419,7 +444,9 @@
     3.0,
     2.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "ctd-transects",
@@ -522,7 +549,9 @@
     1.0,
     3.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "ucla-monitoring-map",
@@ -625,7 +654,9 @@
     2.0,
     1.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "db-viz-hex",
@@ -637,6 +668,20 @@
    "avgEngagementSeconds": 70.3,
    "delta": -47.6,
    "spark": [
+    5.0,
+    0.0,
+    5.0,
+    1.0,
+    2.0,
+    2.0,
+    1.0,
+    1.0,
+    3.0,
+    3.0,
+    2.0,
+    4.0,
+    1.0,
+    3.0,
     2.0,
     1.0,
     3.0,
@@ -712,23 +757,11 @@
     1.0,
     1.0,
     1.0,
-    1.0,
-    1.0,
-    1.0,
-    4.0,
-    1.0,
-    1.0,
-    4.0,
-    2.0,
-    2.0,
-    2.0,
-    2.0,
-    2.0,
-    5.0,
-    0.0,
-    6.0
+    1.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "calcofi4r",
@@ -831,7 +864,9 @@
     4.0,
     7.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "erddap",
@@ -934,7 +969,9 @@
     1.0,
     4.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "storage",
@@ -1020,7 +1057,9 @@
     1.0,
     3.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "db-schema",
@@ -1123,7 +1162,9 @@
     2.0,
     1.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "workflows",
@@ -1198,7 +1239,9 @@
     2.0,
     1.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "hypoxia-story",
@@ -1301,7 +1344,9 @@
     2.0,
     1.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "calcofi4db",
@@ -1404,7 +1449,9 @@
     4.0,
     10.0
    ],
-   "mostly_automated": true
+   "mostly_automated": true,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "saferseafood",
@@ -1475,36 +1522,11 @@
     1.0,
     1.0,
     1.0,
-    1.0,
-    2.0,
-    1.0,
-    1.0,
-    2.0,
-    1.0,
-    2.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    5.0,
-    1.0,
-    1.0,
-    2.0,
-    1.0,
-    3.0,
-    1.0,
-    1.0,
-    0.0,
-    1.0,
-    2.0,
-    1.0,
-    2.0,
-    3.0
+    1.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "db-query",
@@ -1516,6 +1538,40 @@
    "avgEngagementSeconds": 12.0,
    "delta": -84.2,
    "spark": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    2.0,
+    1.0,
+    1.0,
+    2.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0,
+    3.0,
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    1.0,
     1.0,
     1.0,
     1.0,
@@ -1571,43 +1627,11 @@
     2.0,
     2.0,
     2.0,
-    2.0,
-    1.0,
-    1.0,
-    0.0,
-    1.0,
-    1.0,
-    1.0,
-    2.0,
-    2.0,
-    1.0,
-    2.0,
-    1.0,
-    1.0,
-    1.0,
-    0.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    14.0,
-    1.0,
-    2.0,
-    1.0,
-    3.0,
-    1.0,
-    2.0,
-    2.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
     2.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "pollutants",
@@ -1632,14 +1656,11 @@
     1.0,
     1.0,
     1.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
     1.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "capstone",
@@ -1712,34 +1733,11 @@
     1.0,
     1.0,
     1.0,
-    1.0,
-    1.0,
-    2.0,
-    1.0,
-    2.0,
-    1.0,
-    1.0,
-    3.0,
-    0.0,
-    0.0,
-    2.0,
-    1.0,
-    2.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    0.0,
-    2.0,
-    1.0,
-    1.0,
-    1.0,
-    2.0,
-    1.0,
-    3.0,
     1.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "ucsb-station-portal",
@@ -1770,7 +1768,9 @@
     1.0,
     1.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "ucsb-larvae-dashboard",
@@ -1790,10 +1790,11 @@
     5.0,
     1.0,
     2.0,
-    1.0,
-    2.0
+    1.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "ctd-viz",
@@ -1836,10 +1837,11 @@
     1.0,
     1.0,
     1.0,
-    2.0,
-    4.0
+    2.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "db-viz-cruise",
@@ -1869,7 +1871,9 @@
     3.0,
     1.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "marmam",
@@ -1932,36 +1936,32 @@
     1.0,
     2.0,
     2.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    2.0,
-    0.0,
-    2.0,
-    1.0,
-    2.0,
-    3.0,
-    2.0,
-    1.0,
-    2.0,
-    0.0,
-    3.0,
-    1.0,
-    0.0,
-    1.0,
-    1.0,
-    0.0,
-    2.0
+    1.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
+  },
+  {
+   "slug": "home",
+   "title": "calcofi.io home page",
+   "engagedSessions": 0.0,
+   "activeUsers": 0.0,
+   "sessions": 0.0,
+   "engagementRate": 0,
+   "avgEngagementSeconds": 0,
+   "delta": null,
+   "spark": [],
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   },
   {
    "slug": "oceano",
    "title": "oceano",
-   "engagedSessions": 0,
-   "activeUsers": 0,
-   "sessions": 0,
+   "engagedSessions": 0.0,
+   "activeUsers": 0.0,
+   "sessions": 0.0,
    "engagementRate": 0,
    "avgEngagementSeconds": 0,
    "delta": null,
@@ -1986,22 +1986,11 @@
     1.0,
     1.0,
     1.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    2.0,
-    1.0,
-    2.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    2.0
+    1.0
    ],
-   "mostly_automated": false
+   "mostly_automated": false,
+   "users_365d": null,
+   "users_by_year": {}
   }
  ]
 }

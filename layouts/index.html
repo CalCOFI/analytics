@@ -7,6 +7,8 @@
     Every app, site and package on <a href="https://calcofi.io/">calcofi.io</a>,
     measured the same way and refreshed daily from Google Analytics. Each card
     on the home page links here from its <span class="mono">usage</span> link.
+    Totals for the past year and for each calendar year are
+    <a href="#by-year">further down</a>.
   </p>
 </div>
 
@@ -29,9 +31,9 @@
     Engaged means someone stayed past ten seconds, viewed a second page, or did
     something — Google's definition. It is the headline here instead of raw
     users because a crawler sweeping a docs site mints a fresh “user” per page
-    it fetches and engages with none of them. Those
+    it fetches and engages with none of them. The
     {{ lang.FormatNumberCustom 0 $s.totals_28d.activeUsers }} active users
-    include that traffic;
+    over the same days include that traffic;
     {{ if gt $s.n_mostly_automated 0 }}{{ $s.n_mostly_automated }} product{{ if gt $s.n_mostly_automated 1 }}s are{{ else }} is{{ end }} flagged below as almost entirely automated{{ else }}none of the products look automated right now{{ end }}.
   </p>
 </section>
@@ -89,5 +91,52 @@
     other, so the org-wide total counts someone who visits both once per
     property.
   </p>
+</section>
+
+<section id="by-year">
+  <h2>By year</h2>
+  <p class="blurb">
+    The past year and each calendar year, counted by Google Analytics over the
+    whole period — someone who came on forty days is one user. For the same
+    reason the rows overlap and do not add up, and neither do the products:
+    the two tables below are the only figures that count a person once across
+    everything in them. Finished years are kept in this site’s own files
+    (<a href="{{ "data/annual/_properties.csv" | relURL }}">annual.csv</a>), so
+    they stay here after Google expires its copy.
+  </p>
+
+  {{ range $s.properties }}
+  <h3>{{ .label }}</h3>
+  {{ partial "annual-table.html" (dict "last365" .totals_365d "annual" .annual) }}
+  {{ end }}
+
+  <h3>Users by product</h3>
+  {{ if $s.years }}
+  <table class="rank sortable years">
+    <thead>
+      <tr>
+        <th data-sort="s">product</th>
+        <th data-sort="n" class="n">last 365 days</th>
+        {{ range $s.years }}
+        <th data-sort="n" class="n">{{ . }}{{ if eq . $s.this_year }} to date{{ end }}</th>
+        {{ end }}
+      </tr>
+    </thead>
+    <tbody>
+      {{ range $row := $s.products }}
+      <tr>
+        <td><a href="{{ printf "%s/#by-year" $row.slug | relURL }}">{{ $row.title }}</a></td>
+        <td class="n mono" data-v="{{ $row.users_365d | default 0 }}">{{ if ne $row.users_365d nil }}{{ lang.FormatNumberCustom 0 $row.users_365d }}{{ else }}—{{ end }}</td>
+        {{ range $y := $s.years }}
+        {{ $v := index $row.users_by_year $y }}
+        <td class="n mono muted" data-v="{{ $v | default 0 }}">{{ if ne $v nil }}{{ lang.FormatNumberCustom 0 $v }}{{ else }}—{{ end }}</td>
+        {{ end }}
+      </tr>
+      {{ end }}
+    </tbody>
+  </table>
+  {{ else }}
+  <p class="muted small">No yearly totals yet — they arrive with the next daily refresh.</p>
+  {{ end }}
 </section>
 {{ end }}

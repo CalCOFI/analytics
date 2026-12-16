@@ -3,17 +3,19 @@
  "title": "oceano",
  "live_url": "https://app.calcofi.io/oceano/",
  "property": "apps",
+ "status": true,
  "has_data": true,
  "first_day": "2026-05-07",
- "last_day": "20260728",
+ "last_day": "2026-10-09",
+ "users_exact": false,
  "totals_28d": {
-  "activeUsers": 0,
-  "newUsers": 0,
-  "sessions": 0,
-  "engagedSessions": 0,
-  "screenPageViews": 0,
-  "eventCount": 0,
-  "userEngagementDuration": 0,
+  "activeUsers": 0.0,
+  "newUsers": 0.0,
+  "sessions": 0.0,
+  "engagedSessions": 0.0,
+  "screenPageViews": 0.0,
+  "eventCount": 0.0,
+  "userEngagementDuration": 0.0,
   "avgEngagementSeconds": 0,
   "engagedSessionRate": 0,
   "viewsPerUser": 0
@@ -25,6 +27,9 @@
   "avgEngagementSeconds": null,
   "screenPageViews": null
  },
+ "mostly_automated": false,
+ "totals_365d": null,
+ "annual": [],
  "daily": [
   {
    "date": "2026-05-07",
@@ -130,71 +135,6 @@
    "date": "2026-10-09",
    "activeUsers": 1.0,
    "sessions": 2.0
-  },
-  {
-   "date": "20260507",
-   "activeUsers": 1.0,
-   "sessions": 2.0
-  },
-  {
-   "date": "20260508",
-   "activeUsers": 1.0,
-   "sessions": 1.0
-  },
-  {
-   "date": "20260531",
-   "activeUsers": 1.0,
-   "sessions": 1.0
-  },
-  {
-   "date": "20260604",
-   "activeUsers": 1.0,
-   "sessions": 1.0
-  },
-  {
-   "date": "20260609",
-   "activeUsers": 2.0,
-   "sessions": 2.0
-  },
-  {
-   "date": "20260615",
-   "activeUsers": 1.0,
-   "sessions": 1.0
-  },
-  {
-   "date": "20260618",
-   "activeUsers": 2.0,
-   "sessions": 2.0
-  },
-  {
-   "date": "20260706",
-   "activeUsers": 1.0,
-   "sessions": 1.0
-  },
-  {
-   "date": "20260707",
-   "activeUsers": 1.0,
-   "sessions": 1.0
-  },
-  {
-   "date": "20260713",
-   "activeUsers": 1.0,
-   "sessions": 1.0
-  },
-  {
-   "date": "20260714",
-   "activeUsers": 1.0,
-   "sessions": 1.0
-  },
-  {
-   "date": "20260720",
-   "activeUsers": 1.0,
-   "sessions": 1.0
-  },
-  {
-   "date": "20260728",
-   "activeUsers": 2.0,
-   "sessions": 2.0
   }
  ],
  "daily_mean7": [
@@ -218,20 +158,7 @@
   1.43,
   1.43,
   1.43,
-  1.43,
-  1.43,
-  1.0,
-  1.0,
-  1.0,
-  1.14,
-  1.14,
-  1.29,
-  1.29,
-  1.29,
-  1.29,
-  1.29,
-  1.14,
-  1.29
+  1.43
  ],
  "geo_country": [
   {

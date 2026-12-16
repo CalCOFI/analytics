@@ -5,7 +5,7 @@
   <h1>{{ .Title }}</h1>
   <p class="mono muted">
     {{ with $u.live_url }}<a href="{{ . }}">{{ . }}</a> · {{ end }}
-    <a href="https://status.calcofi.io/history/{{ .Params.product }}">status</a> ·
+    {{ if $u.status }}<a href="https://status.calcofi.io/history/{{ .Params.product }}">status</a> ·{{ end }}
     <a href="{{ "" | relURL }}">all products</a>
   </p>
 </div>
@@ -23,7 +23,8 @@
 <section class="hero-figure">
   <div class="hero-value">{{ lang.FormatNumberCustom 0 $u.totals_28d.engagedSessions }}</div>
   <div class="hero-label muted">engaged sessions · last 28 days</div>
-  {{ if and (ge $u.totals_28d.activeUsers 20.0) (lt $u.totals_28d.engagedSessionRate 0.10) }}
+  {{/* the rule itself lives in scripts/build.py (is_mostly_automated) */}}
+  {{ if $u.mostly_automated }}
   <p class="notice small hero-note">
     <strong>Mostly automated.</strong> This product saw
     {{ lang.FormatNumberCustom 0 $u.totals_28d.activeUsers }} active users but
@@ -51,6 +52,19 @@
   {{ partial "stat-tile.html" (dict "label" "engaged sessions"
       "value" (printf "%.0f%%" (mul $u.totals_28d.engagedSessionRate 100.0))
       "hint" "sessions lasting >10s, with an event or 2+ views") }}
+</section>
+
+<section id="by-year">
+  <h2>By year</h2>
+  <p class="blurb">
+    The past year and each calendar year, counted by Google Analytics over the
+    whole period — someone who came on forty days is one user. For the same
+    reason the rows overlap and do not add up.
+    {{ with $u.annual }}Finished years are kept in this site’s own files
+    (<a href="{{ printf "data/annual/%s.csv" $.Params.product | relURL }}">annual.csv</a>),
+    so they stay here after Google expires its copy.{{ end }}
+  </p>
+  {{ partial "annual-table.html" (dict "last365" $u.totals_365d "annual" $u.annual) }}
 </section>
 
 <section>
@@ -168,6 +182,24 @@
         "hint" "busiest day; addresses are counted, never stored") }}
   </section>
 
+  {{ with .annual }}
+  <h3>By year</h3>
+  <table class="rank years">
+    <thead><tr><th>year</th><th class="n">requests</th><th class="n">data served</th><th class="n">from scripts</th><th class="n">days counted</th></tr></thead>
+    <tbody>
+      {{ range . }}
+      <tr>
+        <td>{{ .year }}{{ if .partial }} <span class="badge-auto">to date</span>{{ end }}</td>
+        <td class="n mono">{{ lang.FormatNumberCustom 0 .requests }}</td>
+        <td class="n mono muted">{{ printf "%.1f GB" (div .bytes 1073741824.0) }}</td>
+        <td class="n mono muted">{{ printf "%.0f%%" (mul (div .tool (add .requests 0.0001)) 100.0) }}</td>
+        <td class="n mono muted">{{ .days }}</td>
+      </tr>
+      {{ end }}
+    </tbody>
+  </table>
+  {{ end }}
+
   {{ with .top_paths }}
   <h3>Most-requested paths</h3>
   {{ $rows := slice }}
@@ -185,7 +217,8 @@
 
 <p class="muted small">
   Raw numbers:
-  <a href="{{ printf "data/daily/%s.csv" .Params.product | relURL }}">daily.csv</a>{{ with $u.geo }} ·
+  <a href="{{ printf "data/daily/%s.csv" .Params.product | relURL }}">daily.csv</a>{{ with $u.annual }} ·
+  <a href="{{ printf "data/annual/%s.csv" $.Params.product | relURL }}">annual.csv</a>{{ end }}{{ with $u.geo }} ·
   <a href="{{ printf "data/geo/%s.csv" $.Params.product | relURL }}">geo.csv</a>{{ end }}
 </p>
 {{ end }}

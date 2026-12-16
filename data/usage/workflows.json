@@ -3,9 +3,11 @@
  "title": "workflows",
  "live_url": "https://calcofi.io/workflows/",
  "property": "site",
+ "status": true,
  "has_data": true,
  "first_day": "2026-07-28",
  "last_day": "2026-12-08",
+ "users_exact": false,
  "totals_28d": {
   "activeUsers": 11.0,
   "newUsers": 3.0,
@@ -25,6 +27,9 @@
   "avgEngagementSeconds": -32.3,
   "screenPageViews": -25.0
  },
+ "mostly_automated": false,
+ "totals_365d": null,
+ "annual": [],
  "daily": [
   {
    "date": "2026-07-28",

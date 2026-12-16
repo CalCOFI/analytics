@@ -1,0 +1,55 @@
+{{/*
+  Totals for the past year and for each calendar year, one row each.
+
+  Every row is a count Google Analytics made over that whole period, so a
+  person who came on forty days is one user in it. That is also why the rows
+  must never be added together, here or by a reader: the same person is in
+  "last 365 days", in this year and possibly in last year.
+
+  A table, not a chart: there are a handful of rows and the reader wants the
+  number itself, to quote.
+
+  ctx: dict "last365" (totals with start/end, or nil) "annual" (slice, newest first)
+*/}}
+{{ $annual := .annual }}
+{{ if or .last365 $annual }}
+<table class="rank years">
+  <thead>
+    <tr>
+      <th>period</th>
+      <th class="n">users</th>
+      <th class="n">new users</th>
+      <th class="n">sessions</th>
+      <th class="n">engaged sessions</th>
+      <th class="n">views</th>
+      <th class="n">avg engagement</th>
+    </tr>
+  </thead>
+  <tbody>
+    {{ with .last365 }}
+    <tr>
+      <td>last 365 days <span class="muted small mono">{{ .start }} – {{ .end }}</span></td>
+      <td class="n mono">{{ lang.FormatNumberCustom 0 .activeUsers }}</td>
+      <td class="n mono muted">{{ lang.FormatNumberCustom 0 .newUsers }}</td>
+      <td class="n mono muted">{{ lang.FormatNumberCustom 0 .sessions }}</td>
+      <td class="n mono">{{ lang.FormatNumberCustom 0 .engagedSessions }}</td>
+      <td class="n mono muted">{{ lang.FormatNumberCustom 0 .screenPageViews }}</td>
+      <td class="n mono muted">{{ partial "duration.html" .avgEngagementSeconds }}</td>
+    </tr>
+    {{ end }}
+    {{ range $annual }}
+    <tr>
+      <td>{{ .year }}{{ if .partial }} <span class="badge-auto" title="The year is still in progress; counted through {{ .pulled }}.">to date</span>{{ end }}</td>
+      <td class="n mono">{{ lang.FormatNumberCustom 0 .activeUsers }}</td>
+      <td class="n mono muted">{{ lang.FormatNumberCustom 0 .newUsers }}</td>
+      <td class="n mono muted">{{ lang.FormatNumberCustom 0 .sessions }}</td>
+      <td class="n mono">{{ lang.FormatNumberCustom 0 .engagedSessions }}</td>
+      <td class="n mono muted">{{ lang.FormatNumberCustom 0 .screenPageViews }}</td>
+      <td class="n mono muted">{{ partial "duration.html" .avgEngagementSeconds }}</td>
+    </tr>
+    {{ end }}
+  </tbody>
+</table>
+{{ else }}
+<p class="muted small">No yearly totals yet — they arrive with the next daily refresh.</p>
+{{ end }}

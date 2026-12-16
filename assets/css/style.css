@@ -101,6 +101,9 @@ th { color: var(--muted); font-weight: 600; font-size: 0.78rem; }
 .sortable th.sorted.asc::after { content: " ▴"; }
 .spark { width: 110px; height: 20px; display: block; }
 .spark path { fill: none; stroke: var(--accent); stroke-width: 1.5; }
+/* by-year tables: the first column is a label, not a measure */
+.years td:first-child { white-space: nowrap; }
+.years { margin-bottom: 0.6rem; }
 .table-twin { margin: 0.3rem 0 0; }
 .table-twin summary { cursor: pointer; color: var(--muted); font-size: 0.8rem; }
 .table-twin table { margin-top: 0.4rem; max-height: 320px; display: block; overflow: auto; }
