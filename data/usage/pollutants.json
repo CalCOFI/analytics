@@ -7,29 +7,60 @@
  "has_data": true,
  "first_day": "2026-05-07",
  "last_day": "2026-12-03",
- "users_exact": false,
+ "users_exact": true,
  "totals_28d": {
-  "activeUsers": 3.0,
+  "activeUsers": 2.0,
   "newUsers": 1.0,
-  "sessions": 3.0,
-  "engagedSessions": 3.0,
+  "sessions": 2.0,
+  "engagedSessions": 2.0,
   "screenPageViews": 14.0,
   "eventCount": 21.0,
   "userEngagementDuration": 208.0,
-  "avgEngagementSeconds": 69.3,
+  "avgEngagementSeconds": 104.0,
   "engagedSessionRate": 1.0,
-  "viewsPerUser": 4.7
+  "viewsPerUser": 7.0,
+  "start": "2026-11-18",
+  "end": "2026-12-15"
  },
  "delta_28d": {
-  "activeUsers": -50.0,
-  "sessions": -50.0,
-  "engagedSessions": -50.0,
-  "avgEngagementSeconds": 402.2,
+  "activeUsers": -66.7,
+  "sessions": -66.7,
+  "engagedSessions": -66.7,
+  "avgEngagementSeconds": 653.6,
   "screenPageViews": -17.6
  },
  "mostly_automated": false,
- "totals_365d": null,
- "annual": [],
+ "totals_365d": {
+  "activeUsers": 11.0,
+  "newUsers": 7.0,
+  "sessions": 20.0,
+  "engagedSessions": 20.0,
+  "screenPageViews": 62.0,
+  "eventCount": 126.0,
+  "userEngagementDuration": 414.0,
+  "avgEngagementSeconds": 37.6,
+  "engagedSessionRate": 1.0,
+  "viewsPerUser": 5.6,
+  "start": "2025-12-16",
+  "end": "2026-12-15"
+ },
+ "annual": [
+  {
+   "year": "2026",
+   "partial": true,
+   "pulled": "2026-12-16",
+   "activeUsers": 11.0,
+   "newUsers": 7.0,
+   "sessions": 20.0,
+   "engagedSessions": 20.0,
+   "screenPageViews": 62.0,
+   "eventCount": 126.0,
+   "userEngagementDuration": 414.0,
+   "avgEngagementSeconds": 37.6,
+   "engagedSessionRate": 1.0,
+   "viewsPerUser": 5.6
+  }
+ ],
  "daily": [
   {
    "date": "2026-05-07",
@@ -122,7 +153,7 @@
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 7.0
+   "activeUsers": 9.0
   },
   {
    "country": "Italy",
@@ -130,13 +161,13 @@
    "activeUsers": 2.0
   },
   {
-   "country": "Singapore",
-   "countryId": "SG",
-   "activeUsers": 2.0
-  },
-  {
    "country": "Germany",
    "countryId": "DE",
+   "activeUsers": 1.0
+  },
+  {
+   "country": "Singapore",
+   "countryId": "SG",
    "activeUsers": 1.0
   }
  ],
@@ -145,7 +176,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Other",
-   "activeUsers": 7.0
+   "activeUsers": 9.0
   },
   {
    "country": "Italy",
@@ -157,12 +188,6 @@
    "country": "Germany",
    "countryId": "DE",
    "region": "Other",
-   "activeUsers": 1.0
-  },
-  {
-   "country": "Singapore",
-   "countryId": "SG",
-   "region": "",
    "activeUsers": 1.0
   },
   {

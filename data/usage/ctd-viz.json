@@ -7,7 +7,7 @@
  "has_data": true,
  "first_day": "2026-07-27",
  "last_day": "2026-11-30",
- "users_exact": false,
+ "users_exact": true,
  "totals_28d": {
   "activeUsers": 2.0,
   "newUsers": 2.0,
@@ -18,7 +18,9 @@
   "userEngagementDuration": 0.0,
   "avgEngagementSeconds": 0.0,
   "engagedSessionRate": 0.0,
-  "viewsPerUser": 1.0
+  "viewsPerUser": 1.0,
+  "start": "2026-11-18",
+  "end": "2026-12-15"
  },
  "delta_28d": {
   "activeUsers": -77.8,
@@ -28,8 +30,37 @@
   "screenPageViews": -77.8
  },
  "mostly_automated": false,
- "totals_365d": null,
- "annual": [],
+ "totals_365d": {
+  "activeUsers": 23.0,
+  "newUsers": 16.0,
+  "sessions": 71.0,
+  "engagedSessions": 39.0,
+  "screenPageViews": 192.0,
+  "eventCount": 613.0,
+  "userEngagementDuration": 11392.0,
+  "avgEngagementSeconds": 495.3,
+  "engagedSessionRate": 0.5,
+  "viewsPerUser": 8.3,
+  "start": "2025-12-16",
+  "end": "2026-12-15"
+ },
+ "annual": [
+  {
+   "year": "2026",
+   "partial": true,
+   "pulled": "2026-12-16",
+   "activeUsers": 23.0,
+   "newUsers": 16.0,
+   "sessions": 71.0,
+   "engagedSessions": 39.0,
+   "screenPageViews": 192.0,
+   "eventCount": 613.0,
+   "userEngagementDuration": 11392.0,
+   "avgEngagementSeconds": 495.3,
+   "engagedSessionRate": 0.5,
+   "viewsPerUser": 8.3
+  }
+ ],
  "daily": [
   {
    "date": "2026-07-27",
@@ -230,12 +261,12 @@
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 20.0
+   "activeUsers": 19.0
   },
   {
    "country": "Italy",
    "countryId": "IT",
-   "activeUsers": 6.0
+   "activeUsers": 5.0
   },
   {
    "country": "Germany",
@@ -274,21 +305,9 @@
    "activeUsers": 1.0
   },
   {
-   "country": "Italy",
-   "countryId": "IT",
-   "region": "",
-   "activeUsers": 1.0
-  },
-  {
    "country": "Mexico",
    "countryId": "MX",
    "region": "Other",
-   "activeUsers": 1.0
-  },
-  {
-   "country": "United States",
-   "countryId": "US",
-   "region": "",
    "activeUsers": 1.0
   }
  ],

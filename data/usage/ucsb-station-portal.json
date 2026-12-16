@@ -7,7 +7,7 @@
  "has_data": true,
  "first_day": "2026-08-08",
  "last_day": "2026-12-07",
- "users_exact": false,
+ "users_exact": true,
  "totals_28d": {
   "activeUsers": 2.0,
   "newUsers": 1.0,
@@ -18,18 +18,49 @@
   "userEngagementDuration": 1.0,
   "avgEngagementSeconds": 0.5,
   "engagedSessionRate": 0.5,
-  "viewsPerUser": 1.0
+  "viewsPerUser": 1.0,
+  "start": "2026-11-18",
+  "end": "2026-12-15"
  },
  "delta_28d": {
-  "activeUsers": -80.0,
-  "sessions": -84.6,
-  "engagedSessions": -50.0,
-  "avgEngagementSeconds": -92.6,
-  "screenPageViews": -84.6
+  "activeUsers": -81.8,
+  "sessions": -85.7,
+  "engagedSessions": -66.7,
+  "avgEngagementSeconds": -91.9,
+  "screenPageViews": -85.7
  },
  "mostly_automated": false,
- "totals_365d": null,
- "annual": [],
+ "totals_365d": {
+  "activeUsers": 23.0,
+  "newUsers": 20.0,
+  "sessions": 28.0,
+  "engagedSessions": 10.0,
+  "screenPageViews": 27.0,
+  "eventCount": 105.0,
+  "userEngagementDuration": 157.0,
+  "avgEngagementSeconds": 6.8,
+  "engagedSessionRate": 0.4,
+  "viewsPerUser": 1.2,
+  "start": "2025-12-16",
+  "end": "2026-12-15"
+ },
+ "annual": [
+  {
+   "year": "2026",
+   "partial": true,
+   "pulled": "2026-12-16",
+   "activeUsers": 23.0,
+   "newUsers": 20.0,
+   "sessions": 28.0,
+   "engagedSessions": 10.0,
+   "screenPageViews": 27.0,
+   "eventCount": 105.0,
+   "userEngagementDuration": 157.0,
+   "avgEngagementSeconds": 6.8,
+   "engagedSessionRate": 0.4,
+   "viewsPerUser": 1.2
+  }
+ ],
  "daily": [
   {
    "date": "2026-08-08",
@@ -146,17 +177,17 @@
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 19.0
+   "activeUsers": 18.0
   },
   {
    "country": "Singapore",
    "countryId": "SG",
-   "activeUsers": 3.0
+   "activeUsers": 2.0
   },
   {
    "country": "Hong Kong",
    "countryId": "HK",
-   "activeUsers": 2.0
+   "activeUsers": 1.0
   },
   {
    "country": "Italy",
@@ -185,12 +216,6 @@
   {
    "country": "Hong Kong",
    "countryId": "HK",
-   "region": "",
-   "activeUsers": 1.0
-  },
-  {
-   "country": "Hong Kong",
-   "countryId": "HK",
    "region": "Other",
    "activeUsers": 1.0
   },
@@ -204,18 +229,6 @@
    "country": "Kazakhstan",
    "countryId": "KZ",
    "region": "Other",
-   "activeUsers": 1.0
-  },
-  {
-   "country": "Singapore",
-   "countryId": "SG",
-   "region": "",
-   "activeUsers": 1.0
-  },
-  {
-   "country": "United States",
-   "countryId": "US",
-   "region": "",
    "activeUsers": 1.0
   }
  ],
