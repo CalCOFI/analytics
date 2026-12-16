@@ -7,23 +7,23 @@
  "first_day": "2026-07-01",
  "last_day": "20260727",
  "totals_28d": {
-  "activeUsers": 14.0,
-  "newUsers": 9.0,
-  "sessions": 15.0,
-  "engagedSessions": 10.0,
-  "screenPageViews": 17.0,
-  "eventCount": 141.0,
-  "userEngagementDuration": 915.0,
-  "avgEngagementSeconds": 65.4,
+  "activeUsers": 15.0,
+  "newUsers": 10.0,
+  "sessions": 16.0,
+  "engagedSessions": 11.0,
+  "screenPageViews": 18.0,
+  "eventCount": 163.0,
+  "userEngagementDuration": 1054.0,
+  "avgEngagementSeconds": 70.3,
   "engagedSessionRate": 0.7,
   "viewsPerUser": 1.2
  },
  "delta_28d": {
-  "activeUsers": -70.2,
-  "sessions": -71.7,
-  "engagedSessions": -52.4,
-  "avgEngagementSeconds": 41.6,
-  "screenPageViews": -66.0
+  "activeUsers": -67.4,
+  "sessions": -69.2,
+  "engagedSessions": -47.6,
+  "avgEngagementSeconds": 48.9,
+  "screenPageViews": -63.3
  },
  "daily": [
   {
@@ -527,6 +527,11 @@
    "sessions": 1.0
   },
   {
+   "date": "2026-12-15",
+   "activeUsers": 1.0,
+   "sessions": 1.0
+  },
+  {
    "date": "20260701",
    "activeUsers": 1.0,
    "sessions": 1.0
@@ -700,7 +705,8 @@
   1.43,
   1.43,
   1.29,
-  1.71,
+  1.29,
+  1.43,
   1.43,
   1.43,
   1.86,
@@ -717,7 +723,7 @@
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 78.0
+   "activeUsers": 79.0
   },
   {
    "country": "Italy",
@@ -836,7 +842,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Other",
-   "activeUsers": 30.0
+   "activeUsers": 31.0
   },
   {
    "country": "Italy",
@@ -990,18 +996,18 @@
   },
   {
    "name": "filter_submit",
-   "count": 101.0,
-   "users": 25.0
+   "count": 105.0,
+   "users": 26.0
   },
   {
    "name": "map_query_env",
-   "count": 101.0,
-   "users": 25.0
+   "count": 105.0,
+   "users": 26.0
   },
   {
    "name": "map_query_sp",
-   "count": 101.0,
-   "users": 25.0
+   "count": 105.0,
+   "users": 26.0
   },
   {
    "name": "scroll",
@@ -1025,8 +1031,8 @@
   },
   {
    "name": "select_tab",
-   "count": 41.0,
-   "users": 14.0
+   "count": 42.0,
+   "users": 15.0
   },
   {
    "name": "select_agg_unit",
@@ -1780,6 +1786,15 @@
     "p95_ms": ""
    },
    {
+    "date": "2026-12-15",
+    "events": "17",
+    "distinct_sessions": "1",
+    "distinct_clients": "1",
+    "errors": "2",
+    "p50_ms": "61.1",
+    "p95_ms": "104.0"
+   },
+   {
     "date": "7/15/2026 ",
     "events": "24",
     "distinct_sessions": "0",
@@ -1895,7 +1910,7 @@
    },
    {
     "event": "filter_no_results",
-    "n": "45",
+    "n": "47",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "1.0",
@@ -1903,7 +1918,7 @@
    },
    {
     "event": "filter_submit",
-    "n": "205",
+    "n": "209",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "0.0",
@@ -1927,9 +1942,9 @@
    },
    {
     "event": "map_query_env",
-    "n": "204",
-    "p50_ms": "24.7",
-    "p95_ms": "74.7",
+    "n": "208",
+    "p50_ms": "24.6",
+    "p95_ms": "74.4",
     "error_rate": "0.0",
     "median_n_rows": ""
    },
@@ -1943,9 +1958,9 @@
    },
    {
     "event": "map_query_sp",
-    "n": "205",
-    "p50_ms": "59.1",
-    "p95_ms": "426.7",
+    "n": "209",
+    "p50_ms": "61.6",
+    "p95_ms": "423.4",
     "error_rate": "0.0",
     "median_n_rows": ""
    },
@@ -2031,7 +2046,7 @@
    },
    {
     "event": "select_tab",
-    "n": "120",
+    "n": "121",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "0.0",
@@ -2047,7 +2062,7 @@
    },
    {
     "event": "session_start",
-    "n": "404",
+    "n": "405",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "0.0",
@@ -2055,7 +2070,7 @@
    },
    {
     "event": "start_tour",
-    "n": "333",
+    "n": "334",
     "p50_ms": "",
     "p95_ms": "",
     "error_rate": "0.0",
@@ -2074,7 +2089,7 @@
    {
     "param": "env_var",
     "value": "temperature",
-    "n": "435"
+    "n": "445"
    },
    {
     "param": "taxa",
@@ -2138,6 +2153,11 @@
    },
    {
     "param": "taxa",
+    "value": "(species: Euphausia brevis)",
+    "n": "9"
+   },
+   {
+    "param": "taxa",
     "value": "Pacific krill (species: Euphausia pacifica)",
     "n": "8"
    },
@@ -2153,17 +2173,17 @@
    },
    {
     "param": "taxa",
-    "value": "(species: Euphausia brevis)",
-    "n": "7"
-   },
-   {
-    "param": "taxa",
     "value": "Humpback Whale (species: Megaptera novaeangliae)",
     "n": "7"
    },
    {
     "param": "taxa",
     "value": "(genus: Algirosphaera)",
+    "n": "6"
+   },
+   {
+    "param": "taxa",
+    "value": "(genus: Haemulon)",
     "n": "6"
    },
    {
@@ -2198,11 +2218,6 @@
    },
    {
     "param": "taxa",
-    "value": "(genus: Haemulon)",
-    "n": "4"
-   },
-   {
-    "param": "taxa",
     "value": "(genus: Synechococcus)",
     "n": "4"
    },
@@ -2223,7 +2238,17 @@
    },
    {
     "param": "taxa",
+    "value": "(genus: Odontella)",
+    "n": "3"
+   },
+   {
+    "param": "taxa",
     "value": "(species: Hemiaulus hauckii)",
+    "n": "3"
+   },
+   {
+    "param": "taxa",
+    "value": "Diatoms (class: Bacillariophyceae)",
     "n": "3"
    },
    {
@@ -2512,9 +2537,9 @@
    },
    {
     "app_version": "fbe0941",
-    "n": "227",
+    "n": "244",
     "first_seen": "2026-11-02",
-    "last_seen": "2026-12-14"
+    "last_seen": "2026-12-15"
    },
    {
     "app_version": "latest",

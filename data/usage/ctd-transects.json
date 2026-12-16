@@ -5,25 +5,25 @@
  "property": "site",
  "has_data": true,
  "first_day": "2026-08-10",
- "last_day": "2026-12-11",
+ "last_day": "2026-12-15",
  "totals_28d": {
-  "activeUsers": 71.0,
+  "activeUsers": 68.0,
   "newUsers": 53.0,
-  "sessions": 86.0,
-  "engagedSessions": 36.0,
-  "screenPageViews": 209.0,
-  "eventCount": 422.0,
-  "userEngagementDuration": 2522.0,
-  "avgEngagementSeconds": 35.5,
+  "sessions": 83.0,
+  "engagedSessions": 35.0,
+  "screenPageViews": 234.0,
+  "eventCount": 442.0,
+  "userEngagementDuration": 3655.0,
+  "avgEngagementSeconds": 53.8,
   "engagedSessionRate": 0.4,
-  "viewsPerUser": 2.9
+  "viewsPerUser": 3.4
  },
  "delta_28d": {
-  "activeUsers": -53.3,
-  "sessions": -53.8,
-  "engagedSessions": -64.0,
-  "avgEngagementSeconds": -61.2,
-  "screenPageViews": -81.2
+  "activeUsers": -57.0,
+  "sessions": -57.0,
+  "engagedSessions": -66.3,
+  "avgEngagementSeconds": -41.2,
+  "screenPageViews": -79.6
  },
  "daily": [
   {
@@ -530,6 +530,11 @@
    "date": "2026-12-11",
    "activeUsers": 1.0,
    "sessions": 1.0
+  },
+  {
+   "date": "2026-12-15",
+   "activeUsers": 3.0,
+   "sessions": 4.0
   }
  ],
  "daily_mean7": [
@@ -633,13 +638,14 @@
   3.29,
   2.57,
   2.43,
-  2.43
+  2.43,
+  2.57
  ],
  "geo_country": [
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 212.0
+   "activeUsers": 214.0
   },
   {
    "country": "China",
@@ -717,7 +723,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "California",
-   "activeUsers": 70.0
+   "activeUsers": 72.0
   },
   {
    "country": "United States",
@@ -861,27 +867,27 @@
  "events": [
   {
    "name": "page_view",
-   "count": 2217.0,
-   "users": 215.0
+   "count": 2258.0,
+   "users": 217.0
   },
   {
    "name": "session_start",
-   "count": 356.0,
-   "users": 207.0
+   "count": 360.0,
+   "users": 209.0
   },
   {
    "name": "scroll",
-   "count": 350.0,
-   "users": 183.0
+   "count": 348.0,
+   "users": 184.0
   },
   {
    "name": "first_visit",
-   "count": 196.0,
-   "users": 188.0
+   "count": 198.0,
+   "users": 190.0
   },
   {
    "name": "user_engagement",
-   "count": 160.0,
+   "count": 157.0,
    "users": 48.0
   },
   {

@@ -5,25 +5,25 @@
  "property": "apps",
  "has_data": true,
  "first_day": "2026-08-28",
- "last_day": "2026-12-14",
+ "last_day": "2026-12-15",
  "totals_28d": {
-  "activeUsers": 246.0,
-  "newUsers": 171.0,
-  "sessions": 342.0,
-  "engagedSessions": 190.0,
-  "screenPageViews": 2961.0,
-  "eventCount": 4201.0,
-  "userEngagementDuration": 38551.0,
-  "avgEngagementSeconds": 156.7,
-  "engagedSessionRate": 0.6,
-  "viewsPerUser": 12.0
+  "activeUsers": 336.0,
+  "newUsers": 265.0,
+  "sessions": 434.0,
+  "engagedSessions": 196.0,
+  "screenPageViews": 3133.0,
+  "eventCount": 4562.0,
+  "userEngagementDuration": 38761.0,
+  "avgEngagementSeconds": 115.4,
+  "engagedSessionRate": 0.5,
+  "viewsPerUser": 9.3
  },
  "delta_28d": {
-  "activeUsers": -94.5,
-  "sessions": -92.6,
-  "engagedSessions": -79.3,
-  "avgEngagementSeconds": 827.2,
-  "screenPageViews": -70.7
+  "activeUsers": -92.5,
+  "sessions": -90.6,
+  "engagedSessions": -78.8,
+  "avgEngagementSeconds": 567.1,
+  "screenPageViews": -69.4
  },
  "daily": [
   {
@@ -540,6 +540,11 @@
    "date": "2026-12-14",
    "activeUsers": 6.0,
    "sessions": 6.0
+  },
+  {
+   "date": "2026-12-15",
+   "activeUsers": 98.0,
+   "sessions": 102.0
   }
  ],
  "daily_mean7": [
@@ -645,7 +650,8 @@
   9.29,
   8.43,
   7.29,
-  6.14
+  6.14,
+  18.86
  ],
  "geo_country": [
   {
@@ -656,7 +662,7 @@
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 393.0
+   "activeUsers": 438.0
   },
   {
    "country": "Brazil",
@@ -676,7 +682,7 @@
   {
    "country": "Mexico",
    "countryId": "MX",
-   "activeUsers": 81.0
+   "activeUsers": 83.0
   },
   {
    "country": "Vietnam",
@@ -706,7 +712,7 @@
   {
    "country": "Germany",
    "countryId": "DE",
-   "activeUsers": 51.0
+   "activeUsers": 47.0
   },
   {
    "country": "Bangladesh",
@@ -726,7 +732,12 @@
   {
    "country": "India",
    "countryId": "IN",
-   "activeUsers": 32.0
+   "activeUsers": 35.0
+  },
+  {
+   "country": "Hong Kong",
+   "countryId": "HK",
+   "activeUsers": 31.0
   },
   {
    "country": "Venezuela",
@@ -739,11 +750,6 @@
    "activeUsers": 29.0
   },
   {
-   "country": "Hong Kong",
-   "countryId": "HK",
-   "activeUsers": 28.0
-  },
-  {
    "country": "United Arab Emirates",
    "countryId": "AE",
    "activeUsers": 28.0
@@ -752,6 +758,16 @@
    "country": "Chile",
    "countryId": "CL",
    "activeUsers": 27.0
+  },
+  {
+   "country": "United Kingdom",
+   "countryId": "GB",
+   "activeUsers": 26.0
+  },
+  {
+   "country": "Italy",
+   "countryId": "IT",
+   "activeUsers": 22.0
   },
   {
    "country": "Tunisia",
@@ -769,14 +785,14 @@
    "activeUsers": 21.0
   },
   {
-   "country": "Italy",
-   "countryId": "IT",
-   "activeUsers": 21.0
-  },
-  {
    "country": "Ukraine",
    "countryId": "UA",
    "activeUsers": 18.0
+  },
+  {
+   "country": "France",
+   "countryId": "FR",
+   "activeUsers": 16.0
   },
   {
    "country": "Algeria",
@@ -794,19 +810,9 @@
    "activeUsers": 13.0
   },
   {
-   "country": "United Kingdom",
-   "countryId": "GB",
-   "activeUsers": 13.0
-  },
-  {
    "country": "Belarus",
    "countryId": "BY",
    "activeUsers": 12.0
-  },
-  {
-   "country": "France",
-   "countryId": "FR",
-   "activeUsers": 11.0
   },
   {
    "country": "Philippines",
@@ -874,6 +880,16 @@
    "activeUsers": 6.0
   },
   {
+   "country": "Netherlands",
+   "countryId": "NL",
+   "activeUsers": 6.0
+  },
+  {
+   "country": "Australia",
+   "countryId": "AU",
+   "activeUsers": 5.0
+  },
+  {
    "country": "Israel",
    "countryId": "IL",
    "activeUsers": 5.0
@@ -887,11 +903,6 @@
    "country": "Spain",
    "countryId": "ES",
    "activeUsers": 5.0
-  },
-  {
-   "country": "Australia",
-   "countryId": "AU",
-   "activeUsers": 4.0
   },
   {
    "country": "Bolivia",
@@ -956,6 +967,11 @@
   {
    "country": "Jamaica",
    "countryId": "JM",
+   "activeUsers": 2.0
+  },
+  {
+   "country": "Poland",
+   "countryId": "PL",
    "activeUsers": 2.0
   },
   {
@@ -1039,13 +1055,13 @@
    "activeUsers": 1.0
   },
   {
-   "country": "Netherlands",
-   "countryId": "NL",
+   "country": "Panama",
+   "countryId": "PA",
    "activeUsers": 1.0
   },
   {
-   "country": "Panama",
-   "countryId": "PA",
+   "country": "Romania",
+   "countryId": "RO",
    "activeUsers": 1.0
   },
   {
@@ -1080,7 +1096,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "California",
-   "activeUsers": 192.0
+   "activeUsers": 195.0
   },
   {
    "country": "Brazil",
@@ -1098,7 +1114,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Other",
-   "activeUsers": 73.0
+   "activeUsers": 72.0
   },
   {
    "country": "Russia",
@@ -1122,13 +1138,19 @@
    "country": "Mexico",
    "countryId": "MX",
    "region": "Other",
-   "activeUsers": 54.0
+   "activeUsers": 55.0
   },
   {
    "country": "Brazil",
    "countryId": "BR",
    "region": "Other",
    "activeUsers": 50.0
+  },
+  {
+   "country": "United States",
+   "countryId": "US",
+   "region": "Illinois",
+   "activeUsers": 47.0
   },
   {
    "country": "Vietnam",
@@ -1155,15 +1177,15 @@
    "activeUsers": 35.0
   },
   {
-   "country": "Brazil",
-   "countryId": "BR",
-   "region": "State of Rio de Janeiro",
-   "activeUsers": 31.0
-  },
-  {
    "country": "India",
    "countryId": "IN",
    "region": "Other",
+   "activeUsers": 34.0
+  },
+  {
+   "country": "Brazil",
+   "countryId": "BR",
+   "region": "State of Rio de Janeiro",
    "activeUsers": 31.0
   },
   {
@@ -1227,6 +1249,12 @@
    "activeUsers": 22.0
   },
   {
+   "country": "Germany",
+   "countryId": "DE",
+   "region": "Hessen",
+   "activeUsers": 21.0
+  },
+  {
    "country": "South Africa",
    "countryId": "ZA",
    "region": "Gauteng",
@@ -1257,10 +1285,10 @@
    "activeUsers": 19.0
   },
   {
-   "country": "Germany",
-   "countryId": "DE",
-   "region": "",
-   "activeUsers": 18.0
+   "country": "United Kingdom",
+   "countryId": "GB",
+   "region": "England",
+   "activeUsers": 19.0
   },
   {
    "country": "Germany",
@@ -1335,6 +1363,12 @@
    "activeUsers": 15.0
   },
   {
+   "country": "Mexico",
+   "countryId": "MX",
+   "region": "Mexico City",
+   "activeUsers": 15.0
+  },
+  {
    "country": "United Arab Emirates",
    "countryId": "AE",
    "region": "Other",
@@ -1349,25 +1383,19 @@
   {
    "country": "United States",
    "countryId": "US",
-   "region": "Illinois",
+   "region": "Washington",
    "activeUsers": 15.0
+  },
+  {
+   "country": "France",
+   "countryId": "FR",
+   "region": "Other",
+   "activeUsers": 14.0
   },
   {
    "country": "Malaysia",
    "countryId": "MY",
    "region": "Other",
-   "activeUsers": 14.0
-  },
-  {
-   "country": "Mexico",
-   "countryId": "MX",
-   "region": "Mexico City",
-   "activeUsers": 14.0
-  },
-  {
-   "country": "United States",
-   "countryId": "US",
-   "region": "Washington",
    "activeUsers": 14.0
   },
   {
@@ -1419,6 +1447,12 @@
    "activeUsers": 12.0
   },
   {
+   "country": "Italy",
+   "countryId": "IT",
+   "region": "Lombardy",
+   "activeUsers": 12.0
+  },
+  {
    "country": "Pakistan",
    "countryId": "PK",
    "region": "Sindh",
@@ -1449,33 +1483,15 @@
    "activeUsers": 11.0
   },
   {
-   "country": "France",
-   "countryId": "FR",
-   "region": "Other",
-   "activeUsers": 11.0
-  },
-  {
    "country": "Indonesia",
    "countryId": "ID",
    "region": "Special Region of Yogyakarta",
    "activeUsers": 11.0
   },
   {
-   "country": "Italy",
-   "countryId": "IT",
-   "region": "Lombardy",
-   "activeUsers": 11.0
-  },
-  {
    "country": "Philippines",
    "countryId": "PH",
    "region": "Other",
-   "activeUsers": 11.0
-  },
-  {
-   "country": "United Kingdom",
-   "countryId": "GB",
-   "region": "England",
    "activeUsers": 11.0
   },
   {
@@ -1521,12 +1537,6 @@
    "activeUsers": 10.0
   },
   {
-   "country": "Germany",
-   "countryId": "DE",
-   "region": "Hessen",
-   "activeUsers": 10.0
-  },
-  {
    "country": "Italy",
    "countryId": "IT",
    "region": "Other",
@@ -1560,6 +1570,12 @@
    "country": "Tunisia",
    "countryId": "TN",
    "region": "Other",
+   "activeUsers": 10.0
+  },
+  {
+   "country": "United States",
+   "countryId": "US",
+   "region": "Colorado",
    "activeUsers": 10.0
   },
   {
@@ -1617,6 +1633,12 @@
    "activeUsers": 8.0
   },
   {
+   "country": "Germany",
+   "countryId": "DE",
+   "region": "Other",
+   "activeUsers": 7.0
+  },
+  {
    "country": "Saudi Arabia",
    "countryId": "SA",
    "region": "Other",
@@ -1647,8 +1669,8 @@
    "activeUsers": 6.0
   },
   {
-   "country": "Germany",
-   "countryId": "DE",
+   "country": "Australia",
+   "countryId": "AU",
    "region": "Other",
    "activeUsers": 5.0
   },
@@ -1677,12 +1699,6 @@
    "activeUsers": 5.0
   },
   {
-   "country": "Australia",
-   "countryId": "AU",
-   "region": "Other",
-   "activeUsers": 4.0
-  },
-  {
    "country": "Bolivia",
    "countryId": "BO",
    "region": "Other",
@@ -1692,6 +1708,18 @@
    "country": "Gabon",
    "countryId": "GA",
    "region": "Other",
+   "activeUsers": 4.0
+  },
+  {
+   "country": "Hong Kong",
+   "countryId": "HK",
+   "region": "",
+   "activeUsers": 4.0
+  },
+  {
+   "country": "United Kingdom",
+   "countryId": "GB",
+   "region": "",
    "activeUsers": 4.0
   },
   {
@@ -1713,6 +1741,18 @@
    "activeUsers": 3.0
   },
   {
+   "country": "Netherlands",
+   "countryId": "NL",
+   "region": "",
+   "activeUsers": 3.0
+  },
+  {
+   "country": "Netherlands",
+   "countryId": "NL",
+   "region": "Other",
+   "activeUsers": 3.0
+  },
+  {
    "country": "New Zealand",
    "countryId": "NZ",
    "region": "Other",
@@ -1721,6 +1761,12 @@
   {
    "country": "Thailand",
    "countryId": "TH",
+   "region": "Other",
+   "activeUsers": 3.0
+  },
+  {
+   "country": "United Kingdom",
+   "countryId": "GB",
    "region": "Other",
    "activeUsers": 3.0
   },
@@ -1743,6 +1789,12 @@
    "activeUsers": 2.0
   },
   {
+   "country": "France",
+   "countryId": "FR",
+   "region": "",
+   "activeUsers": 2.0
+  },
+  {
    "country": "Honduras",
    "countryId": "HN",
    "region": "Other",
@@ -1761,6 +1813,12 @@
    "activeUsers": 2.0
   },
   {
+   "country": "Poland",
+   "countryId": "PL",
+   "region": "Other",
+   "activeUsers": 2.0
+  },
+  {
    "country": "Qatar",
    "countryId": "QA",
    "region": "Other",
@@ -1769,12 +1827,6 @@
   {
    "country": "Togo",
    "countryId": "TG",
-   "region": "Other",
-   "activeUsers": 2.0
-  },
-  {
-   "country": "United Kingdom",
-   "countryId": "GB",
    "region": "Other",
    "activeUsers": 2.0
   },
@@ -1881,15 +1933,15 @@
    "activeUsers": 1.0
   },
   {
-   "country": "Guatemala",
-   "countryId": "GT",
-   "region": "Other",
+   "country": "Germany",
+   "countryId": "DE",
+   "region": "",
    "activeUsers": 1.0
   },
   {
-   "country": "Hong Kong",
-   "countryId": "HK",
-   "region": "",
+   "country": "Guatemala",
+   "countryId": "GT",
+   "region": "Other",
    "activeUsers": 1.0
   },
   {
@@ -1935,15 +1987,15 @@
    "activeUsers": 1.0
   },
   {
-   "country": "Netherlands",
-   "countryId": "NL",
+   "country": "Panama",
+   "countryId": "PA",
    "region": "Other",
    "activeUsers": 1.0
   },
   {
-   "country": "Panama",
-   "countryId": "PA",
-   "region": "Other",
+   "country": "Romania",
+   "countryId": "RO",
+   "region": "",
    "activeUsers": 1.0
   },
   {
@@ -1992,48 +2044,48 @@
  "events": [
   {
    "name": "page_view",
-   "count": 16068.0,
-   "users": 4668.0
+   "count": 16220.0,
+   "users": 4758.0
   },
   {
    "name": "session_start",
-   "count": 5191.0,
-   "users": 4657.0
+   "count": 5275.0,
+   "users": 4747.0
   },
   {
    "name": "first_visit",
-   "count": 4637.0,
-   "users": 4632.0
+   "count": 4728.0,
+   "users": 4723.0
   },
   {
    "name": "scroll",
-   "count": 2003.0,
-   "users": 1016.0
+   "count": 2000.0,
+   "users": 1022.0
   },
   {
    "name": "user_engagement",
-   "count": 908.0,
-   "users": 167.0
+   "count": 901.0,
+   "users": 166.0
   },
   {
    "name": "export",
-   "count": 114.0,
-   "users": 24.0
+   "count": 117.0,
+   "users": 25.0
   },
   {
    "name": "cite_ack",
-   "count": 82.0,
+   "count": 81.0,
    "users": 75.0
   },
   {
    "name": "view_search_results",
-   "count": 63.0,
+   "count": 64.0,
    "users": 10.0
   },
   {
    "name": "click",
-   "count": 33.0,
-   "users": 10.0
+   "count": 34.0,
+   "users": 11.0
   },
   {
    "name": "feedback",
@@ -2042,7 +2094,7 @@
   },
   {
    "name": "share",
-   "count": 9.0,
+   "count": 8.0,
    "users": 5.0
   },
   {
