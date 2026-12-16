@@ -42,5 +42,11 @@
   {{ if .Params.product }}
   <link rel="stylesheet" href="https://unpkg.com/leaflet@{{ .Site.Params.leaflet_version }}/dist/leaflet.css">
   <script defer src="https://unpkg.com/leaflet@{{ .Site.Params.leaflet_version }}/dist/leaflet.js"></script>
+  {{/* the basemap is CARTO's vector GL style drawn inside Leaflet; the raster
+       tiles need an API key since 2026-09. Order matters: the bridge needs
+       both `L` and `maplibregl`, and `defer` keeps document order. */}}
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@{{ .Site.Params.maplibre_version }}/dist/maplibre-gl.css">
+  <script defer src="https://unpkg.com/maplibre-gl@{{ .Site.Params.maplibre_version }}/dist/maplibre-gl.js"></script>
+  <script defer src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@{{ .Site.Params.maplibre_leaflet_version }}/leaflet-maplibre-gl.js"></script>
   {{ end }}
 </head>

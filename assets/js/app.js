@@ -62,9 +62,15 @@ function initSort() {
 // ── geo map ─────────────────────────────────────────────────────────────────
 // Circles sized by √users so AREA tracks the count — radius would exaggerate
 // the big countries by squaring them. One hue, matching every other mark.
+//
+// The basemap is CARTO's VECTOR style, drawn inside Leaflet by
+// maplibre-gl-leaflet (scripts in partials/head.html). CARTO's raster PNG tiles
+// answer every request with an "API KEY REQUIRED" watermark since 2026-09; the
+// GL styles need no key. Same arrangement as db-viz-station and
+// calcofi4r::cc_vector_basemap().
 function initMap() {
   const el = document.getElementById("geo-map");
-  if (!el || typeof L === "undefined") return;
+  if (!el || typeof L === "undefined" || typeof L.maplibreGL !== "function") return;
 
   let pts;
   try { pts = JSON.parse(el.dataset.points || "[]"); } catch { return; }
@@ -75,17 +81,24 @@ function initMap() {
   }
   if (!byCountry.size) return;
 
-  const map = L.map(el, { attributionControl: false, scrollWheelZoom: false }).setView([20, 0], 1);
+  // maxZoom on the map: a raster layer carried its own, a GL layer carries none
+  const map = L.map(el, { scrollWheelZoom: false, maxZoom: 6 }).setView([20, 0], 1);
+  map.attributionControl.setPrefix(false);
 
   // basemap and marker colour follow the brand theme: read it at init, and
   // again on the `cc:theme` event brand/v2 theme.js fires from the toggle
   const theme  = () => (window.ccTheme ? ccTheme.get() : document.documentElement.dataset.theme);
-  const tiles  = (t) => `https://{s}.basemaps.cartocdn.com/${t === "light" ? "light" : "dark"}_nolabels/{z}/{x}/{y}{r}.png`;
+  // no labels: the circles carry the country names in their tooltips, and place
+  // labels under them at world zoom are only clutter
+  const style  = (t) => `https://basemaps.cartocdn.com/gl/${t === "light" ? "positron" : "dark-matter"}-nolabels-gl-style/style.json`;
   const accent = () => getComputedStyle(document.documentElement).getPropertyValue("--accent").trim();
-  const basemap = L.tileLayer(tiles(theme()), { subdomains: "abcd", maxZoom: 6 }).addTo(map);
+  const basemap = L.maplibreGL({
+    style: style(theme()), interactive: false,
+    attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · © <a href="https://carto.com/attributions">CARTO</a>',
+  }).addTo(map);
   const markers = [];
   document.addEventListener("cc:theme", (e) => {
-    basemap.setUrl(tiles(e.detail.theme));
+    basemap.getMaplibreMap().setStyle(style(e.detail.theme));
     const a = accent();
     for (const m of markers) m.setStyle({ color: a, fillColor: a });
   });

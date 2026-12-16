@@ -29,6 +29,9 @@ timeZone            = "America/Los_Angeles"
   content_group = "analytics"
   # pinned CDN lib versions, mirroring db-schema's _config.yml convention
   leaflet_version = "1.9.4"
+  # the vector basemap under the geo map; same versions as db-viz-station
+  maplibre_version         = "5.24.0"
+  maplibre_leaflet_version = "0.1.4"
   # how stale the data may get before the footer flags it (hours)
   stale_hours   = 48
 
