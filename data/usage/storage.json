@@ -1397,16 +1397,21 @@
    },
    {
     "date": "2026-12-15",
-    "requests": 903.0,
-    "bytes": 99608928.0
+    "requests": 2863.0,
+    "bytes": 1730446761.0
+   },
+   {
+    "date": "2026-12-16",
+    "requests": 1945.0,
+    "bytes": 323486241.0
    }
   ],
   "totals_28d": {
-   "requests": 131095.0,
-   "bytes": 14774817468.0,
+   "requests": 135000.0,
+   "bytes": 16729141542.0,
    "clients": 1471.0,
-   "tool": 41616.0,
-   "browser": 89479.0
+   "tool": 42163.0,
+   "browser": 92837.0
   },
   "first_day": "2026-07-29",
   "top_paths": [
@@ -1416,39 +1421,39 @@
    },
    {
     "path": "/robots.txt",
-    "n": 30
+    "n": 24
    },
    {
     "path": "/calcofi-db/ducklake/releases/RELEASES.html",
     "n": 9
    },
    {
-    "path": "/calcofi-files-public/_spatial/",
-    "n": 3
+    "path": "/calcofi-files-public/netcdf/calcofi_2022-edna/9c5dda49310f2fbc8858762f/calcofi_2022-edna.nc",
+    "n": 8
    },
    {
-    "path": "/calcofi-files-public/netcdf/cce-lter_zoodb/v2026.09.11/",
-    "n": 3
+    "path": "/calcofi-files-public/netcdf/calcofi_ctd-cast/df8c4b4ef4bf2284390c3384/calcofi_ctd-cast.nc",
+    "n": 5
    },
    {
-    "path": "/calcofi-files-public/netcdf/calcofi_bottle/v2026.07.30/",
-    "n": 3
+    "path": "/calcofi-files-public/netcdf/cce-lter_euphausiids/aa001c0f3ce92bf7264271a6/cce-lter_euphausiids.nc",
+    "n": 5
    },
    {
-    "path": "/calcofi-files-public/netcdf/swfsc_ichthyo/v2026.09.11/",
-    "n": 2
+    "path": "/calcofi-files-public/netcdf/sio_mesopelagic-fish/759e5621525ef1da94e0eca8/sio_mesopelagic-fish.nc",
+    "n": 5
    },
    {
-    "path": "/calcofi-files-public/netcdf/calcofi_phytoplankton/v2026.09.06/",
-    "n": 2
+    "path": "/calcofi-files-public/netcdf/sio_pic-zooplankton/185747f8ced1a413ca8fc6c9/sio_pic-zooplankton.nc",
+    "n": 5
    },
    {
-    "path": "/calcofi-db/ducklake-staging/tables/obs_env/measurement_type=oxygen_ml_l_1/d90117a772db9d8cb5f5ca6a/",
-    "n": 2
+    "path": "/calcofi-files-public/netcdf/calcofi_bottle/4ae442303d6dda485a27fce1/calcofi_bottle.nc",
+    "n": 4
    },
    {
-    "path": "/sitemap.xml",
-    "n": 2
+    "path": "/calcofi-files-public/netcdf/calcofi_dic/879961f32fa8f1ac0f32716e/calcofi_dic.nc",
+    "n": 4
    }
   ]
  }
