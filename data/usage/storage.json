@@ -9,35 +9,35 @@
  "last_day": "2026-12-16",
  "users_exact": true,
  "totals_28d": {
-  "activeUsers": 43.0,
-  "newUsers": 39.0,
-  "sessions": 45.0,
-  "engagedSessions": 7.0,
-  "screenPageViews": 48.0,
-  "eventCount": 156.0,
-  "userEngagementDuration": 64.0,
-  "avgEngagementSeconds": 1.5,
-  "engagedSessionRate": 0.2,
-  "viewsPerUser": 1.1,
+  "activeUsers": 53.0,
+  "newUsers": 49.0,
+  "sessions": 55.0,
+  "engagedSessions": 8.0,
+  "screenPageViews": 63.0,
+  "eventCount": 204.0,
+  "userEngagementDuration": 117.0,
+  "avgEngagementSeconds": 2.2,
+  "engagedSessionRate": 0.1,
+  "viewsPerUser": 1.2,
   "start": "2026-11-19",
   "end": "2026-12-16"
  },
  "delta_28d": {
-  "activeUsers": -84.3,
-  "sessions": -84.2,
-  "engagedSessions": -53.3,
-  "avgEngagementSeconds": 36.4,
-  "screenPageViews": -83.4
+  "activeUsers": -80.7,
+  "sessions": -80.6,
+  "engagedSessions": -46.7,
+  "avgEngagementSeconds": 100.0,
+  "screenPageViews": -78.2
  },
  "mostly_automated": false,
  "totals_365d": {
-  "activeUsers": 355.0,
-  "newUsers": 340.0,
-  "sessions": 430.0,
-  "engagedSessions": 86.0,
-  "screenPageViews": 598.0,
-  "eventCount": 1741.0,
-  "userEngagementDuration": 2819.0,
+  "activeUsers": 365.0,
+  "newUsers": 350.0,
+  "sessions": 440.0,
+  "engagedSessions": 87.0,
+  "screenPageViews": 613.0,
+  "eventCount": 1789.0,
+  "userEngagementDuration": 2872.0,
   "avgEngagementSeconds": 7.9,
   "engagedSessionRate": 0.2,
   "viewsPerUser": 1.7,
@@ -49,13 +49,13 @@
    "year": "2026",
    "partial": true,
    "pulled": "2026-12-17",
-   "activeUsers": 355.0,
-   "newUsers": 340.0,
-   "sessions": 430.0,
-   "engagedSessions": 86.0,
-   "screenPageViews": 598.0,
-   "eventCount": 1741.0,
-   "userEngagementDuration": 2819.0,
+   "activeUsers": 365.0,
+   "newUsers": 350.0,
+   "sessions": 440.0,
+   "engagedSessions": 87.0,
+   "screenPageViews": 613.0,
+   "eventCount": 1789.0,
+   "userEngagementDuration": 2872.0,
    "avgEngagementSeconds": 7.9,
    "engagedSessionRate": 0.2,
    "viewsPerUser": 1.7
@@ -429,8 +429,8 @@
   },
   {
    "date": "2026-12-16",
-   "activeUsers": 10.0,
-   "sessions": 10.0
+   "activeUsers": 20.0,
+   "sessions": 20.0
   }
  ],
  "daily_mean7": [
@@ -507,7 +507,7 @@
   2.29,
   2.29,
   2.43,
-  3.14
+  4.57
  ],
  "geo_country": [
   {
@@ -518,16 +518,16 @@
   {
    "country": "China",
    "countryId": "CN",
-   "activeUsers": 9.0
-  },
-  {
-   "country": "Italy",
-   "countryId": "IT",
-   "activeUsers": 7.0
+   "activeUsers": 18.0
   },
   {
    "country": "Singapore",
    "countryId": "SG",
+   "activeUsers": 8.0
+  },
+  {
+   "country": "Italy",
+   "countryId": "IT",
    "activeUsers": 7.0
   },
   {
@@ -595,16 +595,16 @@
    "activeUsers": 24.0
   },
   {
+   "country": "China",
+   "countryId": "CN",
+   "region": "Other",
+   "activeUsers": 16.0
+  },
+  {
    "country": "United States",
    "countryId": "US",
    "region": "California",
    "activeUsers": 13.0
-  },
-  {
-   "country": "China",
-   "countryId": "CN",
-   "region": "Other",
-   "activeUsers": 9.0
   },
   {
    "country": "Italy",
@@ -629,6 +629,12 @@
    "countryId": "GB",
    "region": "Other",
    "activeUsers": 3.0
+  },
+  {
+   "country": "China",
+   "countryId": "CN",
+   "region": "",
+   "activeUsers": 2.0
   },
   {
    "country": "Belgium",
@@ -667,6 +673,12 @@
    "activeUsers": 1.0
   },
   {
+   "country": "Singapore",
+   "countryId": "SG",
+   "region": "",
+   "activeUsers": 1.0
+  },
+  {
    "country": "South Korea",
    "countryId": "KR",
    "region": "Other",
@@ -682,28 +694,28 @@
  "events": [
   {
    "name": "page_view",
-   "count": 378.0,
-   "users": 327.0
+   "count": 393.0,
+   "users": 337.0
   },
   {
    "name": "session_start",
-   "count": 331.0,
-   "users": 321.0
+   "count": 341.0,
+   "users": 331.0
   },
   {
    "name": "first_visit",
-   "count": 317.0,
-   "users": 317.0
+   "count": 327.0,
+   "users": 327.0
   },
   {
    "name": "user_engagement",
-   "count": 52.0,
-   "users": 17.0
+   "count": 58.0,
+   "users": 18.0
   },
   {
    "name": "scroll",
-   "count": 30.0,
-   "users": 20.0
+   "count": 37.0,
+   "users": 24.0
   },
   {
    "name": "click",
@@ -1415,68 +1427,73 @@
    },
    {
     "date": "2026-12-16",
-    "requests": 1945.0,
-    "bytes": 323486241.0
+    "requests": 3458.0,
+    "bytes": 338387278.0
+   },
+   {
+    "date": "2026-12-17",
+    "requests": 1330.0,
+    "bytes": 538892591.0
    }
   ],
   "totals_28d": {
-   "requests": 131859.0,
-   "bytes": 16183560079.0,
+   "requests": 134702.0,
+   "bytes": 16737353707.0,
    "clients": 1471.0,
-   "tool": 40200.0,
-   "browser": 91659.0
+   "tool": 40853.0,
+   "browser": 93849.0
   },
   "annual": [
    {
     "year": "2026",
     "partial": true,
-    "requests": 441185.0,
-    "bytes": 127689442364.0,
-    "tool": 221174.0,
-    "days": 141
+    "requests": 444028.0,
+    "bytes": 128243235992.0,
+    "tool": 221827.0,
+    "days": 142
    }
   ],
   "first_day": "2026-07-29",
   "top_paths": [
    {
     "path": "/",
-    "n": 50
+    "n": 62
    },
    {
     "path": "/robots.txt",
-    "n": 24
+    "n": 30
    },
    {
-    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
+    "path": "/favicon.ico",
     "n": 9
    },
    {
-    "path": "/calcofi-files-public/netcdf/calcofi_2022-edna/9c5dda49310f2fbc8858762f/calcofi_2022-edna.nc",
+    "path": "/calcofi-files-public/",
     "n": 8
    },
    {
-    "path": "/calcofi-files-public/netcdf/calcofi_ctd-cast/df8c4b4ef4bf2284390c3384/calcofi_ctd-cast.nc",
-    "n": 5
-   },
-   {
-    "path": "/calcofi-files-public/netcdf/cce-lter_euphausiids/aa001c0f3ce92bf7264271a6/cce-lter_euphausiids.nc",
-    "n": 5
-   },
-   {
-    "path": "/calcofi-files-public/netcdf/sio_mesopelagic-fish/759e5621525ef1da94e0eca8/sio_mesopelagic-fish.nc",
-    "n": 5
-   },
-   {
-    "path": "/calcofi-files-public/netcdf/sio_pic-zooplankton/185747f8ced1a413ca8fc6c9/sio_pic-zooplankton.nc",
-    "n": 5
-   },
-   {
-    "path": "/calcofi-files-public/netcdf/calcofi_bottle/4ae442303d6dda485a27fce1/calcofi_bottle.nc",
+    "path": "/calcofi-db/",
     "n": 4
    },
    {
-    "path": "/calcofi-files-public/netcdf/calcofi_dic/879961f32fa8f1ac0f32716e/calcofi_dic.nc",
+    "path": "/calcofi-db/ducklake-staging/tables/obs/dataset_key=swfsc_ichthyo/873211643621913a5d8608b2/",
     "n": 4
+   },
+   {
+    "path": "/calcofi-db/ducklake-staging/tables/obs/dataset_key=swfsc_ichthyo/37288beb6126c04979e9c359/",
+    "n": 4
+   },
+   {
+    "path": "/calcofi-files-public/_spatial/",
+    "n": 4
+   },
+   {
+    "path": "/calcofi-files-public/netcdf/sio_mesopelagic-fish/v2026.09.06/",
+    "n": 3
+   },
+   {
+    "path": "/calcofi-db/ducklake-staging/tables/obs/dataset_key=calcofi_phyllosoma/",
+    "n": 3
    }
   ]
  }
