@@ -19,15 +19,15 @@
   "avgEngagementSeconds": 13.5,
   "engagedSessionRate": 0.2,
   "viewsPerUser": 1.1,
-  "start": "2026-11-19",
-  "end": "2026-12-16"
+  "start": "2026-11-20",
+  "end": "2026-12-17"
  },
  "delta_28d": {
-  "activeUsers": -24.3,
-  "sessions": -31.0,
+  "activeUsers": -22.2,
+  "sessions": -29.3,
   "engagedSessions": -63.2,
-  "avgEngagementSeconds": -63.0,
-  "screenPageViews": -31.1
+  "avgEngagementSeconds": -64.0,
+  "screenPageViews": -29.5
  },
  "mostly_automated": false,
  "totals_365d": {
@@ -41,14 +41,14 @@
   "avgEngagementSeconds": 47.3,
   "engagedSessionRate": 0.6,
   "viewsPerUser": 2.2,
-  "start": "2025-12-17",
-  "end": "2026-12-16"
+  "start": "2025-12-18",
+  "end": "2026-12-17"
  },
  "annual": [
   {
    "year": "2026",
    "partial": true,
-   "pulled": "2026-12-17",
+   "pulled": "2026-12-18",
    "activeUsers": 120.0,
    "newUsers": 94.0,
    "sessions": 244.0,
@@ -684,7 +684,7 @@
    "country": "China",
    "countryId": "CN",
    "region": "Other",
-   "activeUsers": 24.0
+   "activeUsers": 25.0
   },
   {
    "country": "United States",
@@ -741,12 +741,6 @@
    "activeUsers": 1.0
   },
   {
-   "country": "China",
-   "countryId": "CN",
-   "region": "",
-   "activeUsers": 1.0
-  },
-  {
    "country": "India",
    "countryId": "IN",
    "region": "Other",
@@ -768,12 +762,12 @@
  "events": [
   {
    "name": "page_view",
-   "count": 118.0,
+   "count": 117.0,
    "users": 95.0
   },
   {
    "name": "session_start",
-   "count": 78.0,
+   "count": 77.0,
    "users": 77.0
   },
   {
@@ -788,7 +782,7 @@
   },
   {
    "name": "scroll",
-   "count": 23.0,
+   "count": 22.0,
    "users": 20.0
   }
  ]

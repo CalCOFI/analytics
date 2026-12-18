@@ -6,56 +6,56 @@
  "status": true,
  "has_data": true,
  "first_day": "2026-05-07",
- "last_day": "2026-12-16",
+ "last_day": "2026-12-17",
  "users_exact": true,
  "totals_28d": {
-  "activeUsers": 90.0,
-  "newUsers": 71.0,
-  "sessions": 118.0,
-  "engagedSessions": 38.0,
-  "screenPageViews": 139.0,
-  "eventCount": 385.0,
-  "userEngagementDuration": 1024.0,
-  "avgEngagementSeconds": 11.4,
+  "activeUsers": 96.0,
+  "newUsers": 77.0,
+  "sessions": 123.0,
+  "engagedSessions": 36.0,
+  "screenPageViews": 141.0,
+  "eventCount": 396.0,
+  "userEngagementDuration": 819.0,
+  "avgEngagementSeconds": 8.5,
   "engagedSessionRate": 0.3,
   "viewsPerUser": 1.5,
-  "start": "2026-11-19",
-  "end": "2026-12-16"
+  "start": "2026-11-20",
+  "end": "2026-12-17"
  },
  "delta_28d": {
-  "activeUsers": -80.6,
-  "sessions": -77.5,
-  "engagedSessions": -38.7,
-  "avgEngagementSeconds": 39.0,
+  "activeUsers": -79.4,
+  "sessions": -76.9,
+  "engagedSessions": -46.3,
+  "avgEngagementSeconds": -5.6,
   "screenPageViews": -75.9
  },
  "mostly_automated": false,
  "totals_365d": {
-  "activeUsers": 737.0,
-  "newUsers": 690.0,
-  "sessions": 1002.0,
-  "engagedSessions": 263.0,
-  "screenPageViews": 1351.0,
-  "eventCount": 3773.0,
-  "userEngagementDuration": 15763.0,
+  "activeUsers": 745.0,
+  "newUsers": 697.0,
+  "sessions": 1015.0,
+  "engagedSessions": 266.0,
+  "screenPageViews": 1362.0,
+  "eventCount": 3805.0,
+  "userEngagementDuration": 15916.0,
   "avgEngagementSeconds": 21.4,
   "engagedSessionRate": 0.3,
   "viewsPerUser": 1.8,
-  "start": "2025-12-17",
-  "end": "2026-12-16"
+  "start": "2025-12-18",
+  "end": "2026-12-17"
  },
  "annual": [
   {
    "year": "2026",
    "partial": true,
-   "pulled": "2026-12-17",
-   "activeUsers": 737.0,
-   "newUsers": 690.0,
-   "sessions": 1002.0,
-   "engagedSessions": 263.0,
-   "screenPageViews": 1351.0,
-   "eventCount": 3773.0,
-   "userEngagementDuration": 15763.0,
+   "pulled": "2026-12-18",
+   "activeUsers": 745.0,
+   "newUsers": 697.0,
+   "sessions": 1015.0,
+   "engagedSessions": 266.0,
+   "screenPageViews": 1362.0,
+   "eventCount": 3805.0,
+   "userEngagementDuration": 15916.0,
    "avgEngagementSeconds": 21.4,
    "engagedSessionRate": 0.3,
    "viewsPerUser": 1.8
@@ -876,6 +876,11 @@
    "date": "2026-12-16",
    "activeUsers": 9.0,
    "sessions": 10.0
+  },
+  {
+   "date": "2026-12-17",
+   "activeUsers": 9.0,
+   "sessions": 13.0
   }
  ],
  "daily_mean7": [
@@ -1041,18 +1046,19 @@
   5.0,
   3.71,
   2.57,
-  3.57
+  3.57,
+  4.57
  ],
  "geo_country": [
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 443.0
+   "activeUsers": 448.0
   },
   {
    "country": "Singapore",
    "countryId": "SG",
-   "activeUsers": 179.0
+   "activeUsers": 182.0
   },
   {
    "country": "China",
@@ -1266,13 +1272,13 @@
    "country": "United States",
    "countryId": "US",
    "region": "California",
-   "activeUsers": 139.0
+   "activeUsers": 141.0
   },
   {
    "country": "United States",
    "countryId": "US",
    "region": "Virginia",
-   "activeUsers": 96.0
+   "activeUsers": 99.0
   },
   {
    "country": "United States",
@@ -1290,7 +1296,7 @@
    "country": "China",
    "countryId": "CN",
    "region": "Other",
-   "activeUsers": 23.0
+   "activeUsers": 25.0
   },
   {
    "country": "United States",
@@ -1395,6 +1401,12 @@
    "activeUsers": 3.0
   },
   {
+   "country": "Singapore",
+   "countryId": "SG",
+   "region": "",
+   "activeUsers": 3.0
+  },
+  {
    "country": "T\u00fcrkiye",
    "countryId": "TR",
    "region": "Other",
@@ -1416,12 +1428,6 @@
    "country": "Belgium",
    "countryId": "BE",
    "region": "Other",
-   "activeUsers": 2.0
-  },
-  {
-   "country": "China",
-   "countryId": "CN",
-   "region": "",
    "activeUsers": 2.0
   },
   {
@@ -1572,28 +1578,28 @@
  "events": [
   {
    "name": "page_view",
-   "count": 889.0,
-   "users": 630.0
+   "count": 895.0,
+   "users": 634.0
   },
   {
    "name": "session_start",
-   "count": 666.0,
-   "users": 603.0
+   "count": 670.0,
+   "users": 606.0
   },
   {
    "name": "first_visit",
-   "count": 590.0,
-   "users": 590.0
+   "count": 593.0,
+   "users": 593.0
   },
   {
    "name": "user_engagement",
-   "count": 249.0,
+   "count": 251.0,
    "users": 50.0
   },
   {
    "name": "scroll",
-   "count": 161.0,
-   "users": 95.0
+   "count": 163.0,
+   "users": 96.0
   },
   {
    "name": "click",
