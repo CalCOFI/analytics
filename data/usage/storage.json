@@ -1432,59 +1432,48 @@
    },
    {
     "date": "2026-12-17",
-    "requests": 1330.0,
-    "bytes": 538892591.0
+    "requests": 2780.0,
+    "bytes": 545823778.0
+   },
+   {
+    "date": "2026-12-18",
+    "requests": 3529.0,
+    "bytes": 451351048.0
    }
   ],
   "totals_28d": {
-   "requests": 131373.0,
-   "bytes": 15924923677.0,
+   "requests": 136352.0,
+   "bytes": 16383205912.0,
    "clients": 1471.0,
-   "tool": 39915.0,
-   "browser": 91458.0
+   "tool": 40877.0,
+   "browser": 95475.0
   },
   "annual": [
    {
     "year": "2026",
     "partial": true,
-    "requests": 444028.0,
-    "bytes": 128243235992.0,
-    "tool": 221827.0,
-    "days": 142
+    "requests": 449007.0,
+    "bytes": 128701518227.0,
+    "tool": 222789.0,
+    "days": 143
    }
   ],
   "first_day": "2026-07-29",
   "top_paths": [
    {
     "path": "/",
-    "n": 62
+    "n": 56
    },
    {
     "path": "/robots.txt",
-    "n": 30
+    "n": 43
+   },
+   {
+    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
+    "n": 7
    },
    {
     "path": "/favicon.ico",
-    "n": 9
-   },
-   {
-    "path": "/calcofi-files-public/",
-    "n": 8
-   },
-   {
-    "path": "/calcofi-db/",
-    "n": 4
-   },
-   {
-    "path": "/calcofi-db/ducklake-staging/tables/obs/dataset_key=swfsc_ichthyo/873211643621913a5d8608b2/",
-    "n": 4
-   },
-   {
-    "path": "/calcofi-db/ducklake-staging/tables/obs/dataset_key=swfsc_ichthyo/37288beb6126c04979e9c359/",
-    "n": 4
-   },
-   {
-    "path": "/calcofi-files-public/_spatial/",
     "n": 4
    },
    {
@@ -1492,7 +1481,23 @@
     "n": 3
    },
    {
-    "path": "/calcofi-db/ducklake-staging/tables/obs/dataset_key=calcofi_phyllosoma/",
+    "path": "/calcofi-db/ducklake/tables/climatology/measurement_type=est_chlorophyll_a_cruise_corr/",
+    "n": 3
+   },
+   {
+    "path": "/calcofi-files-public/netcdf/calcofi_dic/",
+    "n": 3
+   },
+   {
+    "path": "/calcofi-db/ducklake/tables/climatology/measurement_type=oxygen_ml_l_1_sta_corr/",
+    "n": 3
+   },
+   {
+    "path": "/calcofi-db/ducklake/tables/climatology/measurement_type=sigma_theta_1/",
+    "n": 3
+   },
+   {
+    "path": "/calcofi-files-public/archive/2026-02-02_121557/calcofi.org/ctd-cast/download/20-1501NH_CTDFinalQC/asc-btl-hdr/singleTCO/",
     "n": 3
    }
   ]
