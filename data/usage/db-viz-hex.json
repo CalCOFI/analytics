@@ -9,25 +9,25 @@
  "last_day": "2026-12-15",
  "users_exact": true,
  "totals_28d": {
-  "activeUsers": 14.0,
-  "newUsers": 10.0,
-  "sessions": 15.0,
-  "engagedSessions": 10.0,
-  "screenPageViews": 17.0,
-  "eventCount": 159.0,
-  "userEngagementDuration": 1054.0,
-  "avgEngagementSeconds": 75.3,
-  "engagedSessionRate": 0.7,
-  "viewsPerUser": 1.2,
-  "start": "2026-11-20",
-  "end": "2026-12-17"
+  "activeUsers": 13.0,
+  "newUsers": 9.0,
+  "sessions": 14.0,
+  "engagedSessions": 9.0,
+  "screenPageViews": 15.0,
+  "eventCount": 135.0,
+  "userEngagementDuration": 790.0,
+  "avgEngagementSeconds": 60.8,
+  "engagedSessionRate": 0.6,
+  "viewsPerUser": 1.1,
+  "start": "2026-11-21",
+  "end": "2026-12-18"
  },
  "delta_28d": {
-  "activeUsers": -66.7,
-  "sessions": -71.7,
-  "engagedSessions": -54.5,
-  "avgEngagementSeconds": 45.6,
-  "screenPageViews": -66.0
+  "activeUsers": -69.8,
+  "sessions": -74.1,
+  "engagedSessions": -60.9,
+  "avgEngagementSeconds": 7.4,
+  "screenPageViews": -71.2
  },
  "mostly_automated": false,
  "totals_365d": {
@@ -41,14 +41,14 @@
   "avgEngagementSeconds": 406.6,
   "engagedSessionRate": 0.7,
   "viewsPerUser": 6.6,
-  "start": "2025-12-18",
-  "end": "2026-12-17"
+  "start": "2025-12-19",
+  "end": "2026-12-18"
  },
  "annual": [
   {
    "year": "2026",
    "partial": true,
-   "pulled": "2026-12-18",
+   "pulled": "2026-12-19",
    "activeUsers": 124.0,
    "newUsers": 98.0,
    "sessions": 392.0,
@@ -926,13 +926,13 @@
  "events": [
   {
    "name": "session_start",
-   "count": 178.0,
-   "users": 74.0
+   "count": 176.0,
+   "users": 73.0
   },
   {
    "name": "page_view",
-   "count": 110.0,
-   "users": 74.0
+   "count": 109.0,
+   "users": 73.0
   },
   {
    "name": "filter_submit",
@@ -951,23 +951,23 @@
   },
   {
    "name": "scroll",
-   "count": 92.0,
-   "users": 68.0
+   "count": 91.0,
+   "users": 67.0
   },
   {
    "name": "start_tour",
-   "count": 79.0,
-   "users": 57.0
+   "count": 78.0,
+   "users": 56.0
   },
   {
    "name": "first_visit",
-   "count": 65.0,
-   "users": 64.0
+   "count": 64.0,
+   "users": 63.0
   },
   {
    "name": "user_engagement",
-   "count": 50.0,
-   "users": 32.0
+   "count": 49.0,
+   "users": 31.0
   },
   {
    "name": "select_tab",
