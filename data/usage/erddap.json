@@ -2101,68 +2101,73 @@
    },
    {
     "date": "2026-12-18",
-    "requests": 2181.0,
-    "bytes": 237873319.0
+    "requests": 8123.0,
+    "bytes": 360236093.0
+   },
+   {
+    "date": "2026-12-19",
+    "requests": 2965.0,
+    "bytes": 136891937.0
    }
   ],
   "totals_28d": {
-   "requests": 156563.0,
-   "bytes": 7510709768.0,
+   "requests": 165470.0,
+   "bytes": 7769964479.0,
    "clients": 4806.0,
-   "tool": 63816.0,
-   "browser": 92747.0
+   "tool": 67392.0,
+   "browser": 98078.0
   },
   "annual": [
    {
     "year": "2026",
     "partial": true,
-    "requests": 578495.0,
-    "bytes": 19116741954.0,
-    "tool": 310119.0,
-    "days": 143
+    "requests": 587402.0,
+    "bytes": 19375996665.0,
+    "tool": 313695.0,
+    "days": 144
    }
   ],
   "first_day": "2026-07-29",
   "top_paths": [
    {
     "path": "/erddap/tabledap/swfsc_ichthyo.html",
-    "n": 214
+    "n": 399
    },
    {
     "path": "/erddap/tabledap/swfsc_ichthyo.subset",
-    "n": 200
-   },
-   {
-    "path": "/erddap/index.html",
-    "n": 56
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_phytoplankton.subset",
-    "n": 51
+    "n": 171
    },
    {
     "path": "/erddap/tabledap/calcofi_phytoplankton.html",
-    "n": 50
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_phytoplankton.graph",
-    "n": 49
+    "n": 152
    },
    {
     "path": "/erddap/tabledap/swfsc_ichthyo.graph",
-    "n": 47
+    "n": 139
    },
    {
-    "path": "/robots.txt",
-    "n": 33
+    "path": "/erddap/tabledap/farallon_bird-mammal.html",
+    "n": 64
    },
    {
-    "path": "/erddap/images/wz_tooltip.js",
-    "n": 26
+    "path": "/erddap/index.html",
+    "n": 52
    },
    {
-    "path": "/erddap/tabledap/farallon_bird-mammal.subset",
-    "n": 25
+    "path": "/erddap/images/external.png",
+    "n": 40
+   },
+   {
+    "path": "/erddap/images/QuestionMark.png",
+    "n": 40
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_phytoplankton.graph",
+    "n": 38
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_ctd-cast.html",
+    "n": 37
    }
   ]
  }
