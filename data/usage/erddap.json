@@ -2118,68 +2118,73 @@
    },
    {
     "date": "2026-12-19",
-    "requests": 2965.0,
-    "bytes": 136891937.0
+    "requests": 7559.0,
+    "bytes": 235384927.0
+   },
+   {
+    "date": "2026-12-20",
+    "requests": 3135.0,
+    "bytes": 119697001.0
    }
   ],
   "totals_28d": {
-   "requests": 161828.0,
-   "bytes": 7690675714.0,
+   "requests": 169557.0,
+   "bytes": 7908865705.0,
    "clients": 4806.0,
-   "tool": 64936.0,
-   "browser": 96892.0
+   "tool": 68629.0,
+   "browser": 100928.0
   },
   "annual": [
    {
     "year": "2026",
     "partial": true,
-    "requests": 587402.0,
-    "bytes": 19375996665.0,
-    "tool": 313695.0,
-    "days": 144
+    "requests": 595131.0,
+    "bytes": 19594186656.0,
+    "tool": 317388.0,
+    "days": 145
    }
   ],
   "first_day": "2026-07-29",
   "top_paths": [
    {
-    "path": "/erddap/tabledap/swfsc_ichthyo.html",
-    "n": 399
-   },
-   {
     "path": "/erddap/tabledap/swfsc_ichthyo.subset",
-    "n": 171
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_phytoplankton.html",
-    "n": 152
+    "n": 105
    },
    {
     "path": "/erddap/tabledap/swfsc_ichthyo.graph",
-    "n": 139
+    "n": 104
    },
    {
-    "path": "/erddap/tabledap/farallon_bird-mammal.html",
-    "n": 64
+    "path": "/erddap/tabledap/swfsc_ichthyo.html",
+    "n": 102
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_phytoplankton.html",
+    "n": 83
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_bottle.html",
+    "n": 71
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_bottle.graph",
+    "n": 59
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_bottle.subset",
+    "n": 58
    },
    {
     "path": "/erddap/index.html",
-    "n": 52
+    "n": 57
    },
    {
-    "path": "/erddap/images/external.png",
-    "n": 40
+    "path": "/erddap/subscriptions/add.html",
+    "n": 53
    },
    {
-    "path": "/erddap/images/QuestionMark.png",
-    "n": 40
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_phytoplankton.graph",
-    "n": 38
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_ctd-cast.html",
-    "n": 37
+    "path": "/erddap/tabledap/calcofi_mets.html",
+    "n": 51
    }
   ]
  }

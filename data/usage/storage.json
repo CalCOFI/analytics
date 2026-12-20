@@ -1454,68 +1454,73 @@
    },
    {
     "date": "2026-12-19",
-    "requests": 5753.0,
-    "bytes": 9921012015.0
+    "requests": 25652.0,
+    "bytes": 29497883565.0
+   },
+   {
+    "date": "2026-12-20",
+    "requests": 41363.0,
+    "bytes": 438761771.0
    }
   ],
   "totals_28d": {
-   "requests": 133198.0,
-   "bytes": 29973846643.0,
-   "clients": 1471.0,
-   "tool": 41954.0,
-   "browser": 91244.0
+   "requests": 194460.0,
+   "bytes": 49989479964.0,
+   "clients": 2183.0,
+   "tool": 44111.0,
+   "browser": 150349.0
   },
   "annual": [
    {
     "year": "2026",
     "partial": true,
-    "requests": 458145.0,
-    "bytes": 142456724136.0,
-    "tool": 227263.0,
-    "days": 144
+    "requests": 519407.0,
+    "bytes": 162472357457.0,
+    "tool": 229420.0,
+    "days": 145
    }
   ],
   "first_day": "2026-07-29",
   "top_paths": [
    {
-    "path": "/calcofi-files-public",
-    "n": 408
-   },
-   {
-    "path": "/calcofi-db",
-    "n": 140
-   },
-   {
     "path": "/",
-    "n": 61
+    "n": 54
    },
    {
     "path": "/robots.txt",
-    "n": 23
+    "n": 26
    },
    {
-    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
+    "path": "/calcofi-db/ducklake-staging/tables/climatology/measurement_type=oxygen_saturation/f613aa2fea62d9342a0cc58e/",
     "n": 15
    },
    {
-    "path": "/calcofi-files-public/_spatial/",
-    "n": 5
+    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
+    "n": 11
+   },
+   {
+    "path": "/.env",
+    "n": 7
+   },
+   {
+    "path": "/config.json",
+    "n": 7
+   },
+   {
+    "path": "/.git/config",
+    "n": 6
+   },
+   {
+    "path": "/calcofi-files-public/netcdf/calcofi_ctd-cast/fbd10d9882e6fdcf4376aeb1/calcofi_ctd-cast.nc",
+    "n": 6
    },
    {
     "path": "/calcofi-files-public/netcdf/",
     "n": 5
    },
    {
-    "path": "/calcofi-files-public/",
+    "path": "/sitemap.xml",
     "n": 5
-   },
-   {
-    "path": "/favicon.ico",
-    "n": 5
-   },
-   {
-    "path": "/calcofi-files-public/netcdf/calcofi_ctd-cast/df8c4b4ef4bf2284390c3384/calcofi_ctd-cast.nc",
-    "n": 4
    }
   ]
  }
