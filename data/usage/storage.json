@@ -6,55 +6,55 @@
  "status": true,
  "has_data": true,
  "first_day": "2026-07-29",
- "last_day": "2026-12-18",
+ "last_day": "2026-12-19",
  "users_exact": true,
  "totals_28d": {
-  "activeUsers": 53.0,
-  "newUsers": 49.0,
-  "sessions": 54.0,
+  "activeUsers": 54.0,
+  "newUsers": 50.0,
+  "sessions": 55.0,
   "engagedSessions": 6.0,
-  "screenPageViews": 61.0,
-  "eventCount": 201.0,
+  "screenPageViews": 62.0,
+  "eventCount": 204.0,
   "userEngagementDuration": 117.0,
   "avgEngagementSeconds": 2.2,
   "engagedSessionRate": 0.1,
   "viewsPerUser": 1.1,
-  "start": "2026-11-21",
-  "end": "2026-12-18"
+  "start": "2026-11-22",
+  "end": "2026-12-19"
  },
  "delta_28d": {
-  "activeUsers": -80.9,
-  "sessions": -81.2,
+  "activeUsers": -80.6,
+  "sessions": -81.0,
   "engagedSessions": -64.7,
   "avgEngagementSeconds": 120.0,
-  "screenPageViews": -79.2
+  "screenPageViews": -78.9
  },
  "mostly_automated": false,
  "totals_365d": {
-  "activeUsers": 368.0,
-  "newUsers": 352.0,
-  "sessions": 443.0,
+  "activeUsers": 370.0,
+  "newUsers": 354.0,
+  "sessions": 445.0,
   "engagedSessions": 87.0,
-  "screenPageViews": 615.0,
-  "eventCount": 1797.0,
+  "screenPageViews": 617.0,
+  "eventCount": 1804.0,
   "userEngagementDuration": 2873.0,
   "avgEngagementSeconds": 7.8,
   "engagedSessionRate": 0.2,
   "viewsPerUser": 1.7,
-  "start": "2025-12-19",
-  "end": "2026-12-18"
+  "start": "2025-12-20",
+  "end": "2026-12-19"
  },
  "annual": [
   {
    "year": "2026",
    "partial": true,
-   "pulled": "2026-12-19",
-   "activeUsers": 368.0,
-   "newUsers": 352.0,
-   "sessions": 443.0,
+   "pulled": "2026-12-20",
+   "activeUsers": 370.0,
+   "newUsers": 354.0,
+   "sessions": 445.0,
    "engagedSessions": 87.0,
-   "screenPageViews": 615.0,
-   "eventCount": 1797.0,
+   "screenPageViews": 617.0,
+   "eventCount": 1804.0,
    "userEngagementDuration": 2873.0,
    "avgEngagementSeconds": 7.8,
    "engagedSessionRate": 0.2,
@@ -441,6 +441,11 @@
    "date": "2026-12-18",
    "activeUsers": 2.0,
    "sessions": 2.0
+  },
+  {
+   "date": "2026-12-19",
+   "activeUsers": 2.0,
+   "sessions": 2.0
   }
  ],
  "daily_mean7": [
@@ -519,18 +524,19 @@
   2.43,
   4.57,
   4.29,
+  4.29,
   4.29
  ],
  "geo_country": [
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 324.0
+   "activeUsers": 325.0
   },
   {
    "country": "China",
    "countryId": "CN",
-   "activeUsers": 21.0
+   "activeUsers": 22.0
   },
   {
    "country": "Singapore",
@@ -604,19 +610,25 @@
    "country": "United States",
    "countryId": "US",
    "region": "Other",
-   "activeUsers": 24.0
-  },
-  {
-   "country": "China",
-   "countryId": "CN",
-   "region": "Other",
-   "activeUsers": 20.0
+   "activeUsers": 25.0
   },
   {
    "country": "United States",
    "countryId": "US",
    "region": "California",
    "activeUsers": 13.0
+  },
+  {
+   "country": "China",
+   "countryId": "CN",
+   "region": "Other",
+   "activeUsers": 12.0
+  },
+  {
+   "country": "China",
+   "countryId": "CN",
+   "region": "(not set)",
+   "activeUsers": 10.0
   },
   {
    "country": "Singapore",
@@ -646,12 +658,6 @@
    "country": "Belgium",
    "countryId": "BE",
    "region": "Other",
-   "activeUsers": 1.0
-  },
-  {
-   "country": "China",
-   "countryId": "CN",
-   "region": "",
    "activeUsers": 1.0
   },
   {
@@ -700,18 +706,18 @@
  "events": [
   {
    "name": "page_view",
-   "count": 394.0,
-   "users": 338.0
+   "count": 396.0,
+   "users": 340.0
   },
   {
    "name": "session_start",
-   "count": 342.0,
-   "users": 332.0
+   "count": 344.0,
+   "users": 334.0
   },
   {
    "name": "first_visit",
-   "count": 328.0,
-   "users": 328.0
+   "count": 330.0,
+   "users": 330.0
   },
   {
    "name": "user_engagement",
@@ -720,8 +726,8 @@
   },
   {
    "name": "scroll",
-   "count": 38.0,
-   "users": 25.0
+   "count": 39.0,
+   "users": 26.0
   },
   {
    "name": "click",
@@ -1453,11 +1459,11 @@
    }
   ],
   "totals_28d": {
-   "requests": 140644.0,
-   "bytes": 30111364985.0,
+   "requests": 133198.0,
+   "bytes": 29973846643.0,
    "clients": 1471.0,
-   "tool": 44491.0,
-   "browser": 96153.0
+   "tool": 41954.0,
+   "browser": 91244.0
   },
   "annual": [
    {

@@ -9,25 +9,25 @@
  "last_day": "2026-12-18",
  "users_exact": true,
  "totals_28d": {
-  "activeUsers": 43.0,
+  "activeUsers": 42.0,
   "newUsers": 26.0,
-  "sessions": 65.0,
-  "engagedSessions": 42.0,
-  "screenPageViews": 81.0,
-  "eventCount": 301.0,
-  "userEngagementDuration": 2193.0,
-  "avgEngagementSeconds": 51.0,
-  "engagedSessionRate": 0.6,
+  "sessions": 63.0,
+  "engagedSessions": 41.0,
+  "screenPageViews": 79.0,
+  "eventCount": 294.0,
+  "userEngagementDuration": 2192.0,
+  "avgEngagementSeconds": 52.2,
+  "engagedSessionRate": 0.7,
   "viewsPerUser": 1.9,
-  "start": "2026-11-21",
-  "end": "2026-12-18"
+  "start": "2026-11-22",
+  "end": "2026-12-19"
  },
  "delta_28d": {
-  "activeUsers": -24.6,
-  "sessions": -57.0,
+  "activeUsers": -26.3,
+  "sessions": -57.7,
   "engagedSessions": -50.6,
-  "avgEngagementSeconds": -76.4,
-  "screenPageViews": -45.3
+  "avgEngagementSeconds": -75.8,
+  "screenPageViews": -45.9
  },
  "mostly_automated": false,
  "totals_365d": {
@@ -41,14 +41,14 @@
   "avgEngagementSeconds": 155.8,
   "engagedSessionRate": 0.6,
   "viewsPerUser": 3.1,
-  "start": "2025-12-19",
-  "end": "2026-12-18"
+  "start": "2025-12-20",
+  "end": "2026-12-19"
  },
  "annual": [
   {
    "year": "2026",
    "partial": true,
-   "pulled": "2026-12-19",
+   "pulled": "2026-12-20",
    "activeUsers": 217.0,
    "newUsers": 157.0,
    "sessions": 589.0,
@@ -694,7 +694,7 @@
   },
   {
    "date": "2026-12-18",
-   "activeUsers": 2.0,
+   "activeUsers": 1.0,
    "sessions": 2.0
   }
  ],
@@ -825,7 +825,7 @@
   2.71,
   2.43,
   2.14,
-  2.14
+  2.0
  ],
  "geo_country": [
   {
@@ -1066,23 +1066,23 @@
  "events": [
   {
    "name": "page_view",
-   "count": 372.0,
-   "users": 127.0
+   "count": 370.0,
+   "users": 126.0
   },
   {
    "name": "scroll",
-   "count": 340.0,
-   "users": 104.0
+   "count": 338.0,
+   "users": 103.0
   },
   {
    "name": "user_engagement",
-   "count": 253.0,
-   "users": 69.0
+   "count": 251.0,
+   "users": 68.0
   },
   {
    "name": "session_start",
-   "count": 244.0,
-   "users": 111.0
+   "count": 243.0,
+   "users": 110.0
   },
   {
    "name": "click",
