@@ -2129,68 +2129,73 @@
    },
    {
     "date": "2026-12-20",
-    "requests": 3135.0,
-    "bytes": 119697001.0
+    "requests": 7037.0,
+    "bytes": 276031248.0
+   },
+   {
+    "date": "2026-12-21",
+    "requests": 3291.0,
+    "bytes": 48184317.0
    }
   ],
   "totals_28d": {
-   "requests": 167276.0,
-   "bytes": 7842898651.0,
+   "requests": 174469.0,
+   "bytes": 8047417215.0,
    "clients": 4806.0,
-   "tool": 67728.0,
-   "browser": 99548.0
+   "tool": 71548.0,
+   "browser": 102921.0
   },
   "annual": [
    {
     "year": "2026",
     "partial": true,
-    "requests": 595131.0,
-    "bytes": 19594186656.0,
-    "tool": 317388.0,
-    "days": 145
+    "requests": 602324.0,
+    "bytes": 19798705220.0,
+    "tool": 321208.0,
+    "days": 146
    }
   ],
   "first_day": "2026-07-29",
   "top_paths": [
    {
-    "path": "/erddap/tabledap/swfsc_ichthyo.subset",
-    "n": 105
-   },
-   {
-    "path": "/erddap/tabledap/swfsc_ichthyo.graph",
-    "n": 104
-   },
-   {
     "path": "/erddap/tabledap/swfsc_ichthyo.html",
-    "n": 102
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_phytoplankton.html",
-    "n": 83
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_bottle.html",
-    "n": 71
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_bottle.graph",
-    "n": 59
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_bottle.subset",
-    "n": 58
-   },
-   {
-    "path": "/erddap/index.html",
-    "n": 57
+    "n": 108
    },
    {
     "path": "/erddap/subscriptions/add.html",
-    "n": 53
+    "n": 82
    },
    {
-    "path": "/erddap/tabledap/calcofi_mets.html",
-    "n": 51
+    "path": "/erddap/index.html",
+    "n": 66
+   },
+   {
+    "path": "/erddap/tabledap/farallon_bird-mammal.html",
+    "n": 63
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_phytoplankton.html",
+    "n": 48
+   },
+   {
+    "path": "/erddap/tabledap/swfsc_ichthyo.graph",
+    "n": 35
+   },
+   {
+    "path": "/erddap/images/plus.gif",
+    "n": 34
+   },
+   {
+    "path": "/erddap/images/minus.gif",
+    "n": 34
+   },
+   {
+    "path": "/erddap/images/arrowD.gif",
+    "n": 29
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_bottle.csv",
+    "n": 28
    }
   ]
  }

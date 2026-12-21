@@ -1471,25 +1471,30 @@
    },
    {
     "date": "2026-12-20",
-    "requests": 41363.0,
-    "bytes": 438761771.0
+    "requests": 46078.0,
+    "bytes": 743196080.0
+   },
+   {
+    "date": "2026-12-21",
+    "requests": 4982.0,
+    "bytes": 6205880824.0
    }
   ],
   "totals_28d": {
-   "requests": 189841.0,
-   "bytes": 49695906778.0,
+   "requests": 199538.0,
+   "bytes": 56206221911.0,
    "clients": 2183.0,
-   "tool": 43726.0,
-   "browser": 146115.0
+   "tool": 45803.0,
+   "browser": 153735.0
   },
   "annual": [
    {
     "year": "2026",
     "partial": true,
-    "requests": 519407.0,
-    "bytes": 162472357457.0,
-    "tool": 229420.0,
-    "days": 145
+    "requests": 529104.0,
+    "bytes": 168982672590.0,
+    "tool": 231497.0,
+    "days": 146
    }
   ],
   "first_day": "2026-07-29",
@@ -1499,40 +1504,40 @@
     "n": 54
    },
    {
+    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
+    "n": 52
+   },
+   {
     "path": "/robots.txt",
     "n": 26
    },
    {
-    "path": "/calcofi-db/ducklake-staging/tables/climatology/measurement_type=oxygen_saturation/f613aa2fea62d9342a0cc58e/",
-    "n": 15
-   },
-   {
-    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
-    "n": 11
-   },
-   {
-    "path": "/.env",
+    "path": "/calcofi-files-public/netcdf/calcofi_bottle/68522063249a4cf96f82caa4/calcofi_bottle.nc",
     "n": 7
    },
    {
-    "path": "/config.json",
+    "path": "/calcofi-files-public/netcdf/calcofi_ctd-cast/df8c4b4ef4bf2284390c3384/calcofi_ctd-cast.nc",
     "n": 7
    },
    {
-    "path": "/.git/config",
+    "path": "/calcofi-files-public/netcdf/calcofi_ctd-cast_full/d249712dbf16061a7c40c756/calcofi_ctd-cast_full.nc",
+    "n": 7
+   },
+   {
+    "path": "/calcofi-files-public/netcdf/swfsc_ichthyo/df118023ecb791af28ab298e/swfsc_ichthyo.nc",
+    "n": 7
+   },
+   {
+    "path": "/favicon.ico",
+    "n": 7
+   },
+   {
+    "path": "/calcofi-files-public",
+    "n": 7
+   },
+   {
+    "path": "/calcofi-files-public/netcdf/cce-lter_euphausiids/aa001c0f3ce92bf7264271a6/cce-lter_euphausiids.nc",
     "n": 6
-   },
-   {
-    "path": "/calcofi-files-public/netcdf/calcofi_ctd-cast/fbd10d9882e6fdcf4376aeb1/calcofi_ctd-cast.nc",
-    "n": 6
-   },
-   {
-    "path": "/calcofi-files-public/netcdf/",
-    "n": 5
-   },
-   {
-    "path": "/sitemap.xml",
-    "n": 5
    }
   ]
  }

@@ -9,36 +9,36 @@
  "last_day": "2026-12-20",
  "users_exact": true,
  "totals_28d": {
-  "activeUsers": 320.0,
-  "newUsers": 263.0,
-  "sessions": 503.0,
-  "engagedSessions": 181.0,
-  "screenPageViews": 580.0,
-  "eventCount": 1848.0,
-  "userEngagementDuration": 4338.0,
-  "avgEngagementSeconds": 13.6,
+  "activeUsers": 326.0,
+  "newUsers": 268.0,
+  "sessions": 510.0,
+  "engagedSessions": 183.0,
+  "screenPageViews": 589.0,
+  "eventCount": 1875.0,
+  "userEngagementDuration": 4362.0,
+  "avgEngagementSeconds": 13.4,
   "engagedSessionRate": 0.4,
   "viewsPerUser": 1.8,
   "start": "2026-11-23",
   "end": "2026-12-20"
  },
  "delta_28d": {
-  "activeUsers": 34.5,
-  "sessions": 12.8,
-  "engagedSessions": -23.0,
-  "avgEngagementSeconds": -77.5,
-  "screenPageViews": -7.6
+  "activeUsers": 37.0,
+  "sessions": 14.3,
+  "engagedSessions": -22.1,
+  "avgEngagementSeconds": -77.9,
+  "screenPageViews": -6.2
  },
  "mostly_automated": false,
  "totals_365d": {
-  "activeUsers": 1080.0,
-  "newUsers": 979.0,
-  "sessions": 2234.0,
-  "engagedSessions": 1121.0,
-  "screenPageViews": 2942.0,
-  "eventCount": 9353.0,
-  "userEngagementDuration": 60677.0,
-  "avgEngagementSeconds": 56.2,
+  "activeUsers": 1086.0,
+  "newUsers": 984.0,
+  "sessions": 2241.0,
+  "engagedSessions": 1123.0,
+  "screenPageViews": 2951.0,
+  "eventCount": 9380.0,
+  "userEngagementDuration": 60701.0,
+  "avgEngagementSeconds": 55.9,
   "engagedSessionRate": 0.5,
   "viewsPerUser": 2.7,
   "start": "2025-12-21",
@@ -49,14 +49,14 @@
    "year": "2026",
    "partial": true,
    "pulled": "2026-12-21",
-   "activeUsers": 1071.0,
-   "newUsers": 971.0,
-   "sessions": 2223.0,
-   "engagedSessions": 1118.0,
-   "screenPageViews": 2931.0,
-   "eventCount": 9306.0,
-   "userEngagementDuration": 60605.0,
-   "avgEngagementSeconds": 56.6,
+   "activeUsers": 1077.0,
+   "newUsers": 976.0,
+   "sessions": 2230.0,
+   "engagedSessions": 1120.0,
+   "screenPageViews": 2940.0,
+   "eventCount": 9333.0,
+   "userEngagementDuration": 60629.0,
+   "avgEngagementSeconds": 56.3,
    "engagedSessionRate": 0.5,
    "viewsPerUser": 2.7
   },
@@ -4574,8 +4574,8 @@
   },
   {
    "date": "2026-12-20",
-   "activeUsers": 9.0,
-   "sessions": 9.0
+   "activeUsers": 15.0,
+   "sessions": 17.0
   }
  ],
  "daily_mean7": [
@@ -5472,13 +5472,13 @@
   13.14,
   14.57,
   15.0,
-  16.0
+  16.86
  ],
  "geo_country": [
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 700.0
+   "activeUsers": 704.0
   },
   {
    "country": "China",
@@ -5488,7 +5488,7 @@
   {
    "country": "Singapore",
    "countryId": "SG",
-   "activeUsers": 34.0
+   "activeUsers": 36.0
   },
   {
    "country": "Germany",
@@ -5746,13 +5746,13 @@
    "country": "United States",
    "countryId": "US",
    "region": "California",
-   "activeUsers": 301.0
+   "activeUsers": 303.0
   },
   {
    "country": "United States",
    "countryId": "US",
    "region": "Virginia",
-   "activeUsers": 106.0
+   "activeUsers": 107.0
   },
   {
    "country": "United States",
@@ -5776,7 +5776,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Colorado",
-   "activeUsers": 35.0
+   "activeUsers": 36.0
   },
   {
    "country": "Singapore",
@@ -6091,6 +6091,12 @@
    "activeUsers": 2.0
   },
   {
+   "country": "Singapore",
+   "countryId": "SG",
+   "region": "",
+   "activeUsers": 2.0
+  },
+  {
    "country": "South Africa",
    "countryId": "ZA",
    "region": "Other",
@@ -6202,28 +6208,28 @@
  "events": [
   {
    "name": "page_view",
-   "count": 1687.0,
-   "users": 660.0
+   "count": 1696.0,
+   "users": 666.0
   },
   {
    "name": "user_engagement",
-   "count": 1278.0,
-   "users": 371.0
+   "count": 1281.0,
+   "users": 372.0
   },
   {
    "name": "session_start",
-   "count": 1109.0,
-   "users": 609.0
+   "count": 1116.0,
+   "users": 615.0
   },
   {
    "name": "first_visit",
-   "count": 564.0,
-   "users": 562.0
+   "count": 569.0,
+   "users": 567.0
   },
   {
    "name": "scroll",
-   "count": 558.0,
-   "users": 211.0
+   "count": 561.0,
+   "users": 212.0
   },
   {
    "name": "click",

@@ -1,51 +1,51 @@
 {
  "erddap.calcofi.io": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "top_paths": [
    {
-    "path": "/erddap/tabledap/swfsc_ichthyo.subset",
-    "n": 105
-   },
-   {
-    "path": "/erddap/tabledap/swfsc_ichthyo.graph",
-    "n": 104
-   },
-   {
     "path": "/erddap/tabledap/swfsc_ichthyo.html",
-    "n": 102
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_phytoplankton.html",
-    "n": 83
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_bottle.html",
-    "n": 71
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_bottle.graph",
-    "n": 59
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_bottle.subset",
-    "n": 58
-   },
-   {
-    "path": "/erddap/index.html",
-    "n": 57
+    "n": 108
    },
    {
     "path": "/erddap/subscriptions/add.html",
-    "n": 53
+    "n": 82
    },
    {
-    "path": "/erddap/tabledap/calcofi_mets.html",
-    "n": 51
+    "path": "/erddap/index.html",
+    "n": 66
+   },
+   {
+    "path": "/erddap/tabledap/farallon_bird-mammal.html",
+    "n": 63
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_phytoplankton.html",
+    "n": 48
+   },
+   {
+    "path": "/erddap/tabledap/swfsc_ichthyo.graph",
+    "n": 35
+   },
+   {
+    "path": "/erddap/images/plus.gif",
+    "n": 34
+   },
+   {
+    "path": "/erddap/images/minus.gif",
+    "n": 34
+   },
+   {
+    "path": "/erddap/images/arrowD.gif",
+    "n": 29
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_bottle.csv",
+    "n": 28
    }
   ]
  },
  "erddap.calcofi.io:443": {
-  "date": "2026-12-17",
+  "date": "2026-12-21",
   "top_paths": [
    {
     "path": "/",
@@ -107,47 +107,47 @@
   ]
  },
  "storage.calcofi.io": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "top_paths": [
    {
     "path": "/",
     "n": 54
    },
    {
+    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
+    "n": 52
+   },
+   {
     "path": "/robots.txt",
     "n": 26
    },
    {
-    "path": "/calcofi-db/ducklake-staging/tables/climatology/measurement_type=oxygen_saturation/f613aa2fea62d9342a0cc58e/",
-    "n": 15
-   },
-   {
-    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
-    "n": 11
-   },
-   {
-    "path": "/.env",
+    "path": "/calcofi-files-public/netcdf/calcofi_bottle/68522063249a4cf96f82caa4/calcofi_bottle.nc",
     "n": 7
    },
    {
-    "path": "/config.json",
+    "path": "/calcofi-files-public/netcdf/calcofi_ctd-cast/df8c4b4ef4bf2284390c3384/calcofi_ctd-cast.nc",
     "n": 7
    },
    {
-    "path": "/.git/config",
+    "path": "/calcofi-files-public/netcdf/calcofi_ctd-cast_full/d249712dbf16061a7c40c756/calcofi_ctd-cast_full.nc",
+    "n": 7
+   },
+   {
+    "path": "/calcofi-files-public/netcdf/swfsc_ichthyo/df118023ecb791af28ab298e/swfsc_ichthyo.nc",
+    "n": 7
+   },
+   {
+    "path": "/favicon.ico",
+    "n": 7
+   },
+   {
+    "path": "/calcofi-files-public",
+    "n": 7
+   },
+   {
+    "path": "/calcofi-files-public/netcdf/cce-lter_euphausiids/aa001c0f3ce92bf7264271a6/cce-lter_euphausiids.nc",
     "n": 6
-   },
-   {
-    "path": "/calcofi-files-public/netcdf/calcofi_ctd-cast/fbd10d9882e6fdcf4376aeb1/calcofi_ctd-cast.nc",
-    "n": 6
-   },
-   {
-    "path": "/calcofi-files-public/netcdf/",
-    "n": 5
-   },
-   {
-    "path": "/sitemap.xml",
-    "n": 5
    }
   ]
  },
