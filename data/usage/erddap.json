@@ -2140,67 +2140,72 @@
    },
    {
     "date": "2026-12-21",
-    "requests": 3291.0,
-    "bytes": 48184317.0
+    "requests": 7631.0,
+    "bytes": 121160054.0
+   },
+   {
+    "date": "2026-12-22",
+    "requests": 2101.0,
+    "bytes": 29975563.0
    }
   ],
   "totals_28d": {
-   "requests": 166013.0,
-   "bytes": 7074024071.0,
+   "requests": 172454.0,
+   "bytes": 7176975371.0,
    "clients": 4806.0,
-   "tool": 65059.0,
-   "browser": 100954.0
+   "tool": 68611.0,
+   "browser": 103843.0
   },
   "annual": [
    {
     "year": "2026",
     "partial": true,
-    "requests": 602324.0,
-    "bytes": 19798705220.0,
-    "tool": 321208.0,
-    "days": 146
+    "requests": 608765.0,
+    "bytes": 19901656520.0,
+    "tool": 324760.0,
+    "days": 147
    }
   ],
   "first_day": "2026-07-29",
   "top_paths": [
    {
     "path": "/erddap/tabledap/swfsc_ichthyo.html",
-    "n": 108
+    "n": 90
    },
    {
-    "path": "/erddap/subscriptions/add.html",
-    "n": 82
+    "path": "/erddap/images/QuestionMark.png",
+    "n": 75
+   },
+   {
+    "path": "/erddap/images/envelope.gif",
+    "n": 70
+   },
+   {
+    "path": "/erddap/images/external.png",
+    "n": 69
    },
    {
     "path": "/erddap/index.html",
-    "n": 66
+    "n": 56
+   },
+   {
+    "path": "/erddap/tabledap/swfsc_ichthyo.subset",
+    "n": 49
    },
    {
     "path": "/erddap/tabledap/farallon_bird-mammal.html",
-    "n": 63
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_phytoplankton.html",
-    "n": 48
+    "n": 32
    },
    {
     "path": "/erddap/tabledap/swfsc_ichthyo.graph",
-    "n": 35
+    "n": 32
    },
    {
-    "path": "/erddap/images/plus.gif",
-    "n": 34
+    "path": "/erddap/tabledap/calcofi_ctd-cast.graph",
+    "n": 28
    },
    {
-    "path": "/erddap/images/minus.gif",
-    "n": 34
-   },
-   {
-    "path": "/erddap/images/arrowD.gif",
-    "n": 29
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_bottle.csv",
+    "path": "/erddap/subscriptions/add.html",
     "n": 28
    }
   ]

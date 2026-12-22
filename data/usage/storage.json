@@ -1470,68 +1470,73 @@
    },
    {
     "date": "2026-12-21",
-    "requests": 4982.0,
-    "bytes": 6205880824.0
+    "requests": 7180.0,
+    "bytes": 6214974817.0
+   },
+   {
+    "date": "2026-12-22",
+    "requests": 1417.0,
+    "bytes": 319901273.0
    }
   ],
   "totals_28d": {
-   "requests": 197017.0,
-   "bytes": 55826185173.0,
+   "requests": 200632.0,
+   "bytes": 56155180439.0,
    "clients": 2183.0,
-   "tool": 44503.0,
-   "browser": 152514.0
+   "tool": 45289.0,
+   "browser": 155343.0
   },
   "annual": [
    {
     "year": "2026",
     "partial": true,
-    "requests": 529104.0,
-    "bytes": 168982672590.0,
-    "tool": 231497.0,
-    "days": 146
+    "requests": 532719.0,
+    "bytes": 169311667856.0,
+    "tool": 232283.0,
+    "days": 147
    }
   ],
   "first_day": "2026-07-29",
   "top_paths": [
    {
     "path": "/",
-    "n": 54
-   },
-   {
-    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
-    "n": 52
+    "n": 53
    },
    {
     "path": "/robots.txt",
-    "n": 26
+    "n": 25
    },
    {
-    "path": "/calcofi-files-public/netcdf/calcofi_bottle/68522063249a4cf96f82caa4/calcofi_bottle.nc",
-    "n": 7
+    "path": "/.git/config",
+    "n": 11
    },
    {
-    "path": "/calcofi-files-public/netcdf/calcofi_ctd-cast/df8c4b4ef4bf2284390c3384/calcofi_ctd-cast.nc",
-    "n": 7
+    "path": "/appsettings.json",
+    "n": 10
    },
    {
-    "path": "/calcofi-files-public/netcdf/calcofi_ctd-cast_full/d249712dbf16061a7c40c756/calcofi_ctd-cast_full.nc",
-    "n": 7
+    "path": "/docker-compose.yml",
+    "n": 10
    },
    {
-    "path": "/calcofi-files-public/netcdf/swfsc_ichthyo/df118023ecb791af28ab298e/swfsc_ichthyo.nc",
-    "n": 7
+    "path": "/openapi.json",
+    "n": 10
    },
    {
-    "path": "/favicon.ico",
-    "n": 7
+    "path": "/env.js",
+    "n": 9
    },
    {
-    "path": "/calcofi-files-public",
-    "n": 7
+    "path": "/.env",
+    "n": 8
    },
    {
-    "path": "/calcofi-files-public/netcdf/cce-lter_euphausiids/aa001c0f3ce92bf7264271a6/cce-lter_euphausiids.nc",
-    "n": 6
+    "path": "/config.js",
+    "n": 8
+   },
+   {
+    "path": "/config.json",
+    "n": 8
    }
   ]
  }
