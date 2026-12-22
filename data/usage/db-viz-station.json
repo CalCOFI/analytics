@@ -9,25 +9,25 @@
  "last_day": "2026-12-18",
  "users_exact": true,
  "totals_28d": {
-  "activeUsers": 42.0,
-  "newUsers": 26.0,
-  "sessions": 63.0,
-  "engagedSessions": 41.0,
-  "screenPageViews": 79.0,
-  "eventCount": 294.0,
+  "activeUsers": 41.0,
+  "newUsers": 25.0,
+  "sessions": 62.0,
+  "engagedSessions": 40.0,
+  "screenPageViews": 78.0,
+  "eventCount": 290.0,
   "userEngagementDuration": 2192.0,
-  "avgEngagementSeconds": 52.2,
-  "engagedSessionRate": 0.7,
+  "avgEngagementSeconds": 53.5,
+  "engagedSessionRate": 0.6,
   "viewsPerUser": 1.9,
-  "start": "2026-11-23",
-  "end": "2026-12-20"
+  "start": "2026-11-24",
+  "end": "2026-12-21"
  },
  "delta_28d": {
-  "activeUsers": -23.6,
-  "sessions": -56.6,
-  "engagedSessions": -50.0,
-  "avgEngagementSeconds": -76.1,
-  "screenPageViews": -45.1
+  "activeUsers": -25.5,
+  "sessions": -54.7,
+  "engagedSessions": -49.4,
+  "avgEngagementSeconds": -73.1,
+  "screenPageViews": -41.4
  },
  "mostly_automated": false,
  "totals_365d": {
@@ -41,14 +41,14 @@
   "avgEngagementSeconds": 155.8,
   "engagedSessionRate": 0.6,
   "viewsPerUser": 3.1,
-  "start": "2025-12-21",
-  "end": "2026-12-20"
+  "start": "2025-12-22",
+  "end": "2026-12-21"
  },
  "annual": [
   {
    "year": "2026",
    "partial": true,
-   "pulled": "2026-12-21",
+   "pulled": "2026-12-22",
    "activeUsers": 217.0,
    "newUsers": 157.0,
    "sessions": 589.0,
@@ -1066,23 +1066,23 @@
  "events": [
   {
    "name": "page_view",
-   "count": 366.0,
-   "users": 125.0
+   "count": 362.0,
+   "users": 124.0
   },
   {
    "name": "scroll",
-   "count": 334.0,
-   "users": 102.0
+   "count": 330.0,
+   "users": 101.0
   },
   {
    "name": "user_engagement",
-   "count": 248.0,
+   "count": 246.0,
    "users": 67.0
   },
   {
    "name": "session_start",
-   "count": 238.0,
-   "users": 108.0
+   "count": 237.0,
+   "users": 107.0
   },
   {
    "name": "click",
@@ -1091,8 +1091,8 @@
   },
   {
    "name": "first_visit",
-   "count": 80.0,
-   "users": 80.0
+   "count": 79.0,
+   "users": 79.0
   },
   {
    "name": "form_start",
