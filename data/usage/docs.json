@@ -6,57 +6,57 @@
  "status": true,
  "has_data": true,
  "first_day": "2026-05-07",
- "last_day": "2026-12-21",
+ "last_day": "2026-12-22",
  "users_exact": true,
  "totals_28d": {
-  "activeUsers": 122.0,
-  "newUsers": 103.0,
-  "sessions": 149.0,
-  "engagedSessions": 36.0,
-  "screenPageViews": 163.0,
-  "eventCount": 485.0,
-  "userEngagementDuration": 1191.0,
-  "avgEngagementSeconds": 9.8,
+  "activeUsers": 121.0,
+  "newUsers": 102.0,
+  "sessions": 147.0,
+  "engagedSessions": 35.0,
+  "screenPageViews": 159.0,
+  "eventCount": 471.0,
+  "userEngagementDuration": 1121.0,
+  "avgEngagementSeconds": 9.3,
   "engagedSessionRate": 0.2,
   "viewsPerUser": 1.3,
-  "start": "2026-11-24",
-  "end": "2026-12-21"
+  "start": "2026-11-25",
+  "end": "2026-12-22"
  },
  "delta_28d": {
-  "activeUsers": -73.9,
-  "sessions": -72.3,
-  "engagedSessions": -50.0,
-  "avgEngagementSeconds": 5.4,
-  "screenPageViews": -72.7
+  "activeUsers": -74.3,
+  "sessions": -72.8,
+  "engagedSessions": -52.1,
+  "avgEngagementSeconds": -1.1,
+  "screenPageViews": -73.6
  },
  "mostly_automated": false,
  "totals_365d": {
-  "activeUsers": 777.0,
-  "newUsers": 727.0,
-  "sessions": 1051.0,
+  "activeUsers": 780.0,
+  "newUsers": 730.0,
+  "sessions": 1054.0,
   "engagedSessions": 273.0,
-  "screenPageViews": 1400.0,
-  "eventCount": 3939.0,
+  "screenPageViews": 1403.0,
+  "eventCount": 3948.0,
   "userEngagementDuration": 16485.0,
-  "avgEngagementSeconds": 21.2,
+  "avgEngagementSeconds": 21.1,
   "engagedSessionRate": 0.3,
   "viewsPerUser": 1.8,
-  "start": "2025-12-22",
-  "end": "2026-12-21"
+  "start": "2025-12-23",
+  "end": "2026-12-22"
  },
  "annual": [
   {
    "year": "2026",
    "partial": true,
-   "pulled": "2026-12-22",
-   "activeUsers": 777.0,
-   "newUsers": 727.0,
-   "sessions": 1051.0,
+   "pulled": "2026-12-23",
+   "activeUsers": 780.0,
+   "newUsers": 730.0,
+   "sessions": 1054.0,
    "engagedSessions": 273.0,
-   "screenPageViews": 1400.0,
-   "eventCount": 3939.0,
+   "screenPageViews": 1403.0,
+   "eventCount": 3948.0,
    "userEngagementDuration": 16485.0,
-   "avgEngagementSeconds": 21.2,
+   "avgEngagementSeconds": 21.1,
    "engagedSessionRate": 0.3,
    "viewsPerUser": 1.8
   }
@@ -901,6 +901,11 @@
    "date": "2026-12-21",
    "activeUsers": 4.0,
    "sessions": 6.0
+  },
+  {
+   "date": "2026-12-22",
+   "activeUsers": 3.0,
+   "sessions": 3.0
   }
  ],
  "daily_mean7": [
@@ -1071,18 +1076,19 @@
   6.43,
   6.57,
   7.86,
-  7.86
+  7.86,
+  8.0
  ],
  "geo_country": [
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 458.0
+   "activeUsers": 460.0
   },
   {
    "country": "Singapore",
    "countryId": "SG",
-   "activeUsers": 187.0
+   "activeUsers": 188.0
   },
   {
    "country": "China",
@@ -1296,13 +1302,13 @@
    "country": "United States",
    "countryId": "US",
    "region": "California",
-   "activeUsers": 143.0
+   "activeUsers": 144.0
   },
   {
    "country": "United States",
    "countryId": "US",
    "region": "Virginia",
-   "activeUsers": 102.0
+   "activeUsers": 103.0
   },
   {
    "country": "United States",
@@ -1563,6 +1569,12 @@
    "activeUsers": 1.0
   },
   {
+   "country": "Singapore",
+   "countryId": "SG",
+   "region": "",
+   "activeUsers": 1.0
+  },
+  {
    "country": "Spain",
    "countryId": "ES",
    "region": "Other",
@@ -1602,27 +1614,27 @@
  "events": [
   {
    "name": "page_view",
-   "count": 910.0,
-   "users": 658.0
+   "count": 900.0,
+   "users": 660.0
   },
   {
    "name": "session_start",
    "count": 691.0,
-   "users": 633.0
+   "users": 635.0
   },
   {
    "name": "first_visit",
-   "count": 618.0,
-   "users": 618.0
+   "count": 620.0,
+   "users": 620.0
   },
   {
    "name": "user_engagement",
-   "count": 269.0,
-   "users": 66.0
+   "count": 259.0,
+   "users": 65.0
   },
   {
    "name": "scroll",
-   "count": 162.0,
+   "count": 159.0,
    "users": 98.0
   },
   {
@@ -1632,11 +1644,6 @@
   },
   {
    "name": "view_search_results",
-   "count": 2.0,
-   "users": 1.0
-  },
-  {
-   "name": "form_start",
    "count": 1.0,
    "users": 1.0
   }

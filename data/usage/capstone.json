@@ -9,25 +9,25 @@
  "last_day": "2026-12-21",
  "users_exact": true,
  "totals_28d": {
-  "activeUsers": 11.0,
-  "newUsers": 10.0,
-  "sessions": 12.0,
-  "engagedSessions": 2.0,
-  "screenPageViews": 11.0,
-  "eventCount": 40.0,
-  "userEngagementDuration": 84.0,
-  "avgEngagementSeconds": 7.6,
-  "engagedSessionRate": 0.2,
+  "activeUsers": 10.0,
+  "newUsers": 9.0,
+  "sessions": 11.0,
+  "engagedSessions": 1.0,
+  "screenPageViews": 10.0,
+  "eventCount": 35.0,
+  "userEngagementDuration": 3.0,
+  "avgEngagementSeconds": 0.3,
+  "engagedSessionRate": 0.1,
   "viewsPerUser": 1.0,
-  "start": "2026-11-24",
-  "end": "2026-12-21"
+  "start": "2026-11-25",
+  "end": "2026-12-22"
  },
  "delta_28d": {
-  "activeUsers": -21.4,
-  "sessions": -20.0,
-  "engagedSessions": -50.0,
-  "avgEngagementSeconds": 11.8,
-  "screenPageViews": -26.7
+  "activeUsers": -28.6,
+  "sessions": -21.4,
+  "engagedSessions": -75.0,
+  "avgEngagementSeconds": -96.4,
+  "screenPageViews": -28.6
  },
  "mostly_automated": false,
  "totals_365d": {
@@ -41,14 +41,14 @@
   "avgEngagementSeconds": 27.3,
   "engagedSessionRate": 0.5,
   "viewsPerUser": 1.2,
-  "start": "2025-12-22",
-  "end": "2026-12-21"
+  "start": "2025-12-23",
+  "end": "2026-12-22"
  },
  "annual": [
   {
    "year": "2026",
    "partial": true,
-   "pulled": "2026-12-22",
+   "pulled": "2026-12-23",
    "activeUsers": 77.0,
    "newUsers": 62.0,
    "sessions": 101.0,
@@ -655,33 +655,33 @@
  "events": [
   {
    "name": "page_view",
-   "count": 36.0,
-   "users": 34.0
+   "count": 35.0,
+   "users": 33.0
   },
   {
    "name": "session_start",
-   "count": 34.0,
-   "users": 31.0
-  },
-  {
-   "name": "first_visit",
-   "count": 30.0,
+   "count": 33.0,
    "users": 30.0
   },
   {
+   "name": "first_visit",
+   "count": 29.0,
+   "users": 29.0
+  },
+  {
    "name": "scroll",
-   "count": 17.0,
-   "users": 16.0
+   "count": 16.0,
+   "users": 15.0
   },
   {
    "name": "user_engagement",
-   "count": 16.0,
-   "users": 13.0
+   "count": 15.0,
+   "users": 12.0
   },
   {
    "name": "click",
-   "count": 2.0,
-   "users": 2.0
+   "count": 1.0,
+   "users": 1.0
   }
  ]
 }

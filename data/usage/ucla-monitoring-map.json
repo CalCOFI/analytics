@@ -6,55 +6,55 @@
  "status": true,
  "has_data": true,
  "first_day": "2026-07-29",
- "last_day": "2026-12-21",
+ "last_day": "2026-12-22",
  "users_exact": true,
  "totals_28d": {
-  "activeUsers": 46.0,
+  "activeUsers": 45.0,
   "newUsers": 37.0,
-  "sessions": 71.0,
+  "sessions": 69.0,
   "engagedSessions": 18.0,
-  "screenPageViews": 72.0,
-  "eventCount": 265.0,
-  "userEngagementDuration": 932.0,
-  "avgEngagementSeconds": 20.3,
+  "screenPageViews": 71.0,
+  "eventCount": 262.0,
+  "userEngagementDuration": 925.0,
+  "avgEngagementSeconds": 20.6,
   "engagedSessionRate": 0.3,
   "viewsPerUser": 1.6,
-  "start": "2026-11-24",
-  "end": "2026-12-21"
+  "start": "2026-11-25",
+  "end": "2026-12-22"
  },
  "delta_28d": {
-  "activeUsers": -14.8,
-  "sessions": -47.8,
-  "engagedSessions": -41.9,
-  "avgEngagementSeconds": -13.2,
-  "screenPageViews": -37.4
+  "activeUsers": -6.2,
+  "sessions": -43.9,
+  "engagedSessions": -40.0,
+  "avgEngagementSeconds": -18.6,
+  "screenPageViews": -33.6
  },
  "mostly_automated": false,
  "totals_365d": {
   "activeUsers": 1128.0,
   "newUsers": 1087.0,
-  "sessions": 1841.0,
-  "engagedSessions": 667.0,
-  "screenPageViews": 1940.0,
-  "eventCount": 7345.0,
+  "sessions": 1842.0,
+  "engagedSessions": 668.0,
+  "screenPageViews": 1942.0,
+  "eventCount": 7350.0,
   "userEngagementDuration": 42686.0,
   "avgEngagementSeconds": 37.8,
   "engagedSessionRate": 0.4,
   "viewsPerUser": 1.7,
-  "start": "2025-12-22",
-  "end": "2026-12-21"
+  "start": "2025-12-23",
+  "end": "2026-12-22"
  },
  "annual": [
   {
    "year": "2026",
    "partial": true,
-   "pulled": "2026-12-22",
+   "pulled": "2026-12-23",
    "activeUsers": 1128.0,
    "newUsers": 1087.0,
-   "sessions": 1841.0,
-   "engagedSessions": 667.0,
-   "screenPageViews": 1940.0,
-   "eventCount": 7345.0,
+   "sessions": 1842.0,
+   "engagedSessions": 668.0,
+   "screenPageViews": 1942.0,
+   "eventCount": 7350.0,
    "userEngagementDuration": 42686.0,
    "avgEngagementSeconds": 37.8,
    "engagedSessionRate": 0.4,
@@ -651,6 +651,11 @@
    "date": "2026-12-21",
    "activeUsers": 1.0,
    "sessions": 1.0
+  },
+  {
+   "date": "2026-12-22",
+   "activeUsers": 1.0,
+   "sessions": 1.0
   }
  ],
  "daily_mean7": [
@@ -771,6 +776,7 @@
   2.57,
   2.57,
   2.71,
+  2.43,
   2.43
  ],
  "geo_country": [
@@ -1203,28 +1209,28 @@
  "events": [
   {
    "name": "page_view",
-   "count": 432.0,
-   "users": 206.0
+   "count": 428.0,
+   "users": 202.0
   },
   {
    "name": "session_start",
-   "count": 398.0,
-   "users": 193.0
+   "count": 391.0,
+   "users": 189.0
   },
   {
    "name": "scroll",
-   "count": 381.0,
-   "users": 175.0
+   "count": 378.0,
+   "users": 171.0
   },
   {
    "name": "user_engagement",
-   "count": 226.0,
-   "users": 98.0
+   "count": 222.0,
+   "users": 95.0
   },
   {
    "name": "first_visit",
-   "count": 167.0,
-   "users": 167.0
+   "count": 163.0,
+   "users": 163.0
   }
  ]
 }
