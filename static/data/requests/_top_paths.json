@@ -1,46 +1,46 @@
 {
  "erddap.calcofi.io": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "top_paths": [
    {
-    "path": "/erddap/tabledap/swfsc_ichthyo.html",
-    "n": 90
+    "path": "/erddap/tabledap/sccoos_ifcb-ctd.html",
+    "n": 135
    },
    {
-    "path": "/erddap/images/QuestionMark.png",
-    "n": 75
-   },
-   {
-    "path": "/erddap/images/envelope.gif",
-    "n": 70
-   },
-   {
-    "path": "/erddap/images/external.png",
-    "n": 69
-   },
-   {
-    "path": "/erddap/index.html",
-    "n": 56
-   },
-   {
-    "path": "/erddap/tabledap/swfsc_ichthyo.subset",
-    "n": 49
-   },
-   {
-    "path": "/erddap/tabledap/farallon_bird-mammal.html",
-    "n": 32
-   },
-   {
-    "path": "/erddap/tabledap/swfsc_ichthyo.graph",
-    "n": 32
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_ctd-cast.graph",
-    "n": 28
+    "path": "/erddap/tabledap/sccoos_ifcb-ctd.graph",
+    "n": 121
    },
    {
     "path": "/erddap/subscriptions/add.html",
-    "n": 28
+    "n": 118
+   },
+   {
+    "path": "/erddap/tabledap/sccoos_ifcb-ctd.subset",
+    "n": 118
+   },
+   {
+    "path": "/erddap/tabledap/swfsc_ichthyo.html",
+    "n": 92
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_ctd_thin.nc",
+    "n": 89
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_ctd_measurement.nc",
+    "n": 87
+   },
+   {
+    "path": "/erddap/tabledap/cce-lter_euphausiids.nc",
+    "n": 84
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_ctd-derived.nc",
+    "n": 83
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_phyllosoma_attribute.nc",
+    "n": 82
    }
   ]
  },
@@ -107,47 +107,47 @@
   ]
  },
  "storage.calcofi.io": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "top_paths": [
    {
     "path": "/",
-    "n": 53
+    "n": 61
    },
    {
     "path": "/robots.txt",
-    "n": 25
-   },
-   {
-    "path": "/.git/config",
-    "n": 11
-   },
-   {
-    "path": "/appsettings.json",
-    "n": 10
-   },
-   {
-    "path": "/docker-compose.yml",
-    "n": 10
-   },
-   {
-    "path": "/openapi.json",
-    "n": 10
-   },
-   {
-    "path": "/env.js",
-    "n": 9
+    "n": 49
    },
    {
     "path": "/.env",
-    "n": 8
-   },
-   {
-    "path": "/config.js",
-    "n": 8
+    "n": 20
    },
    {
     "path": "/config.json",
-    "n": 8
+    "n": 20
+   },
+   {
+    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
+    "n": 18
+   },
+   {
+    "path": "/openapi.json",
+    "n": 18
+   },
+   {
+    "path": "/config.js",
+    "n": 18
+   },
+   {
+    "path": "/env.js",
+    "n": 18
+   },
+   {
+    "path": "/.git/config",
+    "n": 18
+   },
+   {
+    "path": "/appsettings.json",
+    "n": 18
    }
   ]
  },
