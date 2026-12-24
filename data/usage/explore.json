@@ -6,57 +6,57 @@
  "status": true,
  "has_data": true,
  "first_day": "2026-08-28",
- "last_day": "2026-12-22",
+ "last_day": "2026-12-23",
  "users_exact": true,
  "totals_28d": {
-  "activeUsers": 1394.0,
+  "activeUsers": 1393.0,
   "newUsers": 1376.0,
-  "sessions": 1536.0,
-  "engagedSessions": 210.0,
-  "screenPageViews": 4040.0,
-  "eventCount": 7671.0,
-  "userEngagementDuration": 36888.0,
-  "avgEngagementSeconds": 26.5,
+  "sessions": 1530.0,
+  "engagedSessions": 206.0,
+  "screenPageViews": 3926.0,
+  "eventCount": 7534.0,
+  "userEngagementDuration": 36427.0,
+  "avgEngagementSeconds": 26.2,
   "engagedSessionRate": 0.1,
-  "viewsPerUser": 2.9,
-  "start": "2026-11-25",
-  "end": "2026-12-22"
+  "viewsPerUser": 2.8,
+  "start": "2026-11-26",
+  "end": "2026-12-23"
  },
  "delta_28d": {
   "activeUsers": -68.1,
-  "sessions": -67.2,
-  "engagedSessions": -77.5,
-  "avgEngagementSeconds": 48.9,
-  "screenPageViews": -60.7
+  "sessions": -67.3,
+  "engagedSessions": -78.0,
+  "avgEngagementSeconds": 45.6,
+  "screenPageViews": -62.2
  },
  "mostly_automated": false,
  "totals_365d": {
-  "activeUsers": 5954.0,
-  "newUsers": 5922.0,
-  "sessions": 6759.0,
-  "engagedSessions": 1486.0,
-  "screenPageViews": 20126.0,
-  "eventCount": 36579.0,
-  "userEngagementDuration": 169715.0,
-  "avgEngagementSeconds": 28.5,
+  "activeUsers": 5955.0,
+  "newUsers": 5923.0,
+  "sessions": 6758.0,
+  "engagedSessions": 1488.0,
+  "screenPageViews": 20192.0,
+  "eventCount": 36662.0,
+  "userEngagementDuration": 171006.0,
+  "avgEngagementSeconds": 28.7,
   "engagedSessionRate": 0.2,
   "viewsPerUser": 3.4,
-  "start": "2025-12-23",
-  "end": "2026-12-22"
+  "start": "2025-12-24",
+  "end": "2026-12-23"
  },
  "annual": [
   {
    "year": "2026",
    "partial": true,
-   "pulled": "2026-12-23",
-   "activeUsers": 5954.0,
-   "newUsers": 5922.0,
-   "sessions": 6759.0,
-   "engagedSessions": 1486.0,
-   "screenPageViews": 20126.0,
-   "eventCount": 36579.0,
-   "userEngagementDuration": 169715.0,
-   "avgEngagementSeconds": 28.5,
+   "pulled": "2026-12-24",
+   "activeUsers": 5955.0,
+   "newUsers": 5923.0,
+   "sessions": 6758.0,
+   "engagedSessions": 1488.0,
+   "screenPageViews": 20192.0,
+   "eventCount": 36662.0,
+   "userEngagementDuration": 171006.0,
+   "avgEngagementSeconds": 28.7,
    "engagedSessionRate": 0.2,
    "viewsPerUser": 3.4
   }
@@ -616,6 +616,11 @@
    "date": "2026-12-22",
    "activeUsers": 3.0,
    "sessions": 4.0
+  },
+  {
+   "date": "2026-12-23",
+   "activeUsers": 2.0,
+   "sessions": 3.0
   }
  ],
  "daily_mean7": [
@@ -729,7 +734,8 @@
   180.14,
   180.57,
   181.0,
-  164.71
+  164.71,
+  106.86
  ],
  "geo_country": [
   {
@@ -918,13 +924,13 @@
    "activeUsers": 11.0
   },
   {
-   "country": "Azerbaijan",
-   "countryId": "AZ",
-   "activeUsers": 10.0
-  },
-  {
    "country": "Belgium",
    "countryId": "BE",
+   "activeUsers": 11.0
+  },
+  {
+   "country": "Azerbaijan",
+   "countryId": "AZ",
    "activeUsers": 10.0
   },
   {
@@ -1687,7 +1693,7 @@
   {
    "country": "Belgium",
    "countryId": "BE",
-   "region": "Other",
+   "region": "Flanders",
    "activeUsers": 10.0
   },
   {
@@ -1979,6 +1985,12 @@
    "activeUsers": 1.0
   },
   {
+   "country": "Belgium",
+   "countryId": "BE",
+   "region": "Other",
+   "activeUsers": 1.0
+  },
+  {
    "country": "Botswana",
    "countryId": "BW",
    "region": "Other",
@@ -2084,33 +2096,33 @@
  "events": [
   {
    "name": "page_view",
-   "count": 17139.0,
-   "users": 5886.0
+   "count": 17203.0,
+   "users": 5887.0
   },
   {
    "name": "session_start",
-   "count": 6409.0,
-   "users": 5875.0
+   "count": 6410.0,
+   "users": 5876.0
   },
   {
    "name": "first_visit",
-   "count": 5854.0,
-   "users": 5850.0
+   "count": 5855.0,
+   "users": 5851.0
   },
   {
    "name": "scroll",
-   "count": 2028.0,
-   "users": 1065.0
+   "count": 2029.0,
+   "users": 1066.0
   },
   {
    "name": "user_engagement",
-   "count": 896.0,
-   "users": 173.0
+   "count": 898.0,
+   "users": 174.0
   },
   {
    "name": "export",
-   "count": 118.0,
-   "users": 25.0
+   "count": 124.0,
+   "users": 26.0
   },
   {
    "name": "cite_ack",
@@ -2124,8 +2136,8 @@
   },
   {
    "name": "click",
-   "count": 33.0,
-   "users": 12.0
+   "count": 34.0,
+   "users": 13.0
   },
   {
    "name": "feedback",

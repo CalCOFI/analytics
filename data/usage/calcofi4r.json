@@ -9,25 +9,25 @@
  "last_day": "2026-12-22",
  "users_exact": true,
  "totals_28d": {
-  "activeUsers": 126.0,
-  "newUsers": 123.0,
-  "sessions": 127.0,
+  "activeUsers": 122.0,
+  "newUsers": 119.0,
+  "sessions": 123.0,
   "engagedSessions": 6.0,
-  "screenPageViews": 126.0,
-  "eventCount": 394.0,
+  "screenPageViews": 122.0,
+  "eventCount": 382.0,
   "userEngagementDuration": 235.0,
   "avgEngagementSeconds": 1.9,
   "engagedSessionRate": 0.0,
   "viewsPerUser": 1.0,
-  "start": "2026-11-25",
-  "end": "2026-12-22"
+  "start": "2026-11-26",
+  "end": "2026-12-23"
  },
  "delta_28d": {
-  "activeUsers": -16.6,
-  "sessions": -19.1,
+  "activeUsers": -15.3,
+  "sessions": -18.0,
   "engagedSessions": -53.8,
   "avgEngagementSeconds": 35.7,
-  "screenPageViews": -21.7
+  "screenPageViews": -20.8
  },
  "mostly_automated": true,
  "totals_365d": {
@@ -41,14 +41,14 @@
   "avgEngagementSeconds": 9.5,
   "engagedSessionRate": 0.2,
   "viewsPerUser": 1.4,
-  "start": "2025-12-23",
-  "end": "2026-12-22"
+  "start": "2025-12-24",
+  "end": "2026-12-23"
  },
  "annual": [
   {
    "year": "2026",
    "partial": true,
-   "pulled": "2026-12-23",
+   "pulled": "2026-12-24",
    "activeUsers": 647.0,
    "newUsers": 632.0,
    "sessions": 775.0,
@@ -1307,7 +1307,7 @@
    "country": "Singapore",
    "countryId": "SG",
    "region": "(not set)",
-   "activeUsers": 517.0
+   "activeUsers": 519.0
   },
   {
    "country": "United States",
@@ -1379,12 +1379,6 @@
    "country": "France",
    "countryId": "FR",
    "region": "Other",
-   "activeUsers": 2.0
-  },
-  {
-   "country": "Singapore",
-   "countryId": "SG",
-   "region": "",
    "activeUsers": 2.0
   },
   {
@@ -1475,27 +1469,27 @@
  "events": [
   {
    "name": "page_view",
-   "count": 421.0,
-   "users": 384.0
+   "count": 417.0,
+   "users": 381.0
   },
   {
    "name": "session_start",
-   "count": 394.0,
-   "users": 383.0
+   "count": 390.0,
+   "users": 379.0
   },
   {
    "name": "first_visit",
-   "count": 377.0,
-   "users": 377.0
+   "count": 374.0,
+   "users": 374.0
   },
   {
    "name": "user_engagement",
-   "count": 52.0,
+   "count": 51.0,
    "users": 16.0
   },
   {
    "name": "scroll",
-   "count": 49.0,
+   "count": 48.0,
    "users": 32.0
   },
   {

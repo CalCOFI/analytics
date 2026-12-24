@@ -19,15 +19,15 @@
   "avgEngagementSeconds": 49.4,
   "engagedSessionRate": 0.6,
   "viewsPerUser": 1.1,
-  "start": "2026-11-25",
-  "end": "2026-12-22"
+  "start": "2026-11-26",
+  "end": "2026-12-23"
  },
  "delta_28d": {
   "activeUsers": -60.0,
-  "sessions": -64.6,
-  "engagedSessions": -50.0,
-  "avgEngagementSeconds": -7.8,
-  "screenPageViews": -61.7
+  "sessions": -63.8,
+  "engagedSessions": -47.4,
+  "avgEngagementSeconds": -7.7,
+  "screenPageViews": -60.9
  },
  "mostly_automated": false,
  "totals_365d": {
@@ -41,14 +41,14 @@
   "avgEngagementSeconds": 397.0,
   "engagedSessionRate": 0.7,
   "viewsPerUser": 6.4,
-  "start": "2025-12-23",
-  "end": "2026-12-22"
+  "start": "2025-12-24",
+  "end": "2026-12-23"
  },
  "annual": [
   {
    "year": "2026",
    "partial": true,
-   "pulled": "2026-12-23",
+   "pulled": "2026-12-24",
    "activeUsers": 127.0,
    "newUsers": 100.0,
    "sessions": 395.0,
@@ -700,13 +700,13 @@
    "activeUsers": 5.0
   },
   {
-   "country": "United Kingdom",
-   "countryId": "GB",
+   "country": "China",
+   "countryId": "CN",
    "activeUsers": 4.0
   },
   {
-   "country": "China",
-   "countryId": "CN",
+   "country": "United Kingdom",
+   "countryId": "GB",
    "activeUsers": 4.0
   },
   {
@@ -821,16 +821,16 @@
    "activeUsers": 5.0
   },
   {
-   "country": "United Kingdom",
-   "countryId": "GB",
+   "country": "China",
+   "countryId": "CN",
    "region": "Other",
    "activeUsers": 4.0
   },
   {
-   "country": "China",
-   "countryId": "CN",
+   "country": "United Kingdom",
+   "countryId": "GB",
    "region": "Other",
-   "activeUsers": 3.0
+   "activeUsers": 4.0
   },
   {
    "country": "Mexico",
@@ -872,12 +872,6 @@
    "country": "Canada",
    "countryId": "CA",
    "region": "Other",
-   "activeUsers": 1.0
-  },
-  {
-   "country": "China",
-   "countryId": "CN",
-   "region": "",
    "activeUsers": 1.0
   },
   {
@@ -944,48 +938,48 @@
  "events": [
   {
    "name": "session_start",
-   "count": 179.0,
-   "users": 75.0
+   "count": 175.0,
+   "users": 74.0
   },
   {
    "name": "page_view",
-   "count": 111.0,
-   "users": 75.0
+   "count": 109.0,
+   "users": 74.0
   },
   {
    "name": "filter_submit",
-   "count": 105.0,
-   "users": 26.0
+   "count": 92.0,
+   "users": 25.0
   },
   {
    "name": "map_query_env",
-   "count": 105.0,
-   "users": 26.0
+   "count": 92.0,
+   "users": 25.0
   },
   {
    "name": "map_query_sp",
-   "count": 105.0,
-   "users": 26.0
+   "count": 92.0,
+   "users": 25.0
   },
   {
    "name": "scroll",
-   "count": 93.0,
-   "users": 69.0
+   "count": 91.0,
+   "users": 68.0
   },
   {
    "name": "start_tour",
-   "count": 79.0,
-   "users": 57.0
+   "count": 77.0,
+   "users": 56.0
   },
   {
    "name": "first_visit",
-   "count": 66.0,
-   "users": 65.0
+   "count": 65.0,
+   "users": 64.0
   },
   {
    "name": "user_engagement",
-   "count": 48.0,
-   "users": 30.0
+   "count": 46.0,
+   "users": 29.0
   },
   {
    "name": "select_tab",
@@ -993,14 +987,14 @@
    "users": 15.0
   },
   {
-   "name": "select_agg_unit",
-   "count": 24.0,
-   "users": 5.0
+   "name": "filter_no_results",
+   "count": 13.0,
+   "users": 7.0
   },
   {
-   "name": "map_query_env_poly",
-   "count": 19.0,
-   "users": 5.0
+   "name": "open_filters",
+   "count": 10.0,
+   "users": 8.0
   }
  ],
  "log": {
