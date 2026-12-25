@@ -9,50 +9,50 @@
  "last_day": "2026-12-23",
  "users_exact": true,
  "totals_28d": {
-  "activeUsers": 1393.0,
-  "newUsers": 1376.0,
-  "sessions": 1531.0,
-  "engagedSessions": 207.0,
-  "screenPageViews": 3928.0,
-  "eventCount": 7537.0,
-  "userEngagementDuration": 36428.0,
-  "avgEngagementSeconds": 26.2,
+  "activeUsers": 1392.0,
+  "newUsers": 1375.0,
+  "sessions": 1529.0,
+  "engagedSessions": 205.0,
+  "screenPageViews": 3916.0,
+  "eventCount": 7520.0,
+  "userEngagementDuration": 36265.0,
+  "avgEngagementSeconds": 26.1,
   "engagedSessionRate": 0.1,
   "viewsPerUser": 2.8,
-  "start": "2026-11-26",
-  "end": "2026-12-23"
+  "start": "2026-11-27",
+  "end": "2026-12-24"
  },
  "delta_28d": {
-  "activeUsers": -68.1,
+  "activeUsers": -68.2,
   "sessions": -67.3,
-  "engagedSessions": -77.9,
-  "avgEngagementSeconds": 45.6,
-  "screenPageViews": -62.2
+  "engagedSessions": -78.0,
+  "avgEngagementSeconds": 49.1,
+  "screenPageViews": -61.5
  },
  "mostly_automated": false,
  "totals_365d": {
   "activeUsers": 5955.0,
   "newUsers": 5923.0,
-  "sessions": 6760.0,
-  "engagedSessions": 1489.0,
+  "sessions": 6761.0,
+  "engagedSessions": 1488.0,
   "screenPageViews": 20194.0,
   "eventCount": 36665.0,
   "userEngagementDuration": 171007.0,
   "avgEngagementSeconds": 28.7,
   "engagedSessionRate": 0.2,
   "viewsPerUser": 3.4,
-  "start": "2025-12-24",
-  "end": "2026-12-23"
+  "start": "2025-12-25",
+  "end": "2026-12-24"
  },
  "annual": [
   {
    "year": "2026",
    "partial": true,
-   "pulled": "2026-12-24",
+   "pulled": "2026-12-25",
    "activeUsers": 5955.0,
    "newUsers": 5923.0,
-   "sessions": 6760.0,
-   "engagedSessions": 1489.0,
+   "sessions": 6761.0,
+   "engagedSessions": 1488.0,
    "screenPageViews": 20194.0,
    "eventCount": 36665.0,
    "userEngagementDuration": 171007.0,
@@ -2096,27 +2096,27 @@
  "events": [
   {
    "name": "page_view",
-   "count": 17205.0,
-   "users": 5887.0
+   "count": 17117.0,
+   "users": 5886.0
   },
   {
    "name": "session_start",
-   "count": 6411.0,
+   "count": 6403.0,
    "users": 5876.0
   },
   {
    "name": "first_visit",
-   "count": 5855.0,
-   "users": 5851.0
+   "count": 5854.0,
+   "users": 5850.0
   },
   {
    "name": "scroll",
-   "count": 2029.0,
-   "users": 1066.0
+   "count": 2023.0,
+   "users": 1065.0
   },
   {
    "name": "user_engagement",
-   "count": 898.0,
+   "count": 894.0,
    "users": 174.0
   },
   {
@@ -2126,8 +2126,8 @@
   },
   {
    "name": "cite_ack",
-   "count": 88.0,
-   "users": 82.0
+   "count": 87.0,
+   "users": 81.0
   },
   {
    "name": "view_search_results",
