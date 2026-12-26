@@ -1,45 +1,45 @@
 {
  "erddap.calcofi.io": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "top_paths": [
    {
-    "path": "/erddap/subscriptions/add.html",
-    "n": 96
+    "path": "/erddap/tabledap/swfsc_ichthyo.html",
+    "n": 117
    },
    {
-    "path": "/erddap/images/envelope.gif",
-    "n": 60
-   },
-   {
-    "path": "/erddap/images/external.png",
-    "n": 60
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_bottle.csv",
-    "n": 58
+    "path": "/erddap/tabledap/calcofi_phytoplankton.html",
+    "n": 73
    },
    {
     "path": "/erddap/index.html",
-    "n": 57
-   },
-   {
-    "path": "/erddap/tabledap/swfsc_ichthyo.html",
-    "n": 50
-   },
-   {
-    "path": "/robots.txt",
-    "n": 50
+    "n": 55
    },
    {
     "path": "/erddap/tabledap/swfsc_ichthyo.graph",
-    "n": 47
+    "n": 53
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_ctd-cast.html",
+    "n": 51
+   },
+   {
+    "path": "/erddap/tabledap/cce-lter_euphausiids.html",
+    "n": 48
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_bottle.html",
+    "n": 46
    },
    {
     "path": "/erddap/tabledap/swfsc_ichthyo.subset",
+    "n": 45
+   },
+   {
+    "path": "/erddap/subscriptions/add.html",
     "n": 41
    },
    {
-    "path": "/favicon.ico",
+    "path": "/robots.txt",
     "n": 39
    }
   ]
@@ -107,56 +107,56 @@
   ]
  },
  "storage.calcofi.io": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "top_paths": [
    {
     "path": "/",
-    "n": 53
+    "n": 61
    },
    {
     "path": "/robots.txt",
-    "n": 37
+    "n": 39
    },
    {
     "path": "/calcofi-db/ducklake/releases/RELEASES.html",
-    "n": 8
+    "n": 14
+   },
+   {
+    "path": "/calcofi-files-public/netcdf/sio_mesopelagic-fish/v2026.09.04/",
+    "n": 4
+   },
+   {
+    "path": "/calcofi-files-public/netcdf/cce-lter_euphausiids/v2026.09.04/",
+    "n": 3
+   },
+   {
+    "path": "/calcofi-db/ducklake-staging/tables/obs_bottle_full/cruise_key=1953-12-31CR/",
+    "n": 3
+   },
+   {
+    "path": "/.git/HEAD",
+    "n": 3
    },
    {
     "path": "/.env",
-    "n": 5
+    "n": 3
    },
    {
-    "path": "/config.json",
-    "n": 5
+    "path": "/phpinfo.php",
+    "n": 3
    },
    {
-    "path": "/favicon.ico",
-    "n": 5
-   },
-   {
-    "path": "/calcofi-db/ducklake-staging/tables/climatology/measurement_type=salinity_1_corr/8898e794b03fbdde460ff164/",
-    "n": 4
-   },
-   {
-    "path": "/.git/config",
-    "n": 4
-   },
-   {
-    "path": "/calcofi-db/erddap/",
-    "n": 4
-   },
-   {
-    "path": "/calcofi-files-public/netcdf/cce-lter_euphausiids/c2de250a8abaa0fe55335c55/cce-lter_euphausiids.nc",
+    "path": "/calcofi-db/pg/ctd_scan_raw/_issues/study=1001NH/",
     "n": 3
    }
   ]
  },
  "storage.calcofi.io:443": {
-  "date": "2026-12-21",
+  "date": "2026-12-26",
   "top_paths": [
    {
     "path": "/",
-    "n": 1
+    "n": 12
    }
   ]
  },

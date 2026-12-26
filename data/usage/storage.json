@@ -1553,67 +1553,72 @@
    },
    {
     "date": "2026-12-25",
-    "requests": 6049.0,
-    "bytes": 184482031.0
+    "requests": 15441.0,
+    "bytes": 229259905.0
+   },
+   {
+    "date": "2026-12-26",
+    "requests": 8417.0,
+    "bytes": 25597547.0
    }
   ],
   "totals_28d": {
-   "requests": 235272.0,
-   "bytes": 58735325009.0,
+   "requests": 253081.0,
+   "bytes": 58805700430.0,
    "clients": 2183.0,
-   "tool": 67495.0,
-   "browser": 167777.0
+   "tool": 76773.0,
+   "browser": 176308.0
   },
   "annual": [
    {
     "year": "2026",
     "partial": true,
-    "requests": 577010.0,
-    "bytes": 172968676863.0,
-    "tool": 258752.0,
-    "days": 150
+    "requests": 594819.0,
+    "bytes": 173039052284.0,
+    "tool": 268030.0,
+    "days": 151
    }
   ],
   "first_day": "2026-07-29",
   "top_paths": [
    {
     "path": "/",
-    "n": 53
+    "n": 61
    },
    {
     "path": "/robots.txt",
-    "n": 37
+    "n": 39
    },
    {
     "path": "/calcofi-db/ducklake/releases/RELEASES.html",
-    "n": 8
+    "n": 14
+   },
+   {
+    "path": "/calcofi-files-public/netcdf/sio_mesopelagic-fish/v2026.09.04/",
+    "n": 4
+   },
+   {
+    "path": "/calcofi-files-public/netcdf/cce-lter_euphausiids/v2026.09.04/",
+    "n": 3
+   },
+   {
+    "path": "/calcofi-db/ducklake-staging/tables/obs_bottle_full/cruise_key=1953-12-31CR/",
+    "n": 3
+   },
+   {
+    "path": "/.git/HEAD",
+    "n": 3
    },
    {
     "path": "/.env",
-    "n": 5
+    "n": 3
    },
    {
-    "path": "/config.json",
-    "n": 5
+    "path": "/phpinfo.php",
+    "n": 3
    },
    {
-    "path": "/favicon.ico",
-    "n": 5
-   },
-   {
-    "path": "/calcofi-db/ducklake-staging/tables/climatology/measurement_type=salinity_1_corr/8898e794b03fbdde460ff164/",
-    "n": 4
-   },
-   {
-    "path": "/.git/config",
-    "n": 4
-   },
-   {
-    "path": "/calcofi-db/erddap/",
-    "n": 4
-   },
-   {
-    "path": "/calcofi-files-public/netcdf/cce-lter_euphausiids/c2de250a8abaa0fe55335c55/cce-lter_euphausiids.nc",
+    "path": "/calcofi-db/pg/ctd_scan_raw/_issues/study=1001NH/",
     "n": 3
    }
   ]
