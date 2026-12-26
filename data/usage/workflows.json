@@ -19,15 +19,15 @@
   "avgEngagementSeconds": 10.0,
   "engagedSessionRate": 0.4,
   "viewsPerUser": 1.8,
-  "start": "2026-11-27",
-  "end": "2026-12-24"
+  "start": "2026-11-28",
+  "end": "2026-12-25"
  },
  "delta_28d": {
-  "activeUsers": -16.7,
-  "sessions": -65.2,
-  "engagedSessions": -82.4,
-  "avgEngagementSeconds": -80.4,
-  "screenPageViews": -55.0
+  "activeUsers": 0.0,
+  "sessions": -61.9,
+  "engagedSessions": -81.2,
+  "avgEngagementSeconds": -81.3,
+  "screenPageViews": -50.0
  },
  "mostly_automated": false,
  "totals_365d": {
@@ -41,14 +41,14 @@
   "avgEngagementSeconds": 66.5,
   "engagedSessionRate": 0.7,
   "viewsPerUser": 4.0,
-  "start": "2025-12-25",
-  "end": "2026-12-24"
+  "start": "2025-12-26",
+  "end": "2026-12-25"
  },
  "annual": [
   {
    "year": "2026",
    "partial": true,
-   "pulled": "2026-12-25",
+   "pulled": "2026-12-26",
    "activeUsers": 29.0,
    "newUsers": 21.0,
    "sessions": 120.0,
@@ -486,7 +486,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Other",
-   "activeUsers": 13.0
+   "activeUsers": 14.0
   },
   {
    "country": "United States",
@@ -522,12 +522,6 @@
    "country": "China",
    "countryId": "CN",
    "region": "Other",
-   "activeUsers": 1.0
-  },
-  {
-   "country": "United States",
-   "countryId": "US",
-   "region": "",
    "activeUsers": 1.0
   }
  ],
