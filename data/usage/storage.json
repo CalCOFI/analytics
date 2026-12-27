@@ -19,8 +19,8 @@
   "avgEngagementSeconds": 2.1,
   "engagedSessionRate": 0.1,
   "viewsPerUser": 1.2,
-  "start": "2026-11-28",
-  "end": "2026-12-25"
+  "start": "2026-11-29",
+  "end": "2026-12-26"
  },
  "delta_28d": {
   "activeUsers": -77.3,
@@ -41,14 +41,14 @@
   "avgEngagementSeconds": 7.5,
   "engagedSessionRate": 0.2,
   "viewsPerUser": 1.6,
-  "start": "2025-12-26",
-  "end": "2026-12-25"
+  "start": "2025-12-27",
+  "end": "2026-12-26"
  },
  "annual": [
   {
    "year": "2026",
    "partial": true,
-   "pulled": "2026-12-26",
+   "pulled": "2026-12-27",
    "activeUsers": 385.0,
    "newUsers": 369.0,
    "sessions": 461.0,
@@ -655,7 +655,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Other",
-   "activeUsers": 25.0
+   "activeUsers": 26.0
   },
   {
    "country": "China",
@@ -763,12 +763,6 @@
    "country": "Taiwan",
    "countryId": "TW",
    "region": "Other",
-   "activeUsers": 1.0
-  },
-  {
-   "country": "United States",
-   "countryId": "US",
-   "region": "",
    "activeUsers": 1.0
   }
  ],
@@ -1563,11 +1557,11 @@
    }
   ],
   "totals_28d": {
-   "requests": 253081.0,
-   "bytes": 58805700430.0,
+   "requests": 250975.0,
+   "bytes": 58693313264.0,
    "clients": 2183.0,
-   "tool": 76773.0,
-   "browser": 176308.0
+   "tool": 76363.0,
+   "browser": 174612.0
   },
   "annual": [
    {
