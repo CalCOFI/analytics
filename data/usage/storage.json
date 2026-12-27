@@ -1552,67 +1552,72 @@
    },
    {
     "date": "2026-12-26",
-    "requests": 8417.0,
-    "bytes": 25597547.0
+    "requests": 17531.0,
+    "bytes": 93747724.0
+   },
+   {
+    "date": "2026-12-27",
+    "requests": 4396.0,
+    "bytes": 975306483.0
    }
   ],
   "totals_28d": {
-   "requests": 250975.0,
-   "bytes": 58693313264.0,
+   "requests": 264485.0,
+   "bytes": 59736769924.0,
    "clients": 2183.0,
-   "tool": 76363.0,
-   "browser": 174612.0
+   "tool": 80184.0,
+   "browser": 184301.0
   },
   "annual": [
    {
     "year": "2026",
     "partial": true,
-    "requests": 594819.0,
-    "bytes": 173039052284.0,
-    "tool": 268030.0,
-    "days": 151
+    "requests": 608329.0,
+    "bytes": 174082508944.0,
+    "tool": 271851.0,
+    "days": 152
    }
   ],
   "first_day": "2026-07-29",
   "top_paths": [
    {
     "path": "/",
-    "n": 61
+    "n": 51
    },
    {
     "path": "/robots.txt",
-    "n": 39
+    "n": 33
    },
    {
     "path": "/calcofi-db/ducklake/releases/RELEASES.html",
-    "n": 14
+    "n": 5
    },
    {
-    "path": "/calcofi-files-public/netcdf/sio_mesopelagic-fish/v2026.09.04/",
+    "path": "/favicon.ico",
     "n": 4
    },
    {
-    "path": "/calcofi-files-public/netcdf/cce-lter_euphausiids/v2026.09.04/",
+    "path": "/calcofi-db/publish/ichthyo/",
     "n": 3
    },
    {
-    "path": "/calcofi-db/ducklake-staging/tables/obs_bottle_full/cruise_key=1953-12-31CR/",
+    "path": "/calcofi-files-public/archive/2026-02-02_121557/calcofi.org/ctd-cast/download/20-0401JD_CTDFinalQC/csvs-plots/orig/",
     "n": 3
    },
    {
-    "path": "/.git/HEAD",
+    "path": "/calcofi-db/ducklake-staging/tables/climatology/measurement_type=c14_dark/f865ecf52cbe2b3b63a38ec4/",
     "n": 3
    },
    {
-    "path": "/.env",
+    "path": "/calcofi-files-public/archive/sio/",
     "n": 3
    },
    {
-    "path": "/phpinfo.php",
+    "path": "/calcofi-db/ducklake-staging/tables/climatology/measurement_type=dynamic_height/630d72f9ef295d85fe3822bd/",
     "n": 3
    },
    {
-    "path": "/calcofi-db/pg/ctd_scan_raw/_issues/study=1001NH/",
+    "path": "/calcofi-files-public/archive/2026-02-02_121557/calcofi.org/ctd-cast/download/20-1008NH_CTDFinalQC/csvs-plots/",
     "n": 3
    }
   ]

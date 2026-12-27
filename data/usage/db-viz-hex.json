@@ -6,41 +6,41 @@
  "status": true,
  "has_data": true,
  "first_day": "2026-07-01",
- "last_day": "2026-12-22",
+ "last_day": "2026-12-26",
  "users_exact": true,
  "totals_28d": {
-  "activeUsers": 14.0,
-  "newUsers": 9.0,
-  "sessions": 15.0,
+  "activeUsers": 16.0,
+  "newUsers": 11.0,
+  "sessions": 17.0,
   "engagedSessions": 10.0,
-  "screenPageViews": 16.0,
-  "eventCount": 139.0,
+  "screenPageViews": 18.0,
+  "eventCount": 149.0,
   "userEngagementDuration": 790.0,
-  "avgEngagementSeconds": 56.4,
-  "engagedSessionRate": 0.7,
+  "avgEngagementSeconds": 49.4,
+  "engagedSessionRate": 0.6,
   "viewsPerUser": 1.1,
   "start": "2026-11-29",
   "end": "2026-12-26"
  },
  "delta_28d": {
-  "activeUsers": -58.8,
-  "sessions": -62.5,
+  "activeUsers": -52.9,
+  "sessions": -57.5,
   "engagedSessions": -23.1,
-  "avgEngagementSeconds": 50.0,
-  "screenPageViews": -60.0
+  "avgEngagementSeconds": 31.4,
+  "screenPageViews": -55.0
  },
  "mostly_automated": false,
  "totals_365d": {
-  "activeUsers": 127.0,
-  "newUsers": 100.0,
-  "sessions": 395.0,
+  "activeUsers": 129.0,
+  "newUsers": 102.0,
+  "sessions": 397.0,
   "engagedSessions": 268.0,
-  "screenPageViews": 817.0,
-  "eventCount": 5990.0,
+  "screenPageViews": 819.0,
+  "eventCount": 6000.0,
   "userEngagementDuration": 50416.0,
-  "avgEngagementSeconds": 397.0,
+  "avgEngagementSeconds": 390.8,
   "engagedSessionRate": 0.7,
-  "viewsPerUser": 6.4,
+  "viewsPerUser": 6.3,
   "start": "2025-12-27",
   "end": "2026-12-26"
  },
@@ -49,16 +49,16 @@
    "year": "2026",
    "partial": true,
    "pulled": "2026-12-27",
-   "activeUsers": 127.0,
-   "newUsers": 100.0,
-   "sessions": 395.0,
+   "activeUsers": 129.0,
+   "newUsers": 102.0,
+   "sessions": 397.0,
    "engagedSessions": 268.0,
-   "screenPageViews": 817.0,
-   "eventCount": 5990.0,
+   "screenPageViews": 819.0,
+   "eventCount": 6000.0,
    "userEngagementDuration": 50416.0,
-   "avgEngagementSeconds": 397.0,
+   "avgEngagementSeconds": 390.8,
    "engagedSessionRate": 0.7,
-   "viewsPerUser": 6.4
+   "viewsPerUser": 6.3
   }
  ],
  "daily": [
@@ -576,6 +576,11 @@
    "date": "2026-12-22",
    "activeUsers": 2.0,
    "sessions": 2.0
+  },
+  {
+   "date": "2026-12-26",
+   "activeUsers": 2.0,
+   "sessions": 2.0
   }
  ],
  "daily_mean7": [
@@ -681,7 +686,8 @@
   1.43,
   1.43,
   1.29,
-  1.43
+  1.43,
+  1.29
  ],
  "geo_country": [
   {
@@ -695,14 +701,14 @@
    "activeUsers": 14.0
   },
   {
+   "country": "China",
+   "countryId": "CN",
+   "activeUsers": 6.0
+  },
+  {
    "country": "Singapore",
    "countryId": "SG",
    "activeUsers": 5.0
-  },
-  {
-   "country": "China",
-   "countryId": "CN",
-   "activeUsers": 4.0
   },
   {
    "country": "United Kingdom",
@@ -815,16 +821,16 @@
    "activeUsers": 14.0
   },
   {
-   "country": "Singapore",
-   "countryId": "SG",
+   "country": "China",
+   "countryId": "CN",
    "region": "Other",
    "activeUsers": 5.0
   },
   {
-   "country": "China",
-   "countryId": "CN",
+   "country": "Singapore",
+   "countryId": "SG",
    "region": "Other",
-   "activeUsers": 4.0
+   "activeUsers": 5.0
   },
   {
    "country": "United Kingdom",
@@ -872,6 +878,12 @@
    "country": "Canada",
    "countryId": "CA",
    "region": "Other",
+   "activeUsers": 1.0
+  },
+  {
+   "country": "China",
+   "countryId": "CN",
+   "region": "",
    "activeUsers": 1.0
   },
   {
@@ -938,13 +950,18 @@
  "events": [
   {
    "name": "session_start",
-   "count": 175.0,
-   "users": 74.0
+   "count": 178.0,
+   "users": 76.0
   },
   {
    "name": "page_view",
-   "count": 109.0,
-   "users": 74.0
+   "count": 111.0,
+   "users": 76.0
+  },
+  {
+   "name": "scroll",
+   "count": 93.0,
+   "users": 70.0
   },
   {
    "name": "filter_submit",
@@ -962,19 +979,14 @@
    "users": 25.0
   },
   {
-   "name": "scroll",
-   "count": 91.0,
-   "users": 68.0
-  },
-  {
    "name": "start_tour",
-   "count": 77.0,
-   "users": 56.0
+   "count": 78.0,
+   "users": 57.0
   },
   {
    "name": "first_visit",
-   "count": 65.0,
-   "users": 64.0
+   "count": 67.0,
+   "users": 66.0
   },
   {
    "name": "user_engagement",
