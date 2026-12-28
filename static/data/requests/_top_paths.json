@@ -1,63 +1,63 @@
 {
  "erddap.calcofi.io": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "top_paths": [
    {
-    "path": "/erddap/subscriptions/add.html",
-    "n": 103
+    "path": "/erddap/tabledap/swfsc_ichthyo.html",
+    "n": 214
    },
    {
-    "path": "/erddap/tabledap/swfsc_ichthyo.html",
-    "n": 56
+    "path": "/erddap/tabledap/calcofi_phytoplankton.html",
+    "n": 112
    },
    {
     "path": "/erddap/index.html",
-    "n": 54
-   },
-   {
-    "path": "/erddap/tabledap/swfsc_ichthyo.subset",
-    "n": 54
-   },
-   {
-    "path": "/erddap/images/QuestionMark.png",
-    "n": 47
-   },
-   {
-    "path": "/erddap/tabledap/swfsc_ichthyo.graph",
-    "n": 46
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_ctd-cast.subset",
-    "n": 36
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_bottle.html",
-    "n": 35
+    "n": 58
    },
    {
     "path": "/robots.txt",
-    "n": 35
+    "n": 48
    },
    {
-    "path": "/erddap/images/external.png",
-    "n": 34
+    "path": "/erddap/tabledap/sccoos_ifcb-ctd.html",
+    "n": 47
+   },
+   {
+    "path": "/erddap/tabledap/farallon_bird-mammal.html",
+    "n": 47
+   },
+   {
+    "path": "/erddap/images/wz_tooltip.js",
+    "n": 38
+   },
+   {
+    "path": "/erddap/images/envelope.gif",
+    "n": 29
+   },
+   {
+    "path": "/erddap/tabledap/swfsc_ichthyo.subset",
+    "n": 26
+   },
+   {
+    "path": "/erddap/tabledap/swfsc_ichthyo.graph",
+    "n": 26
    }
   ]
  },
  "erddap.calcofi.io:443": {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "top_paths": [
    {
     "path": "/",
-    "n": 7
+    "n": 6
    },
    {
     "path": "/erddap",
-    "n": 7
+    "n": 6
    },
    {
     "path": "/erddap/index.html",
-    "n": 7
+    "n": 6
    }
   ]
  },
@@ -107,47 +107,47 @@
   ]
  },
  "storage.calcofi.io": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "top_paths": [
    {
     "path": "/",
-    "n": 51
+    "n": 70
    },
    {
     "path": "/robots.txt",
-    "n": 33
+    "n": 46
    },
    {
-    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
-    "n": 5
+    "path": "/calcofi-db/ducklake-staging/tables/obs_env/measurement_type=nitrite/5322e7d97d6c0d99ac9d2f1c/",
+    "n": 13
    },
    {
     "path": "/favicon.ico",
-    "n": 4
+    "n": 8
    },
    {
-    "path": "/calcofi-db/publish/ichthyo/",
-    "n": 3
+    "path": "/config.js",
+    "n": 7
    },
    {
-    "path": "/calcofi-files-public/archive/2026-02-02_121557/calcofi.org/ctd-cast/download/20-0401JD_CTDFinalQC/csvs-plots/orig/",
-    "n": 3
+    "path": "/config.json",
+    "n": 7
    },
    {
-    "path": "/calcofi-db/ducklake-staging/tables/climatology/measurement_type=c14_dark/f865ecf52cbe2b3b63a38ec4/",
-    "n": 3
+    "path": "/env.js",
+    "n": 7
    },
    {
-    "path": "/calcofi-files-public/archive/sio/",
-    "n": 3
+    "path": "/.env",
+    "n": 7
    },
    {
-    "path": "/calcofi-db/ducklake-staging/tables/climatology/measurement_type=dynamic_height/630d72f9ef295d85fe3822bd/",
-    "n": 3
+    "path": "/openapi.json",
+    "n": 7
    },
    {
-    "path": "/calcofi-files-public/archive/2026-02-02_121557/calcofi.org/ctd-cast/download/20-1008NH_CTDFinalQC/csvs-plots/",
-    "n": 3
+    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
+    "n": 7
    }
   ]
  },
