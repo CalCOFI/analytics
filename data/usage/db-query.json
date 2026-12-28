@@ -19,15 +19,15 @@
   "avgEngagementSeconds": 117.8,
   "engagedSessionRate": 0.1,
   "viewsPerUser": 1.4,
-  "start": "2026-11-29",
-  "end": "2026-12-26"
+  "start": "2026-11-30",
+  "end": "2026-12-27"
  },
  "delta_28d": {
-  "activeUsers": -35.7,
-  "sessions": -41.0,
+  "activeUsers": -34.8,
+  "sessions": -40.3,
   "engagedSessions": -73.3,
-  "avgEngagementSeconds": 631.7,
-  "screenPageViews": -25.0
+  "avgEngagementSeconds": 622.7,
+  "screenPageViews": -24.1
  },
  "mostly_automated": false,
  "totals_365d": {
@@ -41,14 +41,14 @@
   "avgEngagementSeconds": 53.4,
   "engagedSessionRate": 0.3,
   "viewsPerUser": 1.7,
-  "start": "2025-12-27",
-  "end": "2026-12-26"
+  "start": "2025-12-28",
+  "end": "2026-12-27"
  },
  "annual": [
   {
    "year": "2026",
    "partial": true,
-   "pulled": "2026-12-27",
+   "pulled": "2026-12-28",
    "activeUsers": 230.0,
    "newUsers": 217.0,
    "sessions": 334.0,
@@ -1005,53 +1005,53 @@
  "events": [
   {
    "name": "page_view",
-   "count": 244.0,
-   "users": 195.0
+   "count": 240.0,
+   "users": 194.0
   },
   {
    "name": "scroll",
-   "count": 226.0,
-   "users": 178.0
+   "count": 222.0,
+   "users": 177.0
   },
   {
    "name": "query_view",
-   "count": 207.0,
-   "users": 135.0
+   "count": 202.0,
+   "users": 134.0
   },
   {
    "name": "session_start",
-   "count": 202.0,
-   "users": 191.0
+   "count": 201.0,
+   "users": 190.0
   },
   {
    "name": "first_visit",
-   "count": 184.0,
-   "users": 184.0
+   "count": 183.0,
+   "users": 183.0
   },
   {
    "name": "query_run",
-   "count": 182.0,
-   "users": 88.0
-  },
-  {
-   "name": "query_success",
-   "count": 125.0,
-   "users": 46.0
+   "count": 160.0,
+   "users": 86.0
   },
   {
    "name": "query_from_url",
-   "count": 122.0,
-   "users": 108.0
+   "count": 120.0,
+   "users": 107.0
+  },
+  {
+   "name": "query_success",
+   "count": 106.0,
+   "users": 44.0
   },
   {
    "name": "user_engagement",
-   "count": 88.0,
+   "count": 83.0,
    "users": 47.0
   },
   {
    "name": "query_error",
-   "count": 29.0,
-   "users": 21.0
+   "count": 26.0,
+   "users": 20.0
   },
   {
    "name": "download",

@@ -19,21 +19,21 @@
   "avgEngagementSeconds": 3.4,
   "engagedSessionRate": 0.1,
   "viewsPerUser": 1.1,
-  "start": "2026-11-29",
-  "end": "2026-12-26"
+  "start": "2026-11-30",
+  "end": "2026-12-27"
  },
  "delta_28d": {
-  "activeUsers": -97.6,
-  "sessions": -97.5,
-  "engagedSessions": -93.7,
+  "activeUsers": -97.0,
+  "sessions": -97.0,
+  "engagedSessions": -91.8,
   "avgEngagementSeconds": 1600.0,
-  "screenPageViews": -97.4
+  "screenPageViews": -96.9
  },
  "mostly_automated": false,
  "totals_365d": {
   "activeUsers": 9448.0,
   "newUsers": 9455.0,
-  "sessions": 9475.0,
+  "sessions": 9472.0,
   "engagedSessions": 530.0,
   "screenPageViews": 10093.0,
   "eventCount": 31493.0,
@@ -41,17 +41,17 @@
   "avgEngagementSeconds": 0.9,
   "engagedSessionRate": 0.1,
   "viewsPerUser": 1.1,
-  "start": "2025-12-27",
-  "end": "2026-12-26"
+  "start": "2025-12-28",
+  "end": "2026-12-27"
  },
  "annual": [
   {
    "year": "2026",
    "partial": true,
-   "pulled": "2026-12-27",
+   "pulled": "2026-12-28",
    "activeUsers": 9448.0,
    "newUsers": 9455.0,
-   "sessions": 9475.0,
+   "sessions": 9472.0,
    "engagedSessions": 530.0,
    "screenPageViews": 10093.0,
    "eventCount": 31493.0,
@@ -789,7 +789,7 @@
   {
    "country": "Singapore",
    "countryId": "SG",
-   "activeUsers": 8615.0
+   "activeUsers": 8614.0
   },
   {
    "country": "China",
@@ -1058,7 +1058,7 @@
    "country": "China",
    "countryId": "CN",
    "region": "(not set)",
-   "activeUsers": 229.0
+   "activeUsers": 230.0
   },
   {
    "country": "China",
@@ -1319,12 +1319,6 @@
    "activeUsers": 1.0
   },
   {
-   "country": "China",
-   "countryId": "CN",
-   "region": "",
-   "activeUsers": 1.0
-  },
-  {
    "country": "Costa Rica",
    "countryId": "CR",
    "region": "Other",
@@ -1397,12 +1391,6 @@
    "activeUsers": 1.0
   },
   {
-   "country": "Singapore",
-   "countryId": "SG",
-   "region": "",
-   "activeUsers": 1.0
-  },
-  {
    "country": "South Africa",
    "countryId": "ZA",
    "region": "Other",
@@ -1436,12 +1424,12 @@
  "events": [
   {
    "name": "page_view",
-   "count": 9859.0,
+   "count": 9857.0,
    "users": 9395.0
   },
   {
    "name": "session_start",
-   "count": 9425.0,
+   "count": 9424.0,
    "users": 9374.0
   },
   {
@@ -1451,18 +1439,18 @@
   },
   {
    "name": "scroll",
-   "count": 1776.0,
-   "users": 1529.0
+   "count": 1775.0,
+   "users": 1528.0
   },
   {
    "name": "user_engagement",
-   "count": 345.0,
-   "users": 100.0
+   "count": 342.0,
+   "users": 99.0
   },
   {
    "name": "form_start",
-   "count": 55.0,
-   "users": 15.0
+   "count": 54.0,
+   "users": 14.0
   },
   {
    "name": "click",
@@ -2239,11 +2227,11 @@
    }
   ],
   "totals_28d": {
-   "requests": 193701.0,
-   "bytes": 82217136269.0,
+   "requests": 189856.0,
+   "bytes": 82116602707.0,
    "clients": 4841.0,
-   "tool": 79644.0,
-   "browser": 114057.0
+   "tool": 78890.0,
+   "browser": 110966.0
   },
   "annual": [
    {

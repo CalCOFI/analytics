@@ -19,8 +19,8 @@
   "avgEngagementSeconds": 0.0,
   "engagedSessionRate": 0.0,
   "viewsPerUser": 1.0,
-  "start": "2026-11-29",
-  "end": "2026-12-26"
+  "start": "2026-11-30",
+  "end": "2026-12-27"
  },
  "delta_28d": {
   "activeUsers": -90.9,
@@ -41,14 +41,14 @@
   "avgEngagementSeconds": 17.3,
   "engagedSessionRate": 0.7,
   "viewsPerUser": 3.0,
-  "start": "2025-12-27",
-  "end": "2026-12-26"
+  "start": "2025-12-28",
+  "end": "2026-12-27"
  },
  "annual": [
   {
    "year": "2026",
    "partial": true,
-   "pulled": "2026-12-27",
+   "pulled": "2026-12-28",
    "activeUsers": 19.0,
    "newUsers": 14.0,
    "sessions": 26.0,
@@ -284,13 +284,13 @@
  "events": [
   {
    "name": "page_view",
-   "count": 23.0,
-   "users": 14.0
+   "count": 20.0,
+   "users": 13.0
   },
   {
    "name": "session_start",
-   "count": 14.0,
-   "users": 14.0
+   "count": 13.0,
+   "users": 13.0
   },
   {
    "name": "first_visit",
@@ -299,13 +299,13 @@
   },
   {
    "name": "scroll",
-   "count": 8.0,
-   "users": 8.0
+   "count": 7.0,
+   "users": 7.0
   },
   {
    "name": "user_engagement",
-   "count": 2.0,
-   "users": 2.0
+   "count": 1.0,
+   "users": 1.0
   }
  ]
 }
