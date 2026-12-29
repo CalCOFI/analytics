@@ -2233,67 +2233,72 @@
    },
    {
     "date": "2026-12-28",
-    "requests": 2244.0,
-    "bytes": 39568800.0
+    "requests": 7767.0,
+    "bytes": 121246500.0
+   },
+   {
+    "date": "2026-12-29",
+    "requests": 2571.0,
+    "bytes": 46097414.0
    }
   ],
   "totals_28d": {
-   "requests": 182127.0,
-   "bytes": 81917604157.0,
+   "requests": 190221.0,
+   "bytes": 82045379271.0,
    "clients": 4841.0,
-   "tool": 79714.0,
-   "browser": 102413.0
+   "tool": 82627.0,
+   "browser": 107594.0
   },
   "annual": [
    {
     "year": "2026",
     "partial": true,
-    "requests": 654962.0,
-    "bytes": 95717965399.0,
-    "tool": 349867.0,
-    "days": 153
+    "requests": 663056.0,
+    "bytes": 95845740513.0,
+    "tool": 352780.0,
+    "days": 154
    }
   ],
   "first_day": "2026-07-29",
   "top_paths": [
    {
     "path": "/erddap/tabledap/swfsc_ichthyo.html",
-    "n": 214
-   },
-   {
-    "path": "/erddap/tabledap/calcofi_phytoplankton.html",
-    "n": 112
-   },
-   {
-    "path": "/erddap/index.html",
-    "n": 58
-   },
-   {
-    "path": "/robots.txt",
-    "n": 48
-   },
-   {
-    "path": "/erddap/tabledap/sccoos_ifcb-ctd.html",
-    "n": 47
+    "n": 74
    },
    {
     "path": "/erddap/tabledap/farallon_bird-mammal.html",
-    "n": 47
+    "n": 61
    },
    {
-    "path": "/erddap/images/wz_tooltip.js",
-    "n": 38
+    "path": "/robots.txt",
+    "n": 59
    },
    {
-    "path": "/erddap/images/envelope.gif",
-    "n": 29
-   },
-   {
-    "path": "/erddap/tabledap/swfsc_ichthyo.subset",
-    "n": 26
+    "path": "/erddap/index.html",
+    "n": 55
    },
    {
     "path": "/erddap/tabledap/swfsc_ichthyo.graph",
+    "n": 51
+   },
+   {
+    "path": "/favicon.ico",
+    "n": 45
+   },
+   {
+    "path": "/erddap/images/QuestionMark.png",
+    "n": 31
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_bottle.csv",
+    "n": 31
+   },
+   {
+    "path": "/erddap/tabledap/calcofi_bottle.graph",
+    "n": 28
+   },
+   {
+    "path": "/erddap/tabledap/swfsc_ichthyo.subset",
     "n": 26
    }
   ]

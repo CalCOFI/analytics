@@ -11,12 +11,12 @@
  "totals_28d": {
   "activeUsers": 1341.0,
   "newUsers": 1325.0,
-  "sessions": 1469.0,
-  "engagedSessions": 198.0,
-  "screenPageViews": 3716.0,
-  "eventCount": 7141.0,
-  "userEngagementDuration": 32774.0,
-  "avgEngagementSeconds": 24.4,
+  "sessions": 1470.0,
+  "engagedSessions": 199.0,
+  "screenPageViews": 3725.0,
+  "eventCount": 7156.0,
+  "userEngagementDuration": 32805.0,
+  "avgEngagementSeconds": 24.5,
   "engagedSessionRate": 0.1,
   "viewsPerUser": 2.8,
   "start": "2026-12-01",
@@ -25,19 +25,19 @@
  "delta_28d": {
   "activeUsers": -69.7,
   "sessions": -68.9,
-  "engagedSessions": -78.9,
-  "avgEngagementSeconds": 36.3,
-  "screenPageViews": -63.6
+  "engagedSessions": -78.8,
+  "avgEngagementSeconds": 36.9,
+  "screenPageViews": -63.5
  },
  "mostly_automated": false,
  "totals_365d": {
   "activeUsers": 5964.0,
   "newUsers": 5932.0,
   "sessions": 6774.0,
-  "engagedSessions": 1499.0,
-  "screenPageViews": 20274.0,
-  "eventCount": 36791.0,
-  "userEngagementDuration": 172066.0,
+  "engagedSessions": 1500.0,
+  "screenPageViews": 20283.0,
+  "eventCount": 36806.0,
+  "userEngagementDuration": 172097.0,
   "avgEngagementSeconds": 28.9,
   "engagedSessionRate": 0.2,
   "viewsPerUser": 3.4,
@@ -52,10 +52,10 @@
    "activeUsers": 5964.0,
    "newUsers": 5932.0,
    "sessions": 6774.0,
-   "engagedSessions": 1499.0,
-   "screenPageViews": 20274.0,
-   "eventCount": 36791.0,
-   "userEngagementDuration": 172066.0,
+   "engagedSessions": 1500.0,
+   "screenPageViews": 20283.0,
+   "eventCount": 36806.0,
+   "userEngagementDuration": 172097.0,
    "avgEngagementSeconds": 28.9,
    "engagedSessionRate": 0.2,
    "viewsPerUser": 3.4
@@ -635,7 +635,7 @@
   {
    "date": "2026-12-28",
    "activeUsers": 5.0,
-   "sessions": 5.0
+   "sessions": 6.0
   }
  ],
  "daily_mean7": [
@@ -2114,12 +2114,12 @@
  "events": [
   {
    "name": "page_view",
-   "count": 17068.0,
+   "count": 17077.0,
    "users": 5894.0
   },
   {
    "name": "session_start",
-   "count": 6408.0,
+   "count": 6409.0,
    "users": 5883.0
   },
   {
@@ -2129,13 +2129,13 @@
   },
   {
    "name": "scroll",
-   "count": 2029.0,
+   "count": 2033.0,
    "users": 1072.0
   },
   {
    "name": "user_engagement",
-   "count": 893.0,
-   "users": 178.0
+   "count": 894.0,
+   "users": 179.0
   },
   {
    "name": "export",

@@ -1574,68 +1574,73 @@
    },
    {
     "date": "2026-12-28",
-    "requests": 2288.0,
-    "bytes": 756961020.0
+    "requests": 5686.0,
+    "bytes": 3136482739.0
+   },
+   {
+    "date": "2026-12-29",
+    "requests": 2261.0,
+    "bytes": 144681846.0
    }
   ],
   "totals_28d": {
-   "requests": 268935.0,
-   "bytes": 58650337106.0,
-   "clients": 2183.0,
-   "tool": 79534.0,
-   "browser": 189401.0
+   "requests": 274594.0,
+   "bytes": 61174540671.0,
+   "clients": 3823.0,
+   "tool": 80244.0,
+   "browser": 194350.0
   },
   "annual": [
    {
     "year": "2026",
     "partial": true,
-    "requests": 616760.0,
-    "bytes": 174860193002.0,
-    "tool": 272954.0,
-    "days": 153
+    "requests": 622419.0,
+    "bytes": 177384396567.0,
+    "tool": 273664.0,
+    "days": 154
    }
   ],
   "first_day": "2026-07-29",
   "top_paths": [
    {
     "path": "/",
-    "n": 70
+    "n": 51
    },
    {
     "path": "/robots.txt",
-    "n": 46
-   },
-   {
-    "path": "/calcofi-db/ducklake-staging/tables/obs_env/measurement_type=nitrite/5322e7d97d6c0d99ac9d2f1c/",
-    "n": 13
-   },
-   {
-    "path": "/favicon.ico",
-    "n": 8
-   },
-   {
-    "path": "/config.js",
-    "n": 7
-   },
-   {
-    "path": "/config.json",
-    "n": 7
-   },
-   {
-    "path": "/env.js",
-    "n": 7
-   },
-   {
-    "path": "/.env",
-    "n": 7
-   },
-   {
-    "path": "/openapi.json",
-    "n": 7
+    "n": 28
    },
    {
     "path": "/calcofi-db/ducklake/releases/RELEASES.html",
-    "n": 7
+    "n": 17
+   },
+   {
+    "path": "/calcofi-files-public/netcdf/sccoos_ifcb-ctd/be2dfee21f324ba7e607d361/sccoos_ifcb-ctd.nc",
+    "n": 4
+   },
+   {
+    "path": "/calcofi-db/pg/ctd_scan_raw/_issues/study=0304RR/",
+    "n": 3
+   },
+   {
+    "path": "/calcofi-db/pg/ctd_scan_raw/_issues/study=2507SR/",
+    "n": 3
+   },
+   {
+    "path": "/calcofi-db/pg/ctd_scan_raw/_issues/study=1711SR/",
+    "n": 3
+   },
+   {
+    "path": "/calcofi-db/pg/ctd_scan_raw/_issues/study=0411RR/",
+    "n": 3
+   },
+   {
+    "path": "/calcofi-db/pg/ctd_scan_raw/_issues/study=0401JD/",
+    "n": 3
+   },
+   {
+    "path": "/calcofi-db/pg/ctd_scan_raw/_issues/study=1011NH/",
+    "n": 3
    }
   ]
  }
