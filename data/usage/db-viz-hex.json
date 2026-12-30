@@ -9,25 +9,25 @@
  "last_day": "2026-12-26",
  "users_exact": true,
  "totals_28d": {
-  "activeUsers": 15.0,
-  "newUsers": 11.0,
-  "sessions": 16.0,
-  "engagedSessions": 9.0,
-  "screenPageViews": 16.0,
-  "eventCount": 133.0,
-  "userEngagementDuration": 747.0,
-  "avgEngagementSeconds": 49.8,
-  "engagedSessionRate": 0.6,
+  "activeUsers": 13.0,
+  "newUsers": 10.0,
+  "sessions": 14.0,
+  "engagedSessions": 7.0,
+  "screenPageViews": 14.0,
+  "eventCount": 107.0,
+  "userEngagementDuration": 573.0,
+  "avgEngagementSeconds": 44.1,
+  "engagedSessionRate": 0.5,
   "viewsPerUser": 1.1,
-  "start": "2026-12-01",
-  "end": "2026-12-28"
+  "start": "2026-12-02",
+  "end": "2026-12-29"
  },
  "delta_28d": {
-  "activeUsers": -53.1,
-  "sessions": -56.8,
-  "engagedSessions": -25.0,
-  "avgEngagementSeconds": 36.1,
-  "screenPageViews": -57.9
+  "activeUsers": -61.8,
+  "sessions": -63.2,
+  "engagedSessions": -46.2,
+  "avgEngagementSeconds": 14.8,
+  "screenPageViews": -64.1
  },
  "mostly_automated": false,
  "totals_365d": {
@@ -41,14 +41,14 @@
   "avgEngagementSeconds": 390.8,
   "engagedSessionRate": 0.7,
   "viewsPerUser": 6.3,
-  "start": "2025-12-29",
-  "end": "2026-12-28"
+  "start": "2025-12-30",
+  "end": "2026-12-29"
  },
  "annual": [
   {
    "year": "2026",
    "partial": true,
-   "pulled": "2026-12-29",
+   "pulled": "2026-12-30",
    "activeUsers": 129.0,
    "newUsers": 102.0,
    "sessions": 397.0,
@@ -944,38 +944,38 @@
  "events": [
   {
    "name": "session_start",
-   "count": 167.0,
-   "users": 73.0
+   "count": 165.0,
+   "users": 72.0
   },
   {
    "name": "page_view",
-   "count": 105.0,
-   "users": 73.0
+   "count": 103.0,
+   "users": 72.0
   },
   {
    "name": "filter_submit",
-   "count": 92.0,
-   "users": 25.0
+   "count": 87.0,
+   "users": 24.0
   },
   {
    "name": "map_query_env",
-   "count": 92.0,
-   "users": 25.0
+   "count": 87.0,
+   "users": 24.0
   },
   {
    "name": "map_query_sp",
-   "count": 92.0,
-   "users": 25.0
+   "count": 87.0,
+   "users": 24.0
   },
   {
    "name": "scroll",
-   "count": 87.0,
-   "users": 67.0
+   "count": 86.0,
+   "users": 66.0
   },
   {
    "name": "start_tour",
-   "count": 72.0,
-   "users": 54.0
+   "count": 71.0,
+   "users": 53.0
   },
   {
    "name": "first_visit",
@@ -989,8 +989,8 @@
   },
   {
    "name": "user_engagement",
-   "count": 41.0,
-   "users": 27.0
+   "count": 40.0,
+   "users": 26.0
   },
   {
    "name": "filter_no_results",
@@ -999,8 +999,8 @@
   },
   {
    "name": "open_filters",
-   "count": 10.0,
-   "users": 8.0
+   "count": 9.0,
+   "users": 7.0
   }
  ],
  "log": {
