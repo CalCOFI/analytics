@@ -6,15 +6,15 @@
  "status": true,
  "has_data": true,
  "first_day": "2026-07-29",
- "last_day": "2026-12-28",
+ "last_day": "2026-12-30",
  "users_exact": true,
  "totals_28d": {
-  "activeUsers": 61.0,
-  "newUsers": 56.0,
-  "sessions": 64.0,
+  "activeUsers": 62.0,
+  "newUsers": 57.0,
+  "sessions": 65.0,
   "engagedSessions": 12.0,
-  "screenPageViews": 74.0,
-  "eventCount": 230.0,
+  "screenPageViews": 75.0,
+  "eventCount": 233.0,
   "userEngagementDuration": 177.0,
   "avgEngagementSeconds": 2.9,
   "engagedSessionRate": 0.2,
@@ -23,20 +23,20 @@
   "end": "2026-12-30"
  },
  "delta_28d": {
-  "activeUsers": -78.3,
-  "sessions": -77.9,
+  "activeUsers": -77.9,
+  "sessions": -77.6,
   "engagedSessions": -14.3,
   "avgEngagementSeconds": 222.2,
-  "screenPageViews": -74.8
+  "screenPageViews": -74.5
  },
  "mostly_automated": false,
  "totals_365d": {
-  "activeUsers": 387.0,
-  "newUsers": 370.0,
-  "sessions": 464.0,
+  "activeUsers": 388.0,
+  "newUsers": 371.0,
+  "sessions": 465.0,
   "engagedSessions": 93.0,
-  "screenPageViews": 639.0,
-  "eventCount": 1864.0,
+  "screenPageViews": 640.0,
+  "eventCount": 1867.0,
   "userEngagementDuration": 2940.0,
   "avgEngagementSeconds": 7.6,
   "engagedSessionRate": 0.2,
@@ -49,12 +49,12 @@
    "year": "2026",
    "partial": true,
    "pulled": "2026-12-31",
-   "activeUsers": 387.0,
-   "newUsers": 370.0,
-   "sessions": 464.0,
+   "activeUsers": 388.0,
+   "newUsers": 371.0,
+   "sessions": 465.0,
    "engagedSessions": 93.0,
-   "screenPageViews": 639.0,
-   "eventCount": 1864.0,
+   "screenPageViews": 640.0,
+   "eventCount": 1867.0,
    "userEngagementDuration": 2940.0,
    "avgEngagementSeconds": 7.6,
    "engagedSessionRate": 0.2,
@@ -481,6 +481,11 @@
    "date": "2026-12-28",
    "activeUsers": 1.0,
    "sessions": 2.0
+  },
+  {
+   "date": "2026-12-30",
+   "activeUsers": 1.0,
+   "sessions": 1.0
   }
  ],
  "daily_mean7": [
@@ -567,7 +572,8 @@
   2.43,
   2.86,
   2.71,
-  2.57
+  2.57,
+  2.43
  ],
  "geo_country": [
   {
@@ -578,7 +584,7 @@
   {
    "country": "China",
    "countryId": "CN",
-   "activeUsers": 29.0
+   "activeUsers": 30.0
   },
   {
    "country": "Singapore",
@@ -718,6 +724,12 @@
    "activeUsers": 1.0
   },
   {
+   "country": "China",
+   "countryId": "CN",
+   "region": "",
+   "activeUsers": 1.0
+  },
+  {
    "country": "Colombia",
    "countryId": "CO",
    "region": "Other",
@@ -781,18 +793,18 @@
  "events": [
   {
    "name": "page_view",
-   "count": 406.0,
-   "users": 354.0
+   "count": 407.0,
+   "users": 355.0
   },
   {
    "name": "session_start",
-   "count": 354.0,
-   "users": 346.0
+   "count": 355.0,
+   "users": 347.0
   },
   {
    "name": "first_visit",
-   "count": 343.0,
-   "users": 343.0
+   "count": 344.0,
+   "users": 344.0
   },
   {
    "name": "user_engagement",
@@ -1584,68 +1596,73 @@
    },
    {
     "date": "2026-12-30",
-    "requests": 3348.0,
-    "bytes": 13527506.0
+    "requests": 7600.0,
+    "bytes": 707514552.0
+   },
+   {
+    "date": "2026-12-31",
+    "requests": 3277.0,
+    "bytes": 10548653.0
    }
   ],
   "totals_28d": {
-   "requests": 277301.0,
-   "bytes": 62045041872.0,
-   "clients": 3823.0,
-   "tool": 80132.0,
-   "browser": 197169.0
+   "requests": 284830.0,
+   "bytes": 62749577571.0,
+   "clients": 4256.0,
+   "tool": 80918.0,
+   "browser": 203912.0
   },
   "annual": [
    {
     "year": "2026",
     "partial": true,
-    "requests": 629086.0,
-    "bytes": 178734804257.0,
-    "tool": 274973.0,
-    "days": 155
+    "requests": 636615.0,
+    "bytes": 179439339956.0,
+    "tool": 275759.0,
+    "days": 156
    }
   ],
   "first_day": "2026-07-29",
   "top_paths": [
    {
     "path": "/",
-    "n": 70
+    "n": 72
    },
    {
     "path": "/robots.txt",
-    "n": 39
+    "n": 28
    },
    {
-    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
-    "n": 25
-   },
-   {
-    "path": "/config.js",
-    "n": 11
-   },
-   {
-    "path": "/config.json",
-    "n": 11
-   },
-   {
-    "path": "/env.js",
-    "n": 11
+    "path": "/calcofi-db/ducklake-staging/tables/climatology/measurement_type=beam_attenuation/a1a53e719e981f44ec7a3110/",
+    "n": 12
    },
    {
     "path": "/.env",
-    "n": 11
+    "n": 10
+   },
+   {
+    "path": "/config.js",
+    "n": 9
+   },
+   {
+    "path": "/config.json",
+    "n": 9
+   },
+   {
+    "path": "/env.js",
+    "n": 9
    },
    {
     "path": "/openapi.json",
-    "n": 11
+    "n": 9
    },
    {
-    "path": "/calcofi-db/ducklake-staging/releases/v2026.09.05/parquet/obs_env/measurement_type=dynamic_height/",
-    "n": 8
+    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
+    "n": 7
    },
    {
     "path": "/sitemap.xml",
-    "n": 8
+    "n": 6
    }
   ]
  }
