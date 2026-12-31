@@ -9,25 +9,25 @@
  "last_day": "2026-12-28",
  "users_exact": true,
  "totals_28d": {
-  "activeUsers": 62.0,
-  "newUsers": 57.0,
-  "sessions": 65.0,
+  "activeUsers": 61.0,
+  "newUsers": 56.0,
+  "sessions": 64.0,
   "engagedSessions": 12.0,
-  "screenPageViews": 75.0,
-  "eventCount": 233.0,
+  "screenPageViews": 74.0,
+  "eventCount": 230.0,
   "userEngagementDuration": 177.0,
   "avgEngagementSeconds": 2.9,
   "engagedSessionRate": 0.2,
   "viewsPerUser": 1.2,
-  "start": "2026-12-02",
-  "end": "2026-12-29"
+  "start": "2026-12-03",
+  "end": "2026-12-30"
  },
  "delta_28d": {
-  "activeUsers": -77.9,
-  "sessions": -77.5,
+  "activeUsers": -78.3,
+  "sessions": -77.9,
   "engagedSessions": -14.3,
   "avgEngagementSeconds": 222.2,
-  "screenPageViews": -74.4
+  "screenPageViews": -74.8
  },
  "mostly_automated": false,
  "totals_365d": {
@@ -41,14 +41,14 @@
   "avgEngagementSeconds": 7.6,
   "engagedSessionRate": 0.2,
   "viewsPerUser": 1.6,
-  "start": "2025-12-30",
-  "end": "2026-12-29"
+  "start": "2025-12-31",
+  "end": "2026-12-30"
  },
  "annual": [
   {
    "year": "2026",
    "partial": true,
-   "pulled": "2026-12-30",
+   "pulled": "2026-12-31",
    "activeUsers": 387.0,
    "newUsers": 370.0,
    "sessions": 464.0,
@@ -781,23 +781,23 @@
  "events": [
   {
    "name": "page_view",
-   "count": 411.0,
-   "users": 355.0
+   "count": 406.0,
+   "users": 354.0
   },
   {
    "name": "session_start",
-   "count": 356.0,
-   "users": 347.0
+   "count": 354.0,
+   "users": 346.0
   },
   {
    "name": "first_visit",
-   "count": 344.0,
-   "users": 344.0
+   "count": 343.0,
+   "users": 343.0
   },
   {
    "name": "user_engagement",
-   "count": 63.0,
-   "users": 24.0
+   "count": 61.0,
+   "users": 23.0
   },
   {
    "name": "scroll",
@@ -1589,11 +1589,11 @@
    }
   ],
   "totals_28d": {
-   "requests": 278836.0,
-   "bytes": 62250991018.0,
+   "requests": 277301.0,
+   "bytes": 62045041872.0,
    "clients": 3823.0,
-   "tool": 80573.0,
-   "browser": 198263.0
+   "tool": 80132.0,
+   "browser": 197169.0
   },
   "annual": [
    {

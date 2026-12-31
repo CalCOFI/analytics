@@ -6,57 +6,57 @@
  "status": false,
  "has_data": true,
  "first_day": "2023-02-14",
- "last_day": "2026-12-29",
+ "last_day": "2026-12-30",
  "users_exact": true,
  "totals_28d": {
-  "activeUsers": 312.0,
-  "newUsers": 256.0,
-  "sessions": 473.0,
-  "engagedSessions": 176.0,
-  "screenPageViews": 541.0,
-  "eventCount": 1755.0,
-  "userEngagementDuration": 3731.0,
-  "avgEngagementSeconds": 12.0,
+  "activeUsers": 315.0,
+  "newUsers": 260.0,
+  "sessions": 459.0,
+  "engagedSessions": 164.0,
+  "screenPageViews": 523.0,
+  "eventCount": 1702.0,
+  "userEngagementDuration": 3592.0,
+  "avgEngagementSeconds": 11.4,
   "engagedSessionRate": 0.4,
   "viewsPerUser": 1.7,
-  "start": "2026-12-02",
-  "end": "2026-12-29"
+  "start": "2026-12-03",
+  "end": "2026-12-30"
  },
  "delta_28d": {
-  "activeUsers": 5.1,
-  "sessions": -6.0,
-  "engagedSessions": -20.4,
-  "avgEngagementSeconds": -70.7,
-  "screenPageViews": -18.4
+  "activeUsers": 5.7,
+  "sessions": -11.2,
+  "engagedSessions": -28.1,
+  "avgEngagementSeconds": -72.2,
+  "screenPageViews": -22.7
  },
  "mostly_automated": false,
  "totals_365d": {
-  "activeUsers": 1176.0,
-  "newUsers": 1070.0,
-  "sessions": 2362.0,
+  "activeUsers": 1184.0,
+  "newUsers": 1079.0,
+  "sessions": 2372.0,
   "engagedSessions": 1160.0,
-  "screenPageViews": 3083.0,
-  "eventCount": 9832.0,
-  "userEngagementDuration": 61507.0,
-  "avgEngagementSeconds": 52.3,
+  "screenPageViews": 3091.0,
+  "eventCount": 9864.0,
+  "userEngagementDuration": 61571.0,
+  "avgEngagementSeconds": 52.0,
   "engagedSessionRate": 0.5,
   "viewsPerUser": 2.6,
-  "start": "2025-12-30",
-  "end": "2026-12-29"
+  "start": "2025-12-31",
+  "end": "2026-12-30"
  },
  "annual": [
   {
    "year": "2026",
    "partial": true,
-   "pulled": "2026-12-30",
-   "activeUsers": 1173.0,
-   "newUsers": 1068.0,
-   "sessions": 2358.0,
-   "engagedSessions": 1159.0,
-   "screenPageViews": 3080.0,
-   "eventCount": 9821.0,
-   "userEngagementDuration": 61507.0,
-   "avgEngagementSeconds": 52.4,
+   "pulled": "2026-12-31",
+   "activeUsers": 1182.0,
+   "newUsers": 1077.0,
+   "sessions": 2370.0,
+   "engagedSessions": 1160.0,
+   "screenPageViews": 3089.0,
+   "eventCount": 9857.0,
+   "userEngagementDuration": 61571.0,
+   "avgEngagementSeconds": 52.1,
    "engagedSessionRate": 0.5,
    "viewsPerUser": 2.6
   },
@@ -4621,6 +4621,11 @@
    "date": "2026-12-29",
    "activeUsers": 13.0,
    "sessions": 15.0
+  },
+  {
+   "date": "2026-12-30",
+   "activeUsers": 9.0,
+   "sessions": 9.0
   }
  ],
  "daily_mean7": [
@@ -5526,18 +5531,19 @@
   11.0,
   11.57,
   12.14,
-  11.71
+  11.71,
+  11.0
  ],
  "geo_country": [
   {
    "country": "United States",
    "countryId": "US",
-   "activeUsers": 741.0
+   "activeUsers": 744.0
   },
   {
    "country": "China",
    "countryId": "CN",
-   "activeUsers": 151.0
+   "activeUsers": 152.0
   },
   {
    "country": "Singapore",
@@ -5562,16 +5568,16 @@
   {
    "country": "United Kingdom",
    "countryId": "GB",
-   "activeUsers": 22.0
-  },
-  {
-   "country": "Italy",
-   "countryId": "IT",
-   "activeUsers": 18.0
+   "activeUsers": 23.0
   },
   {
    "country": "Hong Kong",
    "countryId": "HK",
+   "activeUsers": 20.0
+  },
+  {
+   "country": "Italy",
+   "countryId": "IT",
    "activeUsers": 18.0
   },
   {
@@ -5580,14 +5586,14 @@
    "activeUsers": 12.0
   },
   {
-   "country": "Mexico",
-   "countryId": "MX",
+   "country": "India",
+   "countryId": "IN",
    "activeUsers": 11.0
   },
   {
-   "country": "India",
-   "countryId": "IN",
-   "activeUsers": 10.0
+   "country": "Mexico",
+   "countryId": "MX",
+   "activeUsers": 11.0
   },
   {
    "country": "Romania",
@@ -5840,7 +5846,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "California",
-   "activeUsers": 310.0
+   "activeUsers": 309.0
   },
   {
    "country": "United States",
@@ -5885,16 +5891,16 @@
    "activeUsers": 31.0
   },
   {
+   "country": "China",
+   "countryId": "CN",
+   "region": "Shanghai",
+   "activeUsers": 28.0
+  },
+  {
    "country": "Germany",
    "countryId": "DE",
    "region": "Other",
    "activeUsers": 28.0
-  },
-  {
-   "country": "China",
-   "countryId": "CN",
-   "region": "Shanghai",
-   "activeUsers": 27.0
   },
   {
    "country": "United States",
@@ -5912,12 +5918,24 @@
    "country": "United States",
    "countryId": "US",
    "region": "(not set)",
+   "activeUsers": 20.0
+  },
+  {
+   "country": "United States",
+   "countryId": "US",
+   "region": "Florida",
    "activeUsers": 19.0
   },
   {
    "country": "France",
    "countryId": "FR",
    "region": "Ile-de-France",
+   "activeUsers": 18.0
+  },
+  {
+   "country": "Hong Kong",
+   "countryId": "HK",
+   "region": "(not set)",
    "activeUsers": 18.0
   },
   {
@@ -5935,7 +5953,7 @@
   {
    "country": "United States",
    "countryId": "US",
-   "region": "Florida",
+   "region": "New York",
    "activeUsers": 18.0
   },
   {
@@ -5945,21 +5963,9 @@
    "activeUsers": 18.0
   },
   {
-   "country": "United States",
-   "countryId": "US",
-   "region": "New York",
-   "activeUsers": 17.0
-  },
-  {
    "country": "China",
    "countryId": "CN",
    "region": "Guangdong Province",
-   "activeUsers": 16.0
-  },
-  {
-   "country": "Hong Kong",
-   "countryId": "HK",
-   "region": "(not set)",
    "activeUsers": 16.0
   },
   {
@@ -5984,7 +5990,7 @@
    "country": "United States",
    "countryId": "US",
    "region": "Wisconsin",
-   "activeUsers": 13.0
+   "activeUsers": 14.0
   },
   {
    "country": "Brazil",
@@ -6005,6 +6011,12 @@
    "activeUsers": 11.0
   },
   {
+   "country": "India",
+   "countryId": "IN",
+   "region": "Other",
+   "activeUsers": 11.0
+  },
+  {
    "country": "Mexico",
    "countryId": "MX",
    "region": "Other",
@@ -6015,12 +6027,6 @@
    "countryId": "US",
    "region": "Illinois",
    "activeUsers": 11.0
-  },
-  {
-   "country": "India",
-   "countryId": "IN",
-   "region": "Other",
-   "activeUsers": 10.0
   },
   {
    "country": "United States",
@@ -6335,6 +6341,12 @@
    "activeUsers": 1.0
   },
   {
+   "country": "United Kingdom",
+   "countryId": "GB",
+   "region": "",
+   "activeUsers": 1.0
+  },
+  {
    "country": "United States",
    "countryId": "US",
    "region": "",
@@ -6350,33 +6362,33 @@
  "events": [
   {
    "name": "page_view",
-   "count": 1735.0,
-   "users": 738.0
+   "count": 1726.0,
+   "users": 744.0
   },
   {
    "name": "user_engagement",
-   "count": 1306.0,
-   "users": 430.0
+   "count": 1302.0,
+   "users": 437.0
   },
   {
    "name": "session_start",
-   "count": 1186.0,
-   "users": 688.0
+   "count": 1178.0,
+   "users": 694.0
   },
   {
    "name": "first_visit",
-   "count": 640.0,
-   "users": 637.0
+   "count": 644.0,
+   "users": 641.0
   },
   {
    "name": "scroll",
-   "count": 575.0,
-   "users": 223.0
+   "count": 572.0,
+   "users": 224.0
   },
   {
    "name": "click",
-   "count": 69.0,
-   "users": 41.0
+   "count": 68.0,
+   "users": 40.0
   },
   {
    "name": "form_start",
