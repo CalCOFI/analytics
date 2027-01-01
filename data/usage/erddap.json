@@ -9,14 +9,14 @@
  "last_day": "2026-12-31",
  "users_exact": true,
  "totals_28d": {
-  "activeUsers": 176.0,
-  "newUsers": 165.0,
-  "sessions": 179.0,
+  "activeUsers": 178.0,
+  "newUsers": 167.0,
+  "sessions": 181.0,
   "engagedSessions": 17.0,
-  "screenPageViews": 188.0,
-  "eventCount": 620.0,
+  "screenPageViews": 190.0,
+  "eventCount": 626.0,
   "userEngagementDuration": 591.0,
-  "avgEngagementSeconds": 3.4,
+  "avgEngagementSeconds": 3.3,
   "engagedSessionRate": 0.1,
   "viewsPerUser": 1.1,
   "start": "2026-12-04",
@@ -26,17 +26,17 @@
   "activeUsers": -95.0,
   "sessions": -94.9,
   "engagedSessions": -84.0,
-  "avgEngagementSeconds": 1033.3,
+  "avgEngagementSeconds": 1000.0,
   "screenPageViews": -94.7
  },
  "mostly_automated": false,
  "totals_365d": {
-  "activeUsers": 9462.0,
-  "newUsers": 9469.0,
+  "activeUsers": 9464.0,
+  "newUsers": 9471.0,
   "sessions": 9493.0,
   "engagedSessions": 531.0,
-  "screenPageViews": 10107.0,
-  "eventCount": 31539.0,
+  "screenPageViews": 10109.0,
+  "eventCount": 31545.0,
   "userEngagementDuration": 8477.0,
   "avgEngagementSeconds": 0.9,
   "engagedSessionRate": 0.1,
@@ -49,12 +49,12 @@
    "year": "2026",
    "partial": false,
    "pulled": "2027-01-01",
-   "activeUsers": 9462.0,
-   "newUsers": 9469.0,
+   "activeUsers": 9464.0,
+   "newUsers": 9471.0,
    "sessions": 9493.0,
    "engagedSessions": 531.0,
-   "screenPageViews": 10107.0,
-   "eventCount": 31539.0,
+   "screenPageViews": 10109.0,
+   "eventCount": 31545.0,
    "userEngagementDuration": 8477.0,
    "avgEngagementSeconds": 0.9,
    "engagedSessionRate": 0.1,
@@ -679,8 +679,8 @@
   },
   {
    "date": "2026-12-31",
-   "activeUsers": 7.0,
-   "sessions": 7.0
+   "activeUsers": 9.0,
+   "sessions": 9.0
   }
  ],
  "daily_mean7": [
@@ -807,13 +807,13 @@
   8.14,
   8.43,
   8.57,
-  3.14
+  3.43
  ],
  "geo_country": [
   {
    "country": "Singapore",
    "countryId": "SG",
-   "activeUsers": 8617.0
+   "activeUsers": 8619.0
   },
   {
    "country": "China",
@@ -1325,6 +1325,12 @@
    "activeUsers": 2.0
   },
   {
+   "country": "Singapore",
+   "countryId": "SG",
+   "region": "",
+   "activeUsers": 2.0
+  },
+  {
    "country": "Ukraine",
    "countryId": "UA",
    "region": "Other",
@@ -1448,18 +1454,18 @@
  "events": [
   {
    "name": "page_view",
-   "count": 9789.0,
-   "users": 9409.0
+   "count": 9791.0,
+   "users": 9411.0
   },
   {
    "name": "session_start",
-   "count": 9437.0,
-   "users": 9388.0
+   "count": 9439.0,
+   "users": 9389.0
   },
   {
    "name": "first_visit",
-   "count": 9415.0,
-   "users": 9381.0
+   "count": 9417.0,
+   "users": 9382.0
   },
   {
    "name": "scroll",
@@ -2266,68 +2272,81 @@
    },
    {
     "date": "2026-12-31",
-    "requests": 3444.0,
-    "bytes": 61107889.0
+    "requests": 7387.0,
+    "bytes": 125558547.0
+   },
+   {
+    "date": "2027-01-01",
+    "requests": 2109.0,
+    "bytes": 31401995.0
    }
   ],
   "totals_28d": {
-   "requests": 191028.0,
-   "bytes": 81931943634.0,
+   "requests": 197080.0,
+   "bytes": 82027796287.0,
    "clients": 4841.0,
-   "tool": 83074.0,
-   "browser": 107954.0
+   "tool": 85956.0,
+   "browser": 111124.0
   },
   "annual": [
    {
+    "year": "2027",
+    "partial": true,
+    "requests": 2109.0,
+    "bytes": 31401995.0,
+    "tool": 969.0,
+    "days": 1
+   },
+   {
     "year": "2026",
     "partial": false,
-    "requests": 674802.0,
-    "bytes": 96062056320.0,
-    "tool": 358343.0,
+    "requests": 678745.0,
+    "bytes": 96126506978.0,
+    "tool": 360256.0,
     "days": 156
    }
   ],
   "first_day": "2026-07-29",
   "top_paths": [
    {
-    "path": "/erddap/subscriptions/add.html",
-    "n": 82
-   },
-   {
-    "path": "/erddap/tabledap/swfsc_ichthyo.graph",
-    "n": 66
-   },
-   {
-    "path": "/erddap/tabledap/swfsc_ichthyo.html",
-    "n": 65
-   },
-   {
-    "path": "/erddap/index.html",
-    "n": 62
-   },
-   {
-    "path": "/erddap/tabledap/swfsc_ichthyo.subset",
-    "n": 62
-   },
-   {
     "path": "/erddap/tabledap/farallon_bird-mammal.graph",
-    "n": 57
+    "n": 107
    },
    {
     "path": "/erddap/tabledap/farallon_bird-mammal.subset",
-    "n": 45
+    "n": 96
    },
    {
-    "path": "/robots.txt",
-    "n": 45
+    "path": "/erddap/tabledap/farallon_bird-mammal.html",
+    "n": 94
    },
    {
-    "path": "/favicon.ico",
-    "n": 36
+    "path": "/erddap/tabledap/swfsc_ichthyo.html",
+    "n": 55
+   },
+   {
+    "path": "/erddap/index.html",
+    "n": 52
    },
    {
     "path": "/erddap/images/QuestionMark.png",
-    "n": 31
+    "n": 45
+   },
+   {
+    "path": "/erddap/images/external.png",
+    "n": 35
+   },
+   {
+    "path": "/erddap/subscriptions/add.html",
+    "n": 33
+   },
+   {
+    "path": "/erddap/tabledap/swfsc_ichthyo.subset",
+    "n": 32
+   },
+   {
+    "path": "/erddap/images/envelope.gif",
+    "n": 30
    }
   ]
  }

@@ -1601,24 +1601,37 @@
    },
    {
     "date": "2026-12-31",
-    "requests": 3277.0,
-    "bytes": 10548653.0
+    "requests": 7505.0,
+    "bytes": 29687105.0
+   },
+   {
+    "date": "2027-01-01",
+    "requests": 3838.0,
+    "bytes": 18893653.0
    }
   ],
   "totals_28d": {
-   "requests": 282595.0,
-   "bytes": 60937279139.0,
+   "requests": 290661.0,
+   "bytes": 60975311244.0,
    "clients": 4256.0,
-   "tool": 79801.0,
-   "browser": 202794.0
+   "tool": 80882.0,
+   "browser": 209779.0
   },
   "annual": [
    {
+    "year": "2027",
+    "partial": true,
+    "requests": 3838.0,
+    "bytes": 18893653.0,
+    "tool": 470.0,
+    "days": 1
+   },
+   {
     "year": "2026",
     "partial": false,
-    "requests": 636615.0,
-    "bytes": 179439339956.0,
-    "tool": 275759.0,
+    "requests": 640843.0,
+    "bytes": 179458478408.0,
+    "tool": 276370.0,
     "days": 156
    }
   ],
@@ -1626,43 +1639,43 @@
   "top_paths": [
    {
     "path": "/",
-    "n": 72
+    "n": 55
    },
    {
     "path": "/robots.txt",
-    "n": 28
+    "n": 42
    },
    {
-    "path": "/calcofi-db/ducklake-staging/tables/climatology/measurement_type=beam_attenuation/a1a53e719e981f44ec7a3110/",
+    "path": "/calcofi-db/explore-dev-root/explore-dev/tables/obs_env/measurement_type=btl_temperature/",
     "n": 12
    },
    {
-    "path": "/.env",
-    "n": 10
+    "path": "/env.js",
+    "n": 5
    },
    {
     "path": "/config.js",
-    "n": 9
+    "n": 5
    },
    {
     "path": "/config.json",
-    "n": 9
+    "n": 5
    },
    {
-    "path": "/env.js",
-    "n": 9
+    "path": "/.env",
+    "n": 5
    },
    {
     "path": "/openapi.json",
-    "n": 9
+    "n": 5
    },
    {
-    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
-    "n": 7
+    "path": "/.git/config",
+    "n": 4
    },
    {
-    "path": "/sitemap.xml",
-    "n": 6
+    "path": "/calcofi-db/ducklake/releases/",
+    "n": 3
    }
   ]
  }
