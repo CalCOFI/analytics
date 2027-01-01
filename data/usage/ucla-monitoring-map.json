@@ -9,25 +9,25 @@
  "last_day": "2026-12-30",
  "users_exact": true,
  "totals_28d": {
-  "activeUsers": 37.0,
-  "newUsers": 29.0,
-  "sessions": 60.0,
-  "engagedSessions": 17.0,
-  "screenPageViews": 57.0,
-  "eventCount": 218.0,
-  "userEngagementDuration": 452.0,
-  "avgEngagementSeconds": 12.2,
-  "engagedSessionRate": 0.3,
-  "viewsPerUser": 1.5,
-  "start": "2026-12-03",
-  "end": "2026-12-30"
+  "activeUsers": 30.0,
+  "newUsers": 23.0,
+  "sessions": 50.0,
+  "engagedSessions": 12.0,
+  "screenPageViews": 47.0,
+  "eventCount": 176.0,
+  "userEngagementDuration": 238.0,
+  "avgEngagementSeconds": 7.9,
+  "engagedSessionRate": 0.2,
+  "viewsPerUser": 1.6,
+  "start": "2026-12-04",
+  "end": "2026-12-31"
  },
  "delta_28d": {
-  "activeUsers": -24.5,
-  "sessions": -38.8,
-  "engagedSessions": -22.7,
-  "avgEngagementSeconds": -46.0,
-  "screenPageViews": -37.4
+  "activeUsers": -42.3,
+  "sessions": -50.5,
+  "engagedSessions": -53.8,
+  "avgEngagementSeconds": -68.0,
+  "screenPageViews": -50.5
  },
  "mostly_automated": false,
  "totals_365d": {
@@ -41,14 +41,14 @@
   "avgEngagementSeconds": 37.9,
   "engagedSessionRate": 0.4,
   "viewsPerUser": 1.7,
-  "start": "2025-12-31",
-  "end": "2026-12-30"
+  "start": "2026-01-01",
+  "end": "2026-12-31"
  },
  "annual": [
   {
    "year": "2026",
-   "partial": true,
-   "pulled": "2026-12-31",
+   "partial": false,
+   "pulled": "2027-01-01",
    "activeUsers": 1129.0,
    "newUsers": 1088.0,
    "sessions": 1851.0,
@@ -1239,28 +1239,28 @@
  "events": [
   {
    "name": "page_view",
-   "count": 369.0,
-   "users": 175.0
+   "count": 360.0,
+   "users": 170.0
   },
   {
    "name": "session_start",
-   "count": 352.0,
-   "users": 163.0
+   "count": 342.0,
+   "users": 158.0
   },
   {
    "name": "scroll",
-   "count": 328.0,
-   "users": 147.0
+   "count": 319.0,
+   "users": 142.0
   },
   {
    "name": "user_engagement",
-   "count": 188.0,
-   "users": 81.0
+   "count": 183.0,
+   "users": 78.0
   },
   {
    "name": "first_visit",
-   "count": 143.0,
-   "users": 143.0
+   "count": 138.0,
+   "users": 138.0
   }
  ]
 }
