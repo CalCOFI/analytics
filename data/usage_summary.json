@@ -1,11 +1,11 @@
 {
- "generated": "2027-01-02T03:43:13+00:00",
+ "generated": "2027-01-02T11:18:33+00:00",
  "has_data": true,
  "n_products": 25,
  "totals_28d": {
-  "engagedSessions": 670.0,
-  "activeUsers": 3446.0,
-  "sessions": 3359.0
+  "engagedSessions": 676.0,
+  "activeUsers": 3488.0,
+  "sessions": 3393.0
  },
  "users_exact": true,
  "n_mostly_automated": 1,
@@ -22,27 +22,27 @@
    "name": "apps",
    "label": "Apps \u2014 the Shiny apps on app.calcofi.io, plus explore and db-query",
    "totals_28d": {
-    "activeUsers": 1466.0,
-    "newUsers": 1450.0,
-    "sessions": 1578.0,
-    "engagedSessions": 208.0,
-    "screenPageViews": 3477.0,
-    "eventCount": 7408.0,
-    "userEngagementDuration": 33414.0,
-    "avgEngagementSeconds": 22.8,
+    "activeUsers": 1472.0,
+    "newUsers": 1456.0,
+    "sessions": 1587.0,
+    "engagedSessions": 210.0,
+    "screenPageViews": 3516.0,
+    "eventCount": 7469.0,
+    "userEngagementDuration": 33966.0,
+    "avgEngagementSeconds": 23.1,
     "engagedSessionRate": 0.1,
     "viewsPerUser": 2.4,
     "start": "2026-12-05",
     "end": "2027-01-01"
    },
    "totals_365d": {
-    "activeUsers": 7316.0,
-    "newUsers": 7303.0,
-    "sessions": 8870.0,
-    "engagedSessions": 2189.0,
-    "screenPageViews": 23631.0,
-    "eventCount": 53070.0,
-    "userEngagementDuration": 278430.0,
+    "activeUsers": 7319.0,
+    "newUsers": 7309.0,
+    "sessions": 8890.0,
+    "engagedSessions": 2191.0,
+    "screenPageViews": 23670.0,
+    "eventCount": 53131.0,
+    "userEngagementDuration": 278982.0,
     "avgEngagementSeconds": 38.1,
     "engagedSessionRate": 0.2,
     "viewsPerUser": 3.2,
@@ -54,16 +54,16 @@
      "year": "2027",
      "partial": true,
      "pulled": "2027-01-02",
-     "activeUsers": 9.0,
-     "newUsers": 9.0,
-     "sessions": 9.0,
-     "engagedSessions": 3.0,
-     "screenPageViews": 58.0,
-     "eventCount": 79.0,
-     "userEngagementDuration": 404.0,
-     "avgEngagementSeconds": 44.9,
+     "activeUsers": 16.0,
+     "newUsers": 15.0,
+     "sessions": 17.0,
+     "engagedSessions": 5.0,
+     "screenPageViews": 97.0,
+     "eventCount": 140.0,
+     "userEngagementDuration": 956.0,
+     "avgEngagementSeconds": 59.8,
      "engagedSessionRate": 0.3,
-     "viewsPerUser": 6.4
+     "viewsPerUser": 6.1
     },
     {
      "year": "2026",
@@ -101,27 +101,27 @@
    "name": "site",
    "label": "Sites \u2014 calcofi.io and everything under it, plus the erddap and storage pages",
    "totals_28d": {
-    "activeUsers": 1980.0,
-    "newUsers": 1917.0,
-    "sessions": 2334.0,
-    "engagedSessions": 424.0,
-    "screenPageViews": 3170.0,
-    "eventCount": 9587.0,
-    "userEngagementDuration": 32733.0,
-    "avgEngagementSeconds": 16.5,
+    "activeUsers": 2016.0,
+    "newUsers": 1953.0,
+    "sessions": 2371.0,
+    "engagedSessions": 429.0,
+    "screenPageViews": 3224.0,
+    "eventCount": 9741.0,
+    "userEngagementDuration": 33099.0,
+    "avgEngagementSeconds": 16.4,
     "engagedSessionRate": 0.2,
     "viewsPerUser": 1.6,
     "start": "2026-12-05",
     "end": "2027-01-01"
    },
    "totals_365d": {
-    "activeUsers": 21157.0,
-    "newUsers": 21063.0,
-    "sessions": 24300.0,
-    "engagedSessions": 3354.0,
-    "screenPageViews": 32145.0,
-    "eventCount": 95146.0,
-    "userEngagementDuration": 306723.0,
+    "activeUsers": 21202.0,
+    "newUsers": 21099.0,
+    "sessions": 24398.0,
+    "engagedSessions": 3359.0,
+    "screenPageViews": 32199.0,
+    "eventCount": 95300.0,
+    "userEngagementDuration": 307089.0,
     "avgEngagementSeconds": 14.5,
     "engagedSessionRate": 0.1,
     "viewsPerUser": 1.5,
@@ -133,16 +133,16 @@
      "year": "2027",
      "partial": true,
      "pulled": "2027-01-02",
-     "activeUsers": 92.0,
-     "newUsers": 90.0,
-     "sessions": 93.0,
-     "engagedSessions": 5.0,
-     "screenPageViews": 98.0,
-     "eventCount": 314.0,
-     "userEngagementDuration": 254.0,
-     "avgEngagementSeconds": 2.8,
+     "activeUsers": 129.0,
+     "newUsers": 126.0,
+     "sessions": 133.0,
+     "engagedSessions": 11.0,
+     "screenPageViews": 157.0,
+     "eventCount": 481.0,
+     "userEngagementDuration": 652.0,
+     "avgEngagementSeconds": 5.1,
      "engagedSessionRate": 0.1,
-     "viewsPerUser": 1.1
+     "viewsPerUser": 1.2
     },
     {
      "year": "2026",
@@ -211,12 +211,12 @@
   {
    "slug": "explore",
    "title": "explore",
-   "engagedSessions": 195.0,
-   "activeUsers": 1377.0,
-   "sessions": 1486.0,
+   "engagedSessions": 197.0,
+   "activeUsers": 1381.0,
+   "sessions": 1492.0,
    "engagementRate": 0.1,
-   "avgEngagementSeconds": 19.9,
-   "delta": -55.8,
+   "avgEngagementSeconds": 20.2,
+   "delta": -55.3,
    "spark": [
     4.0,
     4.0,
@@ -307,26 +307,25 @@
     20.0,
     9.0,
     20.0,
-    8.0
+    13.0
    ],
    "mostly_automated": false,
-   "users_365d": 6019.0,
+   "users_365d": 6023.0,
    "users_by_year": {
-    "2027": 8.0,
+    "2027": 13.0,
     "2026": 6012.0
    }
   },
   {
    "slug": "datasets",
    "title": "Dataset Catalog",
-   "engagedSessions": 173.0,
+   "engagedSessions": 174.0,
    "activeUsers": 226.0,
-   "sessions": 358.0,
+   "sessions": 359.0,
    "engagementRate": 0.5,
-   "avgEngagementSeconds": 62.6,
-   "delta": 2.4,
+   "avgEngagementSeconds": 63.1,
+   "delta": 3.0,
    "spark": [
-    1.0,
     7.0,
     9.0,
     7.0,
@@ -415,26 +414,26 @@
     6.0,
     4.0,
     6.0,
-    9.0
+    10.0,
+    1.0
    ],
    "mostly_automated": false,
    "users_365d": 659.0,
    "users_by_year": {
-    "2027": 9.0,
+    "2027": 10.0,
     "2026": 650.0
    }
   },
   {
    "slug": "home",
    "title": "calcofi.io home page",
-   "engagedSessions": 151.0,
-   "activeUsers": 322.0,
-   "sessions": 455.0,
+   "engagedSessions": 152.0,
+   "activeUsers": 324.0,
+   "sessions": 459.0,
    "engagementRate": 0.3,
-   "avgEngagementSeconds": 10.2,
-   "delta": -34.1,
+   "avgEngagementSeconds": 10.8,
+   "delta": -33.6,
    "spark": [
-    2.0,
     3.0,
     13.0,
     15.0,
@@ -523,12 +522,13 @@
     13.0,
     13.0,
     15.0,
-    12.0
+    15.0,
+    1.0
    ],
    "mostly_automated": false,
-   "users_365d": 1212.0,
+   "users_365d": 1214.0,
    "users_by_year": {
-    "2027": 12.0,
+    "2027": 15.0,
     "2026": 1201.0,
     "2025": 385.0,
     "2024": 378.0,
@@ -754,12 +754,12 @@
   {
    "slug": "erddap",
    "title": "erddap",
-   "engagedSessions": 16.0,
-   "activeUsers": 193.0,
-   "sessions": 195.0,
+   "engagedSessions": 18.0,
+   "activeUsers": 209.0,
+   "sessions": 212.0,
    "engagementRate": 0.1,
-   "avgEngagementSeconds": 3.0,
-   "delta": -84.5,
+   "avgEngagementSeconds": 2.9,
+   "delta": -82.5,
    "spark": [
     2.0,
     1.0,
@@ -850,12 +850,12 @@
     3.0,
     2.0,
     9.0,
-    23.0
+    39.0
    ],
    "mostly_automated": false,
-   "users_365d": 9491.0,
+   "users_365d": 9505.0,
    "users_by_year": {
-    "2027": 23.0,
+    "2027": 39.0,
     "2026": 9464.0
    }
   },
@@ -1074,12 +1074,11 @@
    "title": "CA Ocean & Coastal Monitoring Map",
    "engagedSessions": 12.0,
    "activeUsers": 28.0,
-   "sessions": 47.0,
-   "engagementRate": 0.3,
+   "sessions": 48.0,
+   "engagementRate": 0.2,
    "avgEngagementSeconds": 8.5,
    "delta": -50.0,
    "spark": [
-    7.0,
     1.0,
     1.0,
     5.0,
@@ -1168,11 +1167,13 @@
     0.0,
     1.0,
     1.0,
-    1.0
+    1.0,
+    0.0
    ],
    "mostly_automated": false,
    "users_365d": 1130.0,
    "users_by_year": {
+    "2027": 0.0,
     "2026": 1130.0
    }
   },
@@ -1180,10 +1181,10 @@
    "slug": "calcofi4r",
    "title": "calcofi4r",
    "engagedSessions": 6.0,
-   "activeUsers": 115.0,
-   "sessions": 115.0,
+   "activeUsers": 116.0,
+   "sessions": 116.0,
    "engagementRate": 0.1,
-   "avgEngagementSeconds": 2.5,
+   "avgEngagementSeconds": 2.4,
    "delta": -53.8,
    "spark": [
     2.0,
@@ -1275,12 +1276,12 @@
     6.0,
     6.0,
     2.0,
-    3.0
+    4.0
    ],
    "mostly_automated": false,
-   "users_365d": 682.0,
+   "users_365d": 683.0,
    "users_by_year": {
-    "2027": 3.0,
+    "2027": 4.0,
     "2026": 679.0
    }
   },
@@ -1502,8 +1503,8 @@
    "slug": "calcofi4db",
    "title": "calcofi4db",
    "engagedSessions": 4.0,
-   "activeUsers": 295.0,
-   "sessions": 298.0,
+   "activeUsers": 297.0,
+   "sessions": 300.0,
    "engagementRate": 0.0,
    "avgEngagementSeconds": 0.4,
    "delta": 0.0,
@@ -1597,12 +1598,12 @@
     8.0,
     18.0,
     8.0,
-    13.0
+    15.0
    ],
    "mostly_automated": true,
-   "users_365d": 2250.0,
+   "users_365d": 2252.0,
    "users_by_year": {
-    "2027": 13.0,
+    "2027": 15.0,
     "2026": 2237.0
    }
   },
@@ -2077,10 +2078,10 @@
    "slug": "ucsb-larvae-dashboard",
    "title": "Larvae Dashboard",
    "engagedSessions": 1.0,
-   "activeUsers": 3.0,
-   "sessions": 4.0,
+   "activeUsers": 4.0,
+   "sessions": 5.0,
    "engagementRate": 0.2,
-   "avgEngagementSeconds": 7.7,
+   "avgEngagementSeconds": 5.8,
    "delta": null,
    "spark": [
     1.0,
@@ -2093,11 +2094,13 @@
     2.0,
     1.0,
     1.0,
+    1.0,
     1.0
    ],
    "mostly_automated": false,
-   "users_365d": 15.0,
+   "users_365d": 16.0,
    "users_by_year": {
+    "2027": 1.0,
     "2026": 15.0
    }
   },
@@ -2293,6 +2296,39 @@
    }
   },
   {
+   "slug": "pollutants",
+   "title": "pollutants",
+   "engagedSessions": 0.0,
+   "activeUsers": 1.0,
+   "sessions": 1.0,
+   "engagementRate": 0.0,
+   "avgEngagementSeconds": 0.0,
+   "delta": -100.0,
+   "spark": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    4.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mostly_automated": false,
+   "users_365d": 12.0,
+   "users_by_year": {
+    "2027": 1.0,
+    "2026": 11.0
+   }
+  },
+  {
    "slug": "oceano",
    "title": "oceano",
    "engagedSessions": 0.0,
@@ -2328,37 +2364,6 @@
    "users_365d": 16.0,
    "users_by_year": {
     "2026": 16.0
-   }
-  },
-  {
-   "slug": "pollutants",
-   "title": "pollutants",
-   "engagedSessions": 0.0,
-   "activeUsers": 0.0,
-   "sessions": 0.0,
-   "engagementRate": 0,
-   "avgEngagementSeconds": 0,
-   "delta": -100.0,
-   "spark": [
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0,
-    4.0,
-    1.0,
-    1.0,
-    1.0,
-    1.0
-   ],
-   "mostly_automated": false,
-   "users_365d": 11.0,
-   "users_by_year": {
-    "2026": 11.0
    }
   }
  ]

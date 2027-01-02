@@ -1606,25 +1606,30 @@
    },
    {
     "date": "2027-01-01",
-    "requests": 3838.0,
-    "bytes": 18893653.0
+    "requests": 8971.0,
+    "bytes": 35394096.0
+   },
+   {
+    "date": "2027-01-02",
+    "requests": 7836.0,
+    "bytes": 979032262.0
    }
   ],
   "totals_28d": {
-   "requests": 283140.0,
-   "bytes": 60919729291.0,
-   "clients": 4256.0,
-   "tool": 80589.0,
-   "browser": 202551.0
+   "requests": 296109.0,
+   "bytes": 61915261996.0,
+   "clients": 6072.0,
+   "tool": 81745.0,
+   "browser": 214364.0
   },
   "annual": [
    {
     "year": "2027",
     "partial": true,
-    "requests": 3838.0,
-    "bytes": 18893653.0,
-    "tool": 470.0,
-    "days": 1
+    "requests": 16807.0,
+    "bytes": 1014426358.0,
+    "tool": 1626.0,
+    "days": 2
    },
    {
     "year": "2026",
@@ -1639,43 +1644,43 @@
   "top_paths": [
    {
     "path": "/",
-    "n": 55
+    "n": 65
    },
    {
     "path": "/robots.txt",
-    "n": 42
+    "n": 22
    },
    {
-    "path": "/calcofi-db/explore-dev-root/explore-dev/tables/obs_env/measurement_type=btl_temperature/",
+    "path": "/calcofi-files-public/netcdf/swfsc_ichthyo/v2026.12.22/",
     "n": 12
    },
    {
-    "path": "/env.js",
-    "n": 5
+    "path": "/calcofi-files-public/netcdf/swfsc_ichthyo/0cff729b9cbc02a1b1fcc12a/swfsc_ichthyo.nc",
+    "n": 11
    },
    {
-    "path": "/config.js",
-    "n": 5
+    "path": "/calcofi-files-public/netcdf/swfsc_ichthyo/v2026.12.22/swfsc_ichthyo.nc",
+    "n": 10
    },
    {
-    "path": "/config.json",
-    "n": 5
+    "path": "/calcofi-db/ducklake/releases/RELEASES.html",
+    "n": 8
+   },
+   {
+    "path": "/calcofi-files-public/netcdf/swfsc_ichthyo/latest.txt",
+    "n": 6
    },
    {
     "path": "/.env",
     "n": 5
    },
    {
-    "path": "/openapi.json",
+    "path": "/calcofi-db/ducklake-staging/tables/climatology/measurement_type=c14_rep1/c457bcab02f96804da5dc733/",
     "n": 5
    },
    {
-    "path": "/.git/config",
+    "path": "/calcofi-projects/",
     "n": 4
-   },
-   {
-    "path": "/calcofi-db/ducklake/releases/",
-    "n": 3
    }
   ]
  }
