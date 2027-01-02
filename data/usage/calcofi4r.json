@@ -6,49 +6,64 @@
  "status": true,
  "has_data": true,
  "first_day": "2026-05-07",
- "last_day": "2026-12-31",
+ "last_day": "2027-01-01",
  "users_exact": true,
  "totals_28d": {
-  "activeUsers": 118.0,
-  "newUsers": 116.0,
-  "sessions": 118.0,
+  "activeUsers": 115.0,
+  "newUsers": 113.0,
+  "sessions": 115.0,
   "engagedSessions": 6.0,
-  "screenPageViews": 118.0,
-  "eventCount": 366.0,
+  "screenPageViews": 115.0,
+  "eventCount": 357.0,
   "userEngagementDuration": 284.0,
-  "avgEngagementSeconds": 2.4,
+  "avgEngagementSeconds": 2.5,
   "engagedSessionRate": 0.1,
   "viewsPerUser": 1.0,
-  "start": "2026-12-04",
-  "end": "2026-12-31"
+  "start": "2026-12-05",
+  "end": "2027-01-01"
  },
  "delta_28d": {
-  "activeUsers": 1.7,
-  "sessions": -4.1,
+  "activeUsers": -0.9,
+  "sessions": -6.5,
   "engagedSessions": -53.8,
-  "avgEngagementSeconds": 50.0,
-  "screenPageViews": -5.6
+  "avgEngagementSeconds": 56.2,
+  "screenPageViews": -8.0
  },
  "mostly_automated": false,
  "totals_365d": {
-  "activeUsers": 679.0,
-  "newUsers": 664.0,
-  "sessions": 807.0,
+  "activeUsers": 682.0,
+  "newUsers": 667.0,
+  "sessions": 811.0,
   "engagedSessions": 140.0,
-  "screenPageViews": 919.0,
-  "eventCount": 2711.0,
+  "screenPageViews": 922.0,
+  "eventCount": 2720.0,
   "userEngagementDuration": 6214.0,
-  "avgEngagementSeconds": 9.2,
+  "avgEngagementSeconds": 9.1,
   "engagedSessionRate": 0.2,
   "viewsPerUser": 1.4,
-  "start": "2026-01-01",
-  "end": "2026-12-31"
+  "start": "2026-01-02",
+  "end": "2027-01-01"
  },
  "annual": [
   {
+   "year": "2027",
+   "partial": true,
+   "pulled": "2027-01-02",
+   "activeUsers": 3.0,
+   "newUsers": 3.0,
+   "sessions": 3.0,
+   "engagedSessions": 0.0,
+   "screenPageViews": 3.0,
+   "eventCount": 9.0,
+   "userEngagementDuration": 0.0,
+   "avgEngagementSeconds": 0.0,
+   "engagedSessionRate": 0.0,
+   "viewsPerUser": 1.0
+  },
+  {
    "year": "2026",
    "partial": false,
-   "pulled": "2027-01-01",
+   "pulled": "2027-01-02",
    "activeUsers": 679.0,
    "newUsers": 664.0,
    "sessions": 807.0,
@@ -1026,6 +1041,11 @@
    "date": "2026-12-31",
    "activeUsers": 2.0,
    "sessions": 2.0
+  },
+  {
+   "date": "2027-01-01",
+   "activeUsers": 3.0,
+   "sessions": 3.0
   }
  ],
  "daily_mean7": [
@@ -1221,13 +1241,14 @@
   3.14,
   3.71,
   4.29,
-  4.43
+  4.43,
+  4.57
  ],
  "geo_country": [
   {
    "country": "Singapore",
    "countryId": "SG",
-   "activeUsers": 546.0
+   "activeUsers": 549.0
   },
   {
    "country": "United States",
@@ -1360,7 +1381,7 @@
    "country": "Singapore",
    "countryId": "SG",
    "region": "(not set)",
-   "activeUsers": 544.0
+   "activeUsers": 546.0
   },
   {
    "country": "United States",
@@ -1417,6 +1438,12 @@
    "activeUsers": 3.0
   },
   {
+   "country": "Singapore",
+   "countryId": "SG",
+   "region": "",
+   "activeUsers": 3.0
+  },
+  {
    "country": "United Kingdom",
    "countryId": "GB",
    "region": "Other",
@@ -1432,12 +1459,6 @@
    "country": "France",
    "countryId": "FR",
    "region": "Other",
-   "activeUsers": 2.0
-  },
-  {
-   "country": "Singapore",
-   "countryId": "SG",
-   "region": "",
    "activeUsers": 2.0
   },
   {
@@ -1535,17 +1556,17 @@
   {
    "name": "page_view",
    "count": 416.0,
-   "users": 388.0
+   "users": 390.0
   },
   {
    "name": "session_start",
-   "count": 395.0,
-   "users": 386.0
+   "count": 396.0,
+   "users": 388.0
   },
   {
    "name": "first_visit",
-   "count": 381.0,
-   "users": 381.0
+   "count": 383.0,
+   "users": 383.0
   },
   {
    "name": "user_engagement",
@@ -1554,7 +1575,7 @@
   },
   {
    "name": "scroll",
-   "count": 40.0,
+   "count": 39.0,
    "users": 29.0
   },
   {
